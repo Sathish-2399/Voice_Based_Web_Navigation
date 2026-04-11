@@ -5,6 +5,10 @@ let pageElements = [];
 let pageInputs = [];
 let scanTimer = null;
 let lastDetectionSignature = "";
+let commandDebounceTimer = null;
+let pendingVoiceCommand = "";
+let lastProcessedCommand = "";
+let lastProcessedAt = 0;
 
 const COMMAND_SYNONYMS = {
   navigate: ["open", "go to", "visit", "take me to", "navigate to", "show"],
@@ -20,6 +24,7 @@ const STOP_WORDS = new Set([
   "an",
   "my",
   "me",
+  "up",
   "to",
   "for",
   "on",
@@ -28,6 +33,7 @@ const STOP_WORDS = new Set([
   "at",
   "of",
   "page",
+  "section",
   "tab",
   "website",
 ]);
@@ -36,6 +42,41 @@ const MIN_ELEMENT_SCORE = 0.6;
 const MIN_INPUT_SCORE = 0.55;
 const MIN_TOKEN_COVERAGE = 0.6;
 const MIN_CONFIDENCE_GAP = 0.08;
+const COMMAND_DEBOUNCE_MS = 1400;
+const MIN_COMMAND_WORDS = 2;
+const MIN_FILL_COMMAND_WORDS = 3;
+const DUPLICATE_COMMAND_WINDOW_MS = 5000;
+const INCOMPLETE_COMMANDS = new Set([
+  "click",
+  "enter",
+  "fill",
+  "go",
+  "go to",
+  "navigate",
+  "navigate to",
+  "open",
+  "press",
+  "search",
+  "select",
+  "send",
+  "set",
+  "show",
+  "sign in",
+  "submit",
+  "tap",
+  "type",
+  "visit",
+  "write",
+]);
+const TRAILING_INCOMPLETE_WORDS = new Set([
+  "as",
+  "for",
+  "in",
+  "into",
+  "on",
+  "to",
+  "with",
+]);
 
 chrome.runtime.onMessage.addListener((request) => {
   if (request.action === "START_VOICE") {
@@ -93,23 +134,29 @@ function startVoice() {
       console.log("VoiceBridge voice recognition started");
     };
 
-    recognition.onresult = async function (event) {
-      const transcript = event.results[event.results.length - 1][0].transcript;
-      const command = transcript.trim();
+    recognition.onresult = function (event) {
+      const finalizedChunks = [];
 
+      for (let index = event.resultIndex; index < event.results.length; index += 1) {
+        const result = event.results[index];
+        if (!result.isFinal) {
+          console.log("[VoiceBridge][speech] ignored non-final result");
+          continue;
+        }
+
+        const transcript = result[0]?.transcript?.trim();
+        if (transcript) {
+          finalizedChunks.push(transcript);
+        }
+      }
+
+      const command = finalizedChunks.join(" ").trim();
       if (!command) {
+        console.log("[VoiceBridge][speech] ignored empty final transcript");
         return;
       }
 
-      console.log("User said:", command);
-      refreshPageContext();
-
-      const localResult = await processCommand(command);
-      if (localResult.handled) {
-        return;
-      }
-
-      await handleBackendFallback(command);
+      queueVoiceCommand(command);
     };
 
     recognition.onerror = function (event) {
@@ -156,6 +203,7 @@ function startVoice() {
 
 function stopVoice() {
   shouldKeepListening = false;
+  clearPendingVoiceCommand();
 
   if (!recognition) {
     return;
@@ -170,6 +218,132 @@ function stopVoice() {
   recognition = null;
   recognitionActive = false;
   speakFeedback("VoiceBridge stopped listening.");
+}
+
+function queueVoiceCommand(command) {
+  pendingVoiceCommand = command.trim();
+
+  if (!pendingVoiceCommand) {
+    console.log("[VoiceBridge][speech] ignored blank command");
+    return;
+  }
+
+  if (commandDebounceTimer) {
+    clearTimeout(commandDebounceTimer);
+  }
+
+  console.log("[VoiceBridge][speech] queued command", pendingVoiceCommand);
+
+  commandDebounceTimer = window.setTimeout(() => {
+    const commandToProcess = pendingVoiceCommand;
+    clearPendingVoiceCommand();
+    void processVoiceCommand(commandToProcess);
+  }, COMMAND_DEBOUNCE_MS);
+}
+
+function clearPendingVoiceCommand() {
+  if (commandDebounceTimer) {
+    clearTimeout(commandDebounceTimer);
+    commandDebounceTimer = null;
+  }
+
+  pendingVoiceCommand = "";
+}
+
+async function processVoiceCommand(command) {
+  const validation = validateVoiceCommand(command);
+
+  if (!validation.valid) {
+    console.log("[VoiceBridge][speech] ignored command", {
+      command,
+      reason: validation.reason,
+    });
+    return;
+  }
+
+  if (isDuplicateCommand(validation.normalizedCommand)) {
+    console.log("[VoiceBridge][speech] ignored duplicate command", {
+      command,
+      normalizedCommand: validation.normalizedCommand,
+    });
+    return;
+  }
+
+  lastProcessedCommand = validation.normalizedCommand;
+  lastProcessedAt = Date.now();
+
+  console.log("[VoiceBridge][speech] accepted command", {
+    command,
+    normalizedCommand: validation.normalizedCommand,
+    wordCount: validation.wordCount,
+  });
+
+  refreshPageContext();
+
+  const localResult = await processCommand(command);
+  if (localResult.handled) {
+    return;
+  }
+
+  await handleBackendFallback(command);
+}
+
+function validateVoiceCommand(command) {
+  const normalizedCommand = normalizeText(command);
+  const words = normalizedCommand.split(" ").filter(Boolean);
+
+  if (!normalizedCommand) {
+    return { valid: false, reason: "empty command", normalizedCommand, wordCount: 0 };
+  }
+
+  if (INCOMPLETE_COMMANDS.has(normalizedCommand)) {
+    return { valid: false, reason: "command is only an action keyword", normalizedCommand, wordCount: words.length };
+  }
+
+  if (words.length < MIN_COMMAND_WORDS) {
+    return { valid: false, reason: "command too short", normalizedCommand, wordCount: words.length };
+  }
+
+  if (TRAILING_INCOMPLETE_WORDS.has(words[words.length - 1])) {
+    return { valid: false, reason: "command ended before target or value", normalizedCommand, wordCount: words.length };
+  }
+
+  const intent = parseIntent(command);
+
+  if (intent.type === "FILL_FIELD") {
+    const fieldWords = tokenize(intent.field || "");
+    const valueWords = tokenize(intent.value || "");
+
+    if (words.length < MIN_FILL_COMMAND_WORDS) {
+      return { valid: false, reason: "fill command too short", normalizedCommand, wordCount: words.length };
+    }
+
+    if (!fieldWords.length || !valueWords.length) {
+      return { valid: false, reason: "fill command missing field or value", normalizedCommand, wordCount: words.length };
+    }
+  }
+
+  if (
+    (intent.type === "CLICK_ELEMENT" || intent.type === "NAVIGATE" || intent.type === "SUBMIT") &&
+    !normalizeTarget(intent.target || "")
+  ) {
+    return { valid: false, reason: "command missing target", normalizedCommand, wordCount: words.length };
+  }
+
+  return {
+    valid: true,
+    reason: "",
+    normalizedCommand,
+    wordCount: words.length,
+  };
+}
+
+function isDuplicateCommand(normalizedCommand) {
+  return (
+    normalizedCommand &&
+    normalizedCommand === lastProcessedCommand &&
+    Date.now() - lastProcessedAt < DUPLICATE_COMMAND_WINDOW_MS
+  );
 }
 
 async function processCommand(command) {
@@ -205,29 +379,60 @@ async function processCommand(command) {
 
 async function handleBackendFallback(command) {
   try {
-    const response = await fetch("http://localhost:5000/process", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        message: command,
-        url: window.location.href,
-        elements: buildBackendElementPayload(),
-        inputs: pageInputs.slice(0, 50).map((item) => ({
-          label: item.label,
-          type: item.type,
-          id: item.id,
-          name: item.name,
-        })),
-      }),
+    const payload = {
+      message: command,
+      url: window.location.href,
+      elements: buildBackendElementPayload(),
+      inputs: pageInputs.slice(0, 50).map((item) => ({
+        label: item.label,
+        type: item.type,
+        id: item.id,
+        name: item.name,
+      })),
+      retryAttempts: 3,
+    };
+
+    console.log("[VoiceBridge][content] sending command to background", {
+      command,
+      pageUrl: payload.url,
+      elementCount: payload.elements.length,
+      inputCount: payload.inputs.length,
     });
 
-    const data = await response.json();
-    console.log("Backend response", data);
-    executeAction(data);
+    const response = await sendMessageToBackground({
+      action: "PROCESS_COMMAND",
+      payload,
+    });
+
+    if (!response?.ok) {
+      console.error("[VoiceBridge][content] backend request failed", response);
+      speakFeedback("I could not connect to the backend.");
+      return;
+    }
+
+    console.log("[VoiceBridge][content] backend response", response.data);
+    executeAction(response.data);
   } catch (error) {
-    console.error("Backend error:", error);
+    console.error("[VoiceBridge][content] backend error:", {
+      name: error?.name,
+      message: error?.message,
+      stack: error?.stack,
+    });
     speakFeedback("I could not connect to the backend.");
   }
+}
+
+function sendMessageToBackground(message) {
+  return new Promise((resolve, reject) => {
+    chrome.runtime.sendMessage(message, (response) => {
+      if (chrome.runtime.lastError) {
+        reject(new Error(chrome.runtime.lastError.message));
+        return;
+      }
+
+      resolve(response);
+    });
+  });
 }
 
 function buildBackendElementPayload() {
@@ -496,8 +701,9 @@ function fillField(intent) {
 async function clickElement(intent) {
   const target = normalizeTarget(intent.target || "");
   let bestMatch = findBestElementMatch(target, intent.path);
+  const needsExpandedSearch = shouldExpandBeforeClick(bestMatch, target);
 
-  if (!bestMatch || !isConfidentMatch(bestMatch, MIN_ELEMENT_SCORE)) {
+  if (needsExpandedSearch || !bestMatch || !isConfidentMatch(bestMatch, MIN_ELEMENT_SCORE)) {
     const expanded = await expandDropdownMenus(target, intent.path);
     if (expanded) {
       refreshPageContext();
@@ -514,6 +720,29 @@ async function clickElement(intent) {
     intent.announce || `Opening ${bestMatch.item.text}.`,
   );
   return true;
+}
+
+function shouldExpandBeforeClick(match, target) {
+  const targetTokens = tokenize(target);
+
+  if (targetTokens.length <= 1 || !match) {
+    return false;
+  }
+
+  const shouldExpand = !match.allTokensMatch && !match.exactPhraseMatch;
+
+  if (shouldExpand) {
+    console.log("[VoiceBridge][match] expanding menus before click", {
+      target,
+      bestMatch: match.item?.text || "",
+      tokenCoverage: match.tokenCoverage,
+      matchedTokenCount: match.matchedTokenCount,
+      allTokensMatch: match.allTokensMatch,
+      exactPhraseMatch: match.exactPhraseMatch,
+    });
+  }
+
+  return shouldExpand;
 }
 
 async function navigateToTarget(intent) {
@@ -644,8 +873,10 @@ function findBestElementMatch(target, path = []) {
   }
 
   const rankedMatches = [];
+  const normalizedTarget = normalizeTarget(target);
   const normalizedPath = path.map(normalizeTarget).filter(Boolean);
-  const targetTokens = tokenize(target);
+  const targetTokens = tokenize(normalizedTarget);
+  const isMultiWordTarget = targetTokens.length > 1;
 
   for (const item of pageElements) {
     const normalizedItemText = normalizeText(item.text);
@@ -657,58 +888,87 @@ function findBestElementMatch(target, path = []) {
     let score = 0;
     let tokenCoverage = 0;
     let exactPhraseMatch = false;
+    let phraseMatchScore = 0;
 
-    if (normalizedItemText === target) {
-      score += 1.25;
+    const exactLabelPhraseMatch = normalizedItemText === normalizedTarget;
+    const exactCombinedPhraseMatch = normalizedCombinedText === normalizedTarget;
+    const fullLabelPhraseMatch =
+      Boolean(normalizedTarget) && normalizedItemText.includes(normalizedTarget);
+    const fullCombinedPhraseMatch =
+      Boolean(normalizedTarget) && normalizedCombinedText.includes(normalizedTarget);
+    const fullHrefPhraseMatch =
+      Boolean(normalizedTarget) && normalizedHrefTokens.includes(normalizedTarget);
+
+    if (exactLabelPhraseMatch) {
+      phraseMatchScore += 1.8;
       exactPhraseMatch = true;
     }
 
-    if (normalizedCombinedText === target) {
-      score += 1.15;
+    if (exactCombinedPhraseMatch) {
+      phraseMatchScore += 1.6;
       exactPhraseMatch = true;
     }
 
-    if (normalizedItemText.includes(target)) {
-      score += 1.0;
+    if (fullLabelPhraseMatch) {
+      phraseMatchScore += isMultiWordTarget ? 1.45 : 1.0;
       exactPhraseMatch = true;
     }
 
-    if (normalizedCombinedText.includes(target)) {
-      score += 0.85;
+    if (fullCombinedPhraseMatch) {
+      phraseMatchScore += isMultiWordTarget ? 1.2 : 0.85;
       exactPhraseMatch = true;
     }
 
-    if (normalizedHrefTokens.includes(target)) {
-      score += 1.05;
+    if (fullHrefPhraseMatch) {
+      phraseMatchScore += isMultiWordTarget ? 1.1 : 1.05;
       exactPhraseMatch = true;
     }
+
+    score += phraseMatchScore;
 
     const directCoverage = computeTokenCoverage(targetTokens, labelTokens);
     const combinedCoverage = computeTokenCoverage(targetTokens, combinedTokens);
     tokenCoverage = Math.max(directCoverage, combinedCoverage);
-    score += tokenCoverage * 0.8;
+    score += tokenCoverage * (isMultiWordTarget ? 0.95 : 0.8);
 
-    score += similarity(target, normalizedItemText) * 0.5;
-    score += similarity(target, normalizedCombinedText) * 0.35;
-    score += similarity(target, normalizedHrefTokens) * 0.45;
+    const directMatchedTokenCount = countMatchedTokens(targetTokens, labelTokens);
+    const combinedMatchedTokenCount = countMatchedTokens(targetTokens, combinedTokens);
+    const matchedTokenCount = Math.max(directMatchedTokenCount, combinedMatchedTokenCount);
+    const allTokensMatch =
+      targetTokens.length > 0 && matchedTokenCount === targetTokens.length;
+    const partialTokenMatch = matchedTokenCount > 0 && !allTokensMatch;
 
-    if (tokenCoverage === 1 && targetTokens.length > 0) {
-      score += 0.25;
+    score += similarity(normalizedTarget, normalizedItemText) * 0.5;
+    score += similarity(normalizedTarget, normalizedCombinedText) * 0.35;
+    score += similarity(normalizedTarget, normalizedHrefTokens) * 0.45;
+
+    if (allTokensMatch) {
+      score += isMultiWordTarget ? 0.9 : 0.25;
     }
 
-    if (targetTokens.length > 1 && normalizedItemText.startsWith(target)) {
-      score += 0.2;
+    if (isMultiWordTarget && partialTokenMatch) {
+      score -= 0.35;
     }
 
-    if (targetTokens.length === 1 && target.length >= 3) {
-      const matchingLabelTokens = labelTokens.filter((token) => tokenMatch(target, token));
+    if (isMultiWordTarget && matchedTokenCount === 1) {
+      score -= 0.2;
+    }
+
+    if (isMultiWordTarget && normalizedItemText.startsWith(normalizedTarget)) {
+      score += 0.3;
+    }
+
+    if (targetTokens.length === 1 && normalizedTarget.length >= 3) {
+      const matchingLabelTokens = labelTokens.filter((token) =>
+        tokenMatch(normalizedTarget, token),
+      );
       if (matchingLabelTokens.length > 0) {
         score += 0.45;
       }
     }
 
-    if (exactPhraseMatch && normalizedItemText.length > target.length) {
-      score += Math.min(0.25, (normalizedItemText.length - target.length) * 0.01);
+    if (exactPhraseMatch && normalizedItemText.length > normalizedTarget.length) {
+      score += Math.min(0.25, (normalizedItemText.length - normalizedTarget.length) * 0.01);
     }
 
     if (normalizedPath.length > 0) {
@@ -727,12 +987,29 @@ function findBestElementMatch(target, path = []) {
       score,
       tokenCoverage,
       exactPhraseMatch,
+      phraseMatchScore,
+      matchedTokenCount,
+      allTokensMatch,
       targetTokenCount: targetTokens.length,
       labelTokenCount: labelTokens.length,
     });
   }
 
   rankedMatches.sort((left, right) => right.score - left.score);
+
+  if (isMultiWordTarget && rankedMatches.length > 0) {
+    console.log(
+      "[VoiceBridge][match] multi-word element ranking",
+      rankedMatches.slice(0, 3).map((match) => ({
+        text: match.item.text,
+        score: Number(match.score.toFixed(3)),
+        tokenCoverage: Number(match.tokenCoverage.toFixed(3)),
+        phraseMatchScore: Number(match.phraseMatchScore.toFixed(3)),
+        matchedTokenCount: match.matchedTokenCount,
+        allTokensMatch: match.allTokensMatch,
+      })),
+    );
+  }
 
   if (!rankedMatches.length) {
     return null;
@@ -939,11 +1216,19 @@ function computeTokenCoverage(targetTokens, labelTokens) {
     return 0;
   }
 
-  const matchedCount = targetTokens.filter((token) =>
-    labelTokens.some((labelToken) => tokenMatch(token, labelToken)),
-  ).length;
+  const matchedCount = countMatchedTokens(targetTokens, labelTokens);
 
   return matchedCount / targetTokens.length;
+}
+
+function countMatchedTokens(targetTokens, labelTokens) {
+  if (!targetTokens.length || !labelTokens.length) {
+    return 0;
+  }
+
+  return targetTokens.filter((token) =>
+    labelTokens.some((labelToken) => tokenMatch(token, labelToken)),
+  ).length;
 }
 
 function tokenMatch(left, right) {
@@ -967,9 +1252,8 @@ function tokenMatch(left, right) {
 }
 
 function tokenize(value) {
-  return normalizeTarget(value)
-    .split(" ")
-    .filter(Boolean);
+  const normalizedValue = normalizeTarget(value);
+  return normalizedValue ? normalizedValue.match(/[^\s]+/g) || [] : [];
 }
 
 function isConfidentMatch(match, minimumScore) {
@@ -1020,6 +1304,10 @@ function stripLeadingCommand(command, variants) {
       stripped = stripped.slice(variant.length).trim();
       break;
     }
+  }
+
+  if (stripped.startsWith("up ")) {
+    stripped = stripped.slice(3).trim();
   }
 
   return normalizeTarget(stripped);
