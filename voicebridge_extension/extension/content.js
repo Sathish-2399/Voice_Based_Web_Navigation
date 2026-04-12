@@ -77,6 +77,91 @@ const TRAILING_INCOMPLETE_WORDS = new Set([
   "to",
   "with",
 ]);
+const COMMAND_FILLER_PHRASES = [
+  "to navigate to",
+  "to go to",
+  "to open",
+  "navigate to",
+  "take me to",
+  "go to",
+  "open up",
+];
+const COMMAND_FILLER_WORDS = new Set([
+  "kindly",
+  "please",
+  "page",
+  "section",
+  "to",
+]);
+const CONTEXT_CONNECTORS = new Set([
+  "and",
+  "engineering",
+  "department",
+  "of",
+  "for",
+  "in",
+  "under",
+]);
+const TARGET_HINT_WORDS = new Set([
+  "placement",
+  "placements",
+  "research",
+  "admission",
+  "faculty",
+  "syllabus",
+  "curriculum",
+  "lab",
+  "labs",
+  "course",
+  "courses",
+  "contact",
+  "staff",
+  "profile",
+  "about",
+]);
+const TARGET_HINT_PHRASES = [
+  "clubs and chapters",
+  "student activities",
+  "department activities",
+];
+const CONTEXT_ALIASES = {
+  csc: ["csc", "computer science", "computer science engineering", "computer science and engineering"],
+  cse: ["computer science", "computer science engineering", "computer science and engineering"],
+  ece: ["electronics communication", "electronics and communication", "electronics and communication engineering"],
+  eee: ["electrical electronics", "electrical and electronics", "electrical and electronics engineering"],
+  it: ["information technology"],
+  mech: ["mechanical", "mechanical engineering"],
+  civil: ["civil", "civil engineering"],
+};
+const PREDEFINED_CONTEXTUAL_TARGETS = new Set([
+  "placement",
+  "faculty",
+  "research",
+  "lab",
+  "labs",
+  "curriculum",
+  "syllabus",
+  "student activities",
+  "department activities",
+]);
+const DEPARTMENT_ALIASES = {
+  csc: ["csc", "computer science", "computer science engineering", "computer science and engineering"],
+  cse: ["cse", "computer science", "computer science engineering", "computer science and engineering"],
+  ece: ["ece", "electronics communication", "electronics and communication", "electronics and communication engineering"],
+  eee: ["eee", "electrical electronics", "electrical and electronics", "electrical and electronics engineering"],
+  it: ["it", "information technology"],
+  mech: ["mech", "mechanical", "mechanical engineering"],
+  civil: ["civil", "civil engineering"],
+};
+const DEPARTMENT_ROUTE_HINTS = {
+  csc: ["csc", "cse", "computer-science", "computer_science"],
+  cse: ["cse", "computer-science", "computer_science"],
+  ece: ["ece", "electronics-communication", "electronics_communication"],
+  eee: ["eee", "electrical", "electrical-electronics"],
+  it: ["it", "information-technology", "information_technology"],
+  mech: ["mech", "mechanical"],
+  civil: ["civil"],
+};
 
 chrome.runtime.onMessage.addListener((request) => {
   if (request.action === "START_VOICE") {
@@ -349,6 +434,18 @@ function isDuplicateCommand(normalizedCommand) {
 async function processCommand(command) {
   const intent = parseIntent(command);
 
+  console.log("[VoiceBridge][nlp] parsed command", {
+    original: command,
+    cleanedCommand: intent.cleanedCommand,
+    tokens: intent.tokens,
+    intent: intent.intentName,
+    target: intent.target || "",
+    mainTarget: intent.mainTarget || "",
+    contextWords: intent.contextWords || [],
+    field: intent.field || "",
+    value: intent.value || "",
+  });
+
   if (!intent.target && intent.type !== "FILL_FIELD") {
     return { handled: true };
   }
@@ -379,8 +476,16 @@ async function processCommand(command) {
 
 async function handleBackendFallback(command) {
   try {
+    const parsedIntent = parseIntent(command);
     const payload = {
       message: command,
+      cleanedCommand: parsedIntent.cleanedCommand || normalizeTarget(command),
+      parsedIntent: {
+        type: parsedIntent.type,
+        target: parsedIntent.target,
+        mainTarget: parsedIntent.mainTarget,
+        contextWords: parsedIntent.contextWords || [],
+      },
       url: window.location.href,
       elements: buildBackendElementPayload(),
       inputs: pageInputs.slice(0, 50).map((item) => ({
@@ -392,11 +497,12 @@ async function handleBackendFallback(command) {
       retryAttempts: 3,
     };
 
-    console.log("[VoiceBridge][content] sending command to background", {
-      command,
-      pageUrl: payload.url,
-      elementCount: payload.elements.length,
-      inputCount: payload.inputs.length,
+      console.log("[VoiceBridge][content] sending command to background", {
+        command,
+        cleanedCommand: payload.cleanedCommand,
+        pageUrl: payload.url,
+        elementCount: payload.elements.length,
+        inputCount: payload.inputs.length,
     });
 
     const response = await sendMessageToBackground({
@@ -438,8 +544,9 @@ function sendMessageToBackground(message) {
 function buildBackendElementPayload() {
   const seen = new Set();
   const payload = [];
+  const pageContext = buildPageContext();
 
-  for (const item of pageElements) {
+  for (const item of pageContext.elements) {
     const key = `${item.text}|${item.href}|${item.role}`;
     if (seen.has(key)) {
       continue;
@@ -448,8 +555,11 @@ function buildBackendElementPayload() {
     seen.add(key);
     payload.push({
       text: item.text,
+      type: item.type,
+      sectionType: item.sectionType,
       context: item.context,
       combinedText: item.combinedText,
+      structuralContext: item.structuralContext || "",
       href: item.href,
       hrefTokens: item.hrefTokens || "",
       role: item.role,
@@ -460,7 +570,7 @@ function buildBackendElementPayload() {
     }
   }
 
-  console.log("VoiceBridge backend payload elements:", payload.length);
+  console.log("[VoiceBridge][context] backend payload elements:", payload.length);
   return payload;
 }
 
@@ -521,6 +631,28 @@ function refreshPageContext() {
   logDetectedContext();
 }
 
+function buildPageContext() {
+  return {
+    elements: pageElements.slice(0, 150).map((item) => ({
+      text: item.text,
+      type: item.type,
+      sectionType: item.sectionType,
+      context: item.context,
+      combinedText: item.combinedText,
+      structuralContext: item.structuralContext || "",
+      href: item.href,
+      hrefTokens: item.hrefTokens || "",
+      role: item.role,
+    })),
+    inputs: pageInputs.slice(0, 50).map((item) => ({
+      label: item.label,
+      type: item.type,
+      id: item.id,
+      name: item.name,
+    })),
+  };
+}
+
 function scanPageElements() {
   const selectors = [
     "a[href]",
@@ -575,14 +707,17 @@ function addDetectedElement(el, elements, seen) {
   }
 
   seen.add(key);
-  elements.push({
-    element: el,
-    text: metadata.text,
-    context: metadata.context,
-    combinedText: `${metadata.text} ${metadata.context}`.trim(),
-    href: el.href || "",
-    hrefTokens: extractHrefTokens(el.href || ""),
-    role: el.getAttribute("role") || el.tagName.toLowerCase(),
+    elements.push({
+      element: el,
+      text: metadata.text,
+      type: classifyElementType(el),
+      sectionType: detectSectionType(el),
+      context: metadata.context,
+      structuralContext: metadata.structuralContext,
+      combinedText: `${metadata.text} ${metadata.context} ${metadata.structuralContext}`.trim(),
+      href: el.href || "",
+      hrefTokens: extractHrefTokens(el.href || ""),
+      role: el.getAttribute("role") || el.tagName.toLowerCase(),
   });
 }
 
@@ -612,11 +747,12 @@ function scanInputs() {
 }
 
 function logDetectedContext() {
-  const elementLabels = pageElements.map((item) => item.text);
+  const pageContext = buildPageContext();
+  const elementLabels = pageContext.elements.map((item) => `${item.text} (${item.type})`);
   const inputLabels = pageInputs.map((item) => item.label);
   const currentSignature = JSON.stringify({
-    elementCount: pageElements.length,
-    inputCount: pageInputs.length,
+    elementCount: pageContext.elements.length,
+    inputCount: pageContext.inputs.length,
     elementLabels,
     inputLabels,
   });
@@ -627,57 +763,254 @@ function logDetectedContext() {
 
   lastDetectionSignature = currentSignature;
 
-  console.log("VoiceBridge detected elements:", pageElements.length, elementLabels);
-  console.log("VoiceBridge detected inputs:", pageInputs.length, inputLabels);
+  console.log("[VoiceBridge][context] detected elements:", pageContext.elements.length, elementLabels);
+  console.log("[VoiceBridge][context] detected inputs:", pageContext.inputs.length, inputLabels);
+  console.log("[VoiceBridge][context] structured page context:", {
+    elements: pageContext.elements.slice(0, 20),
+    inputs: pageContext.inputs,
+  });
 }
 
 function parseIntent(command) {
-  const normalized = normalizeText(command);
-  const fieldValueMatch =
-    normalized.match(/(?:fill|enter|type|set|write|put)\s+(.+?)\s+(?:with|as|to)\s+(.+)/) ||
-    normalized.match(/(?:fill|enter|type|set|write|put)\s+(.+?)\s+(.+)/);
-
-  if (fieldValueMatch) {
-    return {
-      type: "FILL_FIELD",
-      field: fieldValueMatch[1].trim(),
-      value: fieldValueMatch[2].trim(),
-      original: command,
-    };
-  }
-
-  if (startsWithAny(normalized, COMMAND_SYNONYMS.submit)) {
-    return {
-      type: "SUBMIT",
-      target: stripLeadingCommand(normalized, COMMAND_SYNONYMS.submit),
-      original: command,
-    };
-  }
-
-  if (startsWithAny(normalized, COMMAND_SYNONYMS.click)) {
-    return {
-      type: "CLICK_ELEMENT",
-      target: stripLeadingCommand(normalized, COMMAND_SYNONYMS.click),
-      path: extractPath(normalized),
-      original: command,
-    };
-  }
-
-  if (startsWithAny(normalized, COMMAND_SYNONYMS.navigate)) {
-    return {
-      type: "NAVIGATE",
-      target: stripLeadingCommand(normalized, COMMAND_SYNONYMS.navigate),
-      path: extractPath(normalized),
-      original: command,
-    };
-  }
+  const nlp = buildNlpContext(command);
 
   return {
-    type: "CLICK_ELEMENT",
-    target: normalized,
-    path: extractPath(normalized),
+    type: nlp.intent.type,
+    intentName: nlp.intent.name,
+    target: nlp.entities.target,
+    field: nlp.entities.field,
+    value: nlp.entities.value,
+    path: extractPath(nlp.cleanedCommand),
+    tokens: nlp.tokens,
+    cleanedCommand: nlp.cleanedCommand,
+    mainTarget: nlp.entities.mainTarget,
+    contextWords: nlp.entities.contextWords,
     original: command,
   };
+}
+
+function buildNlpContext(command) {
+  const normalizedCommand = normalizeText(command);
+  const cleanedCommand = cleanCommandText(command);
+  const tokens = tokenizeMeaningfulWords(cleanedCommand);
+  const intent = detectIntent(normalizedCommand);
+  const entities = extractEntities(intent, normalizedCommand, cleanedCommand);
+
+  return {
+    normalizedCommand,
+    cleanedCommand,
+    tokens,
+    intent,
+    entities,
+  };
+}
+
+function cleanCommandText(command) {
+  let cleaned = normalizeText(command);
+
+  for (const phrase of COMMAND_FILLER_PHRASES.sort((left, right) => right.length - left.length)) {
+    if (cleaned.startsWith(`${phrase} `)) {
+      cleaned = cleaned.slice(phrase.length).trim();
+      break;
+    }
+  }
+
+  for (const variant of [...COMMAND_SYNONYMS.navigate, ...COMMAND_SYNONYMS.click].sort((left, right) => right.length - left.length)) {
+    if (cleaned.startsWith(`${variant} `)) {
+      cleaned = cleaned.slice(variant.length).trim();
+      break;
+    }
+  }
+
+  const words = cleaned
+    .split(" ")
+    .filter(Boolean)
+    .filter((word) => !COMMAND_FILLER_WORDS.has(word));
+
+  return normalizeSemanticTarget(words.join(" "));
+}
+
+function tokenizeMeaningfulWords(value) {
+  return tokenize(value);
+}
+
+function detectIntent(command) {
+  if (startsWithAny(command, COMMAND_SYNONYMS.fill)) {
+    return { type: "FILL_FIELD", name: "FILL" };
+  }
+
+  if (startsWithAny(command, COMMAND_SYNONYMS.submit)) {
+    return { type: "SUBMIT", name: "SEARCH" };
+  }
+
+  if (startsWithAny(command, COMMAND_SYNONYMS.click)) {
+    return { type: "CLICK_ELEMENT", name: "CLICK" };
+  }
+
+  if (startsWithAny(command, COMMAND_SYNONYMS.navigate)) {
+    return { type: "NAVIGATE", name: "NAVIGATE" };
+  }
+
+  return { type: "CLICK_ELEMENT", name: "CLICK" };
+}
+
+function extractEntities(intent, normalizedCommand, cleanedCommand) {
+  if (intent.type === "FILL_FIELD") {
+    const fieldValueMatch =
+      normalizedCommand.match(/(?:fill|enter|type|set|write|put)\s+(.+?)\s+(?:with|as|to)\s+(.+)/) ||
+      normalizedCommand.match(/(?:fill|enter|type|set|write|put)\s+(.+?)\s+(.+)/);
+
+    if (fieldValueMatch) {
+      return {
+        field: normalizeTarget(fieldValueMatch[1].trim()),
+        value: fieldValueMatch[2].trim(),
+        target: "",
+        mainTarget: "",
+        contextWords: [],
+      };
+    }
+  }
+
+  const commandVariants =
+    intent.type === "NAVIGATE"
+      ? COMMAND_SYNONYMS.navigate
+      : intent.type === "CLICK_ELEMENT"
+        ? COMMAND_SYNONYMS.click
+        : intent.type === "SUBMIT"
+          ? COMMAND_SYNONYMS.submit
+          : [];
+
+  const target = commandVariants.length
+    ? stripLeadingCommand(normalizedCommand, commandVariants)
+    : cleanedCommand;
+
+  const normalizedTarget = normalizeTarget(target || cleanedCommand);
+  const departmentAlias = resolveDepartmentAlias(normalizedTarget);
+
+  if (departmentAlias) {
+    const departmentContextWords = expandContextAliases([departmentAlias]);
+
+    console.log("[VoiceBridge][nlp] department navigation detected", {
+      normalizedCommand,
+      cleanedCommand,
+      target: normalizedTarget,
+      departmentAlias,
+      contextWords: departmentContextWords,
+    });
+
+    return {
+      target: normalizedTarget,
+      mainTarget: normalizedTarget,
+      contextWords: departmentContextWords,
+      field: "",
+      value: "",
+    };
+  }
+
+  const targetDetails = splitTargetAndContext(normalizedTarget);
+
+  console.log("[VoiceBridge][nlp] extracted entities", {
+    normalizedCommand,
+    cleanedCommand,
+    target: targetDetails.target,
+    mainTarget: targetDetails.mainTarget,
+    contextWords: targetDetails.contextWords,
+  });
+
+  return {
+    target: targetDetails.target,
+    mainTarget: targetDetails.mainTarget,
+    contextWords: targetDetails.contextWords,
+    field: "",
+    value: "",
+  };
+}
+
+function splitTargetAndContext(target) {
+  const normalizedTarget = normalizeSemanticTarget(target);
+  const tokens = tokenize(normalizedTarget);
+
+  if (!tokens.length) {
+    return {
+      target: "",
+      mainTarget: "",
+      contextWords: [],
+    };
+  }
+
+  const matchedTargetPhrase = TARGET_HINT_PHRASES.find((phrase) =>
+    normalizedTarget === phrase || normalizedTarget.endsWith(` ${phrase}`),
+  );
+
+  if (matchedTargetPhrase) {
+    const contextPrefix = normalizeSemanticTarget(
+      normalizedTarget.slice(0, normalizedTarget.lastIndexOf(matchedTargetPhrase)).trim(),
+    );
+    const contextWords = contextPrefix
+      ? expandContextAliases(
+          tokenize(contextPrefix).filter((token) => !CONTEXT_CONNECTORS.has(token)),
+        )
+      : [];
+
+    return {
+      target: normalizedTarget,
+      mainTarget: matchedTargetPhrase,
+      contextWords,
+    };
+  }
+
+  const mainTargetTokens = tokens.filter((token) => TARGET_HINT_WORDS.has(token));
+  const contextWords = tokens.filter(
+    (token) => !TARGET_HINT_WORDS.has(token) && !CONTEXT_CONNECTORS.has(token),
+  );
+  const mainTarget = normalizeSemanticTarget(
+    mainTargetTokens.length ? mainTargetTokens.join(" ") : tokens[tokens.length - 1],
+  );
+  const expandedContextWords = expandContextAliases(contextWords);
+
+  return {
+    target: normalizedTarget,
+    mainTarget,
+    contextWords: expandedContextWords,
+  };
+}
+
+function expandContextAliases(contextWords) {
+  const expanded = new Set();
+
+  for (const word of contextWords) {
+    expanded.add(word);
+
+    const aliases = CONTEXT_ALIASES[word];
+    if (aliases) {
+      for (const alias of aliases) {
+        expanded.add(normalizeTarget(alias));
+      }
+    }
+  }
+
+  return Array.from(expanded).filter(Boolean);
+}
+
+function normalizeSemanticTarget(value) {
+  const normalized = normalizeTarget(value);
+  const words = normalized.split(" ").filter(Boolean);
+
+  return words
+    .map((word) => singularizeKnownTarget(word))
+    .join(" ")
+    .trim();
+}
+
+function singularizeKnownTarget(word) {
+  const singularMap = {
+    placements: "placement",
+    chapters: "chapters",
+    labs: "labs",
+    courses: "courses",
+  };
+
+  return singularMap[word] || word;
 }
 
 function fillField(intent) {
@@ -700,14 +1033,60 @@ function fillField(intent) {
 
 async function clickElement(intent) {
   const target = normalizeTarget(intent.target || "");
-  let bestMatch = findBestElementMatch(target, intent.path);
-  const needsExpandedSearch = shouldExpandBeforeClick(bestMatch, target);
+  let departmentMatch = findPredefinedDepartmentMatch(intent);
+
+  if (!departmentMatch && isDepartmentNavigationIntent(intent)) {
+    console.log("[VoiceBridge][predefined] expanding menus for department navigation", {
+      target,
+      contextWords: intent.contextWords || [],
+    });
+    const expanded = await expandDropdownMenus(target, intent.path);
+    if (expanded) {
+      refreshPageContext();
+      departmentMatch = findPredefinedDepartmentMatch(intent);
+    }
+  }
+
+  if (departmentMatch) {
+    console.log("[VoiceBridge][predefined] using department match", {
+      target,
+      matchText: departmentMatch.item.text,
+      sectionType: departmentMatch.item.sectionType,
+      score: departmentMatch.score,
+    });
+    performElementAction(
+      departmentMatch.item.element,
+      intent.announce || `Opening ${departmentMatch.item.text}.`,
+    );
+    return true;
+  }
+
+  const predefinedMatch = findPredefinedContextualMatch(intent);
+
+  if (predefinedMatch) {
+    console.log("[VoiceBridge][predefined] using contextual match", {
+      target,
+      mainTarget: intent.mainTarget || "",
+      contextWords: intent.contextWords || [],
+      matchText: predefinedMatch.item.text,
+      sectionType: predefinedMatch.item.sectionType,
+      score: predefinedMatch.score,
+    });
+    performElementAction(
+      predefinedMatch.item.element,
+      intent.announce || `Opening ${predefinedMatch.item.text}.`,
+    );
+    return true;
+  }
+
+  let bestMatch = findBestElementMatch(target, intent.path, intent.contextWords || []);
+  const needsExpandedSearch = shouldExpandBeforeClick(bestMatch, target, intent.contextWords || []);
 
   if (needsExpandedSearch || !bestMatch || !isConfidentMatch(bestMatch, MIN_ELEMENT_SCORE)) {
     const expanded = await expandDropdownMenus(target, intent.path);
     if (expanded) {
       refreshPageContext();
-      bestMatch = findBestElementMatch(target, intent.path);
+      bestMatch = findBestElementMatch(target, intent.path, intent.contextWords || []);
     }
   }
 
@@ -722,20 +1101,330 @@ async function clickElement(intent) {
   return true;
 }
 
-function shouldExpandBeforeClick(match, target) {
+function findPredefinedContextualMatch(intent) {
+  const mainTarget = normalizeTarget(intent.mainTarget || intent.target || "");
+  const contextWords = normalizeContextWords(intent.contextWords || []);
+
+  if (!mainTarget || !contextWords.length || !PREDEFINED_CONTEXTUAL_TARGETS.has(mainTarget)) {
+    return null;
+  }
+
+  const activePageContext = getActivePageContextHints();
+  const combinedContextWords = normalizeContextWords([...contextWords, ...activePageContext]);
+  const pageIsContextScoped = contextWords.some((word) => activePageContext.includes(word));
+
+  const candidates = pageElements
+    .map((item) => {
+      const itemText = normalizeText(item.text);
+      const itemContext = normalizeText(
+        `${item.context || ""} ${item.structuralContext || ""} ${item.combinedText || ""}`,
+      );
+      const textMatchesMainTarget =
+        itemText === mainTarget ||
+        itemText.includes(mainTarget) ||
+        computeTokenCoverage(tokenize(mainTarget), tokenize(itemText)) === 1;
+
+      if (!textMatchesMainTarget) {
+        return null;
+      }
+
+      const contextMetrics = buildContextMatchMetrics(
+        combinedContextWords,
+        itemContext,
+        itemText,
+        item.type,
+        item.sectionType,
+      );
+
+        let score = contextMetrics.score;
+        const isExactMainTarget = itemText === mainTarget;
+        const isSidebarTarget = item.sectionType === "sidebar" && isExactMainTarget;
+        const isNavbarTarget = item.sectionType === "navbar" && isExactMainTarget;
+
+        if (isExactMainTarget) {
+          score += 1.2;
+        } else if (itemText.includes(mainTarget)) {
+          score += 0.8;
+        }
+
+        if (item.sectionType === "sidebar") {
+          score += 1.5;
+        } else if (item.sectionType === "content") {
+          score += 1.0;
+        } else if (item.sectionType === "navbar") {
+          score -= 1.2;
+        }
+
+        if (pageIsContextScoped && isSidebarTarget) {
+          score += 2.6;
+        }
+
+        if (pageIsContextScoped && isNavbarTarget) {
+          score -= 2.2;
+        }
+
+        return {
+          item,
+          score,
+          isExactMainTarget,
+          isSidebarTarget,
+          isNavbarTarget,
+          contextCoverage: contextMetrics.coverage,
+          matchedContextCount: contextMetrics.matchedCount,
+        };
+      })
+      .filter(Boolean)
+      .filter((candidate) => candidate.contextCoverage > 0);
+
+    candidates.sort((left, right) => {
+      if (right.score !== left.score) {
+        return right.score - left.score;
+      }
+
+      if (right.isSidebarTarget !== left.isSidebarTarget) {
+        return Number(right.isSidebarTarget) - Number(left.isSidebarTarget);
+      }
+
+      if (right.isExactMainTarget !== left.isExactMainTarget) {
+        return Number(right.isExactMainTarget) - Number(left.isExactMainTarget);
+      }
+
+      return Number(right.contextCoverage) - Number(left.contextCoverage);
+    });
+
+    if (candidates.length > 0) {
+      console.log(
+        "[VoiceBridge][predefined] contextual candidates",
+        candidates.slice(0, 5).map((candidate) => ({
+          text: candidate.item.text,
+          sectionType: candidate.item.sectionType,
+          score: Number(candidate.score.toFixed(3)),
+          isExactMainTarget: candidate.isExactMainTarget,
+          isSidebarTarget: candidate.isSidebarTarget,
+          isNavbarTarget: candidate.isNavbarTarget,
+          contextCoverage: Number(candidate.contextCoverage.toFixed(3)),
+          matchedContextCount: candidate.matchedContextCount,
+        })),
+      );
+    }
+
+  return candidates[0] || null;
+}
+
+function findPredefinedDepartmentMatch(intent) {
+  const target = normalizeTarget(intent.target || "");
+  const departmentAlias = resolveDepartmentAlias(target);
+
+  if (!departmentAlias) {
+    return null;
+  }
+
+  const departmentVariants = DEPARTMENT_ALIASES[departmentAlias] || [departmentAlias];
+  const normalizedVariants = normalizeContextWords(departmentVariants);
+  const routeHints = DEPARTMENT_ROUTE_HINTS[departmentAlias] || [departmentAlias];
+  const isPureDepartmentNavigation =
+    normalizedVariants.some((variant) => target === variant) ||
+    normalizeTarget(intent.mainTarget || "") === target;
+  const shortestVariantLength = Math.min(
+    ...normalizedVariants.map((variant) => variant.length).filter(Boolean),
+  );
+
+  const candidates = pageElements
+    .map((item) => {
+      const itemText = normalizeText(item.text);
+      const itemContext = normalizeText(
+        `${item.context || ""} ${item.structuralContext || ""} ${item.combinedText || ""}`,
+      );
+      const hrefText = normalizeText(item.href || "");
+
+      const exactVariantMatch = normalizedVariants.some((variant) => itemText === variant);
+      const phraseVariantMatch = normalizedVariants.some((variant) => itemText.includes(variant));
+      const contextVariantMatch = normalizedVariants.some(
+        (variant) =>
+          itemContext.includes(variant) ||
+          normalizeText(item.hrefTokens || "").includes(variant) ||
+          hrefText.includes(variant),
+      );
+      const routeHintMatch = routeHints.some(
+        (hint) => normalizeText(item.hrefTokens || "").includes(hint) || hrefText.includes(hint),
+      );
+      const textLengthDelta = Math.max(0, itemText.length - shortestVariantLength);
+      const isCompactLabel = textLengthDelta <= 24;
+      const isNavigationElement =
+        item.type === "menu" ||
+        item.type === "link" ||
+        item.sectionType === "navbar" ||
+        Boolean(item.href);
+      const isDepartmentMenuElement =
+        (item.type === "menu" || item.sectionType === "navbar") &&
+        !itemText.includes("apply now") &&
+        !itemText.includes("years of study") &&
+        !itemText.includes("establishment year");
+      const hasLetters = /[a-z]/i.test(itemText);
+      const hasDepartmentLikeText = normalizedVariants.some(
+        (variant) =>
+          itemText.includes(variant) ||
+          itemContext.includes(variant) ||
+          tokenize(variant).every((token) => itemContext.includes(token) || itemText.includes(token)),
+      );
+
+      if (!exactVariantMatch && !phraseVariantMatch && !contextVariantMatch && !routeHintMatch) {
+        return null;
+      }
+
+      if (!hasLetters) {
+        return null;
+      }
+
+      if (!isNavigationElement) {
+        return null;
+      }
+
+      if (!hasDepartmentLikeText && !routeHintMatch) {
+        return null;
+      }
+
+      if (isPureDepartmentNavigation && !isDepartmentMenuElement) {
+        return null;
+      }
+
+      let score = 0;
+
+      if (exactVariantMatch) {
+        score += 2.2;
+      }
+
+      if (phraseVariantMatch) {
+        score += 1.4;
+      }
+
+      if (contextVariantMatch) {
+        score += 1.0;
+      }
+
+      if (routeHintMatch) {
+        score += 2.0;
+      }
+
+      if (isNavigationElement) {
+        score += 1.8;
+      }
+
+      if (isDepartmentMenuElement) {
+        score += 2.5;
+      }
+
+      if (item.sectionType === "navbar" || item.type === "menu") {
+        score += 1.2;
+      }
+
+      if (isCompactLabel) {
+        score += 1.0;
+      }
+
+      if (!isCompactLabel) {
+        score -= Math.min(2.2, textLengthDelta * 0.03);
+      }
+
+      if (item.sectionType === "content" && !item.href) {
+        score -= 1.6;
+      }
+
+      if (item.sectionType === "content" && textLengthDelta > 50) {
+        score -= 1.4;
+      }
+
+      return {
+        item,
+        score,
+        exactVariantMatch,
+        isNavigationElement,
+        isDepartmentMenuElement,
+        isCompactLabel,
+        textLengthDelta,
+        routeHintMatch,
+        hasDepartmentLikeText,
+      };
+    })
+    .filter(Boolean)
+    .sort((left, right) => {
+      if (right.score !== left.score) {
+        return right.score - left.score;
+      }
+
+      if (right.exactVariantMatch !== left.exactVariantMatch) {
+        return Number(right.exactVariantMatch) - Number(left.exactVariantMatch);
+      }
+
+      if (right.isNavigationElement !== left.isNavigationElement) {
+        return Number(right.isNavigationElement) - Number(left.isNavigationElement);
+      }
+
+      if (right.isDepartmentMenuElement !== left.isDepartmentMenuElement) {
+        return Number(right.isDepartmentMenuElement) - Number(left.isDepartmentMenuElement);
+      }
+
+      return left.textLengthDelta - right.textLengthDelta;
+    });
+
+  if (candidates.length > 0) {
+    console.log(
+      "[VoiceBridge][predefined] department candidates",
+        candidates.slice(0, 5).map((candidate) => ({
+          text: candidate.item.text,
+          sectionType: candidate.item.sectionType,
+          score: Number(candidate.score.toFixed(3)),
+          exactVariantMatch: candidate.exactVariantMatch,
+          isNavigationElement: candidate.isNavigationElement,
+          isDepartmentMenuElement: candidate.isDepartmentMenuElement,
+          isCompactLabel: candidate.isCompactLabel,
+          textLengthDelta: candidate.textLengthDelta,
+          routeHintMatch: candidate.routeHintMatch,
+          hasDepartmentLikeText: candidate.hasDepartmentLikeText,
+        })),
+      );
+    }
+
+  return candidates[0] || null;
+}
+
+function isDepartmentNavigationIntent(intent) {
+  return Boolean(resolveDepartmentAlias(normalizeTarget(intent.target || "")));
+}
+
+function resolveDepartmentAlias(value) {
+  const normalizedValue = normalizeTarget(value);
+
+  if (!normalizedValue) {
+    return "";
+  }
+
+  for (const [alias, variants] of Object.entries(DEPARTMENT_ALIASES)) {
+    if (variants.some((variant) => normalizedValue === normalizeTarget(variant))) {
+      return alias;
+    }
+  }
+
+  return "";
+}
+
+function shouldExpandBeforeClick(match, target, contextWords = []) {
   const targetTokens = tokenize(target);
 
   if (targetTokens.length <= 1 || !match) {
-    return false;
+    return contextWords.length > 0 && Boolean(match) && !match.contextCoverage;
   }
 
-  const shouldExpand = !match.allTokensMatch && !match.exactPhraseMatch;
+  const shouldExpand =
+    (!match.allTokensMatch && !match.exactPhraseMatch) ||
+    (contextWords.length > 0 && !match.contextCoverage);
 
   if (shouldExpand) {
     console.log("[VoiceBridge][match] expanding menus before click", {
       target,
       bestMatch: match.item?.text || "",
       tokenCoverage: match.tokenCoverage,
+      contextCoverage: match.contextCoverage,
       matchedTokenCount: match.matchedTokenCount,
       allTokensMatch: match.allTokensMatch,
       exactPhraseMatch: match.exactPhraseMatch,
@@ -759,12 +1448,13 @@ async function navigateToTarget(intent) {
     return true;
   }
 
-  return clickElement({
-    target,
-    path: intent.path,
-    announce: `Opening ${target}.`,
-  });
-}
+    return clickElement({
+      target,
+      path: intent.path,
+      contextWords: intent.contextWords || [],
+      announce: `Opening ${target}.`,
+    });
+  }
 
 function performElementAction(element, feedback) {
   if (!element) {
@@ -867,7 +1557,7 @@ function waitForDomUpdate() {
   });
 }
 
-function findBestElementMatch(target, path = []) {
+function findBestElementMatch(target, path = [], contextWords = []) {
   if (!pageElements.length) {
     return null;
   }
@@ -877,11 +1567,16 @@ function findBestElementMatch(target, path = []) {
   const normalizedPath = path.map(normalizeTarget).filter(Boolean);
   const targetTokens = tokenize(normalizedTarget);
   const isMultiWordTarget = targetTokens.length > 1;
+  const normalizedContextWords = normalizeContextWords(contextWords);
 
   for (const item of pageElements) {
     const normalizedItemText = normalizeText(item.text);
     const normalizedCombinedText = normalizeText(item.combinedText);
     const normalizedHrefTokens = normalizeText(item.hrefTokens || "");
+    const normalizedStructuralContext = normalizeText(item.structuralContext || "");
+    const contextCorpus = normalizeText(
+      `${item.context || ""} ${item.structuralContext || ""} ${item.combinedText || ""}`,
+    );
     const labelTokens = tokenize(normalizedItemText);
     const combinedTokens = tokenize(normalizedCombinedText);
 
@@ -889,6 +1584,7 @@ function findBestElementMatch(target, path = []) {
     let tokenCoverage = 0;
     let exactPhraseMatch = false;
     let phraseMatchScore = 0;
+    let contextScore = 0;
 
     const exactLabelPhraseMatch = normalizedItemText === normalizedTarget;
     const exactCombinedPhraseMatch = normalizedCombinedText === normalizedTarget;
@@ -954,6 +1650,16 @@ function findBestElementMatch(target, path = []) {
       score -= 0.2;
     }
 
+    const contextMetrics = buildContextMatchMetrics(
+      normalizedContextWords,
+      contextCorpus,
+      normalizedItemText,
+      item.type,
+      item.sectionType,
+    );
+    contextScore += contextMetrics.score;
+    score += contextScore;
+
     if (isMultiWordTarget && normalizedItemText.startsWith(normalizedTarget)) {
       score += 0.3;
     }
@@ -988,6 +1694,9 @@ function findBestElementMatch(target, path = []) {
       tokenCoverage,
       exactPhraseMatch,
       phraseMatchScore,
+      contextScore,
+      contextCoverage: contextMetrics.coverage,
+      matchedContextCount: contextMetrics.matchedCount,
       matchedTokenCount,
       allTokensMatch,
       targetTokenCount: targetTokens.length,
@@ -995,17 +1704,31 @@ function findBestElementMatch(target, path = []) {
     });
   }
 
-  rankedMatches.sort((left, right) => right.score - left.score);
+  rankedMatches.sort((left, right) => {
+    if (right.score !== left.score) {
+      return right.score - left.score;
+    }
 
-  if (isMultiWordTarget && rankedMatches.length > 0) {
+    if ((right.contextCoverage || 0) !== (left.contextCoverage || 0)) {
+      return (right.contextCoverage || 0) - (left.contextCoverage || 0);
+    }
+
+    return (right.matchedTokenCount || 0) - (left.matchedTokenCount || 0);
+  });
+
+  if ((isMultiWordTarget || normalizedContextWords.length > 0) && rankedMatches.length > 0) {
     console.log(
-      "[VoiceBridge][match] multi-word element ranking",
+      "[VoiceBridge][match] contextual element ranking",
       rankedMatches.slice(0, 3).map((match) => ({
         text: match.item.text,
+        sectionType: match.item.sectionType,
         score: Number(match.score.toFixed(3)),
         tokenCoverage: Number(match.tokenCoverage.toFixed(3)),
         phraseMatchScore: Number(match.phraseMatchScore.toFixed(3)),
+        contextScore: Number(match.contextScore.toFixed(3)),
+        contextCoverage: Number((match.contextCoverage || 0).toFixed(3)),
         matchedTokenCount: match.matchedTokenCount,
+        matchedContextCount: match.matchedContextCount,
         allTokensMatch: match.allTokensMatch,
       })),
     );
@@ -1095,7 +1818,169 @@ function getElementMetadata(element) {
   return {
     text: [...new Set(textParts)].join(" ").trim(),
     context: [...new Set(contextParts)].join(" ").trim(),
+    structuralContext: getStructuralContext(element),
   };
+}
+
+function classifyElementType(element) {
+  const tagName = element.tagName.toLowerCase();
+  const role = element.getAttribute("role") || "";
+  const hasMenuParent = Boolean(element.closest("nav, .menu, .navbar, .dropdown, [class*='menu']"));
+
+  if (hasMenuParent || role === "menuitem" || role === "tab") {
+    return "menu";
+  }
+
+  if (tagName === "button" || role === "button") {
+    return "button";
+  }
+
+  if (tagName === "a" || role === "link") {
+    return "link";
+  }
+
+  return "interactive";
+}
+
+function detectSectionType(element) {
+  if (element.closest("aside, .sidebar, [class*='sidebar'], [class*='side-nav'], [class*='left']")) {
+    return "sidebar";
+  }
+
+  if (element.closest("nav, .menu, .navbar, .dropdown, [class*='menu'], [class*='nav']")) {
+    return "navbar";
+  }
+
+  return "content";
+}
+
+function getStructuralContext(element) {
+  const contextParts = [];
+  const headingSelectors = "h1, h2, h3, h4, h5, h6, [role='heading'], .title, .heading, .section-title";
+  const nearestSection = element.closest("section, article, aside, nav, .sidebar, .content, .department, .widget");
+
+  if (nearestSection) {
+    const headings = Array.from(nearestSection.querySelectorAll(headingSelectors))
+      .slice(0, 3)
+      .map((heading) => normalizeText(heading.innerText || heading.textContent || ""))
+      .filter(Boolean);
+    contextParts.push(...headings);
+  }
+
+  let current = element.parentElement;
+  let depth = 0;
+
+  while (current && depth < 4) {
+    const siblingHeading =
+      current.querySelector(":scope > h1, :scope > h2, :scope > h3, :scope > h4, :scope > h5, :scope > h6") ||
+      current.previousElementSibling;
+
+    if (siblingHeading) {
+      const normalized = normalizeText(
+        siblingHeading.innerText || siblingHeading.textContent || "",
+      );
+      if (normalized) {
+        contextParts.push(normalized);
+      }
+    }
+
+    current = current.parentElement;
+    depth += 1;
+  }
+
+  return [...new Set(contextParts)].join(" ").trim();
+}
+
+function normalizeContextWords(contextWords = []) {
+  return Array.from(
+    new Set(
+      contextWords
+        .flatMap((word) => [normalizeTarget(word)])
+        .filter(Boolean),
+    ),
+  );
+}
+
+function buildContextMatchMetrics(contextWords, contextCorpus, itemText, itemType, sectionType) {
+  if (!contextWords.length) {
+    return {
+      score: 0,
+      coverage: 0,
+      matchedCount: 0,
+    };
+  }
+
+  const matchedCount = contextWords.filter((word) => {
+    if (!word) {
+      return false;
+    }
+
+    return (
+      contextCorpus.includes(word) ||
+      itemText.includes(word) ||
+      tokenize(word).some((token) => contextCorpus.includes(token))
+    );
+  }).length;
+  const coverage = matchedCount / contextWords.length;
+  let score = 0;
+
+  if (matchedCount > 0) {
+    score += coverage * 2.0;
+  }
+
+  if (coverage === 1) {
+    score += 0.6;
+  }
+
+  if (coverage > 0 && (sectionType === "sidebar" || sectionType === "content")) {
+    score += 0.8;
+  }
+
+  if (coverage > 0 && sectionType === "navbar") {
+    score -= 1.0;
+  }
+
+  if (coverage === 0 && itemType === "menu" && sectionType === "navbar") {
+    score -= 0.45;
+  }
+
+  return {
+    score,
+    coverage,
+    matchedCount,
+  };
+}
+
+function getActivePageContextHints() {
+  const hints = new Set();
+  const sources = [
+    window.location.pathname,
+    document.title,
+    document.body?.innerText?.slice(0, 4000) || "",
+  ];
+
+  for (const source of sources) {
+    const normalizedSource = normalizeText(source);
+
+    Object.entries(CONTEXT_ALIASES).forEach(([alias, variants]) => {
+      const matchesAlias =
+        normalizedSource.includes(alias) ||
+        variants.some((variant) => normalizedSource.includes(normalizeTarget(variant)));
+
+      if (matchesAlias) {
+        hints.add(alias);
+        variants.forEach((variant) => hints.add(normalizeTarget(variant)));
+      }
+    });
+  }
+
+  const hintList = Array.from(hints);
+
+  if (hintList.length > 0) {
+    console.log("[VoiceBridge][predefined] active page context hints", hintList);
+  }
+
+  return hintList;
 }
 
 function extractHrefTokens(href) {

@@ -55,6 +55,7 @@ const MIN_TOKEN_COVERAGE = 0.34;
 const MIN_CONFIDENCE_GAP = 0.04;
 const LEADING_COMMAND_FILLERS = new Set(["up", "page", "section", "please", "the"]);
 const TRAILING_COMMAND_NOISE = new Set(["page", "section", "please"]);
+const TARGET_HINT_PHRASES = ["clubs and chapters", "student activities", "department activities"];
 
 app.get("/", (req, res) => {
   res.send("VoiceBridge Backend is running");
@@ -68,7 +69,7 @@ app.get("/test", (req, res) => {
 app.post("/process", (req, res) => {
   console.log("[VoiceBridge][backend] request body:", JSON.stringify(req.body, null, 2));
 
-  const userText = normalizeText(req.body.message || "");
+  const userText = normalizeText(req.body.cleanedCommand || req.body.message || "");
   const elements = Array.isArray(req.body.elements) ? req.body.elements : [];
   const inputs = Array.isArray(req.body.inputs) ? req.body.inputs : [];
 
@@ -176,7 +177,7 @@ function parseFillIntent(text) {
 }
 
 function findDirectNavigation(text) {
-  const target = extractCommandTarget(text, NAVIGATE_VERBS) || text;
+  const target = cleanCommandTarget(extractCommandTarget(text, NAVIGATE_VERBS) || text);
 
   if (NAVIGATION_SHORTCUTS[target]) {
     return { target, url: NAVIGATION_SHORTCUTS[target] };
@@ -229,7 +230,7 @@ function cleanCommandTarget(value) {
     words.pop();
   }
 
-  return normalizeTarget(words.join(" "));
+  return normalizeSemanticTarget(words.join(" "));
 }
 
 function findBestLabelMatch(target, items, field) {
@@ -375,7 +376,24 @@ function normalizeTarget(value) {
       (word) =>
         word &&
         !["please", "the", "a", "an", "me", "my", "to", "for", "page"].includes(word),
-    )
+      )
+      .join(" ")
+      .trim();
+}
+
+function normalizeSemanticTarget(value) {
+  const normalized = normalizeTarget(value);
+
+  for (const phrase of TARGET_HINT_PHRASES) {
+    if (normalized === phrase || normalized.endsWith(` ${phrase}`)) {
+      return normalized;
+    }
+  }
+
+  return normalized
+    .split(" ")
+    .filter(Boolean)
+    .map((word) => (word === "placements" ? "placement" : word))
     .join(" ")
     .trim();
 }
