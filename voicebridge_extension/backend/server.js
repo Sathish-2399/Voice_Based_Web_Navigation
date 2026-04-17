@@ -1,593 +1,374 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
+const path = require("path");
+const fs = require("fs");
+const { crawlSite, normalizeText, normalizeUrl } = require("./scanner");
 
 const app = express();
-const PORT = Number(process.env.PORT) || 5000;
+app.use(cors());
+app.use(express.json({ limit: "10mb" }));
+app.use(express.urlencoded({ extended: true, limit: "10mb" }));
 
-app.use((req, res, next) => {
-  const startedAt = Date.now();
-  console.log(`[VoiceBridge][backend] ${req.method} ${req.originalUrl} from ${req.ip}`);
+const PORT = process.env.PORT || 5000;
+const OUTPUT_FILE = path.join(__dirname, "site_data.json");
+const activeCrawls = new Set();
+const siteMemory = new Map();
 
-  res.on("finish", () => {
-    console.log(
-      `[VoiceBridge][backend] ${req.method} ${req.originalUrl} -> ${res.statusCode} in ${Date.now() - startedAt}ms`,
-    );
-  });
-
-  next();
-});
-
-app.use(
-  cors({
-    origin: "*",
-    methods: ["GET", "POST"],
-    allowedHeaders: ["Content-Type"],
-  }),
-);
-
-app.use(express.json({ limit: "1mb" }));
-
-app.use((error, req, res, next) => {
-  if (error instanceof SyntaxError && "body" in error) {
-    console.error("[VoiceBridge][backend] invalid JSON body", error.message);
-    return res.status(400).json({ error: "Invalid JSON body" });
-  }
-
-  next(error);
-});
-
-const NAVIGATION_SHORTCUTS = {
-  google: "https://www.google.com",
-  youtube: "https://www.youtube.com",
-  gmail: "https://mail.google.com",
-  github: "https://github.com",
-  linkedin: "https://www.linkedin.com",
-  leetcode: "https://leetcode.com",
-  problems: "https://leetcode.com/problemset/",
-  problemset: "https://leetcode.com/problemset/",
+const SCORING_CONFIG = {
+  WEIGHTS: {
+    PAGE_TITLE: 3,
+    PAGE_URL: 2,
+    NAV_TEXT: 4,
+    NAV_HREF: 2,
+    ACTION_TEXT: 1,
+    CONTENT: 0.25,
+    BEST_NAV_TEXT: 6,
+    BEST_NAV_HREF: 2,
+    BEST_NAV_PAGE_TITLE: 1,
+    BEST_ACTION_TEXT: 6,
+  },
+  THRESHOLDS: {
+    CLICK_ACTION: 12,
+    NAVIGATE_LINK: 12,
+    NAVIGATE_PAGE: 10,
+  },
+  CONFIDENCE_DIVISORS: {
+    ACTION: 20,
+    LINK: 20,
+    PAGE: 18,
+  },
+  MATCH_SCORES: {
+    EXACT_PHRASE: 8,
+    INCLUDES_PHRASE: 5,
+    EXACT_TOKEN: 4,
+    STARTS_WITH_TOKEN: 2,
+    INCLUDES_TOKEN: 1,
+  },
 };
 
-const FILL_VERBS = ["fill", "enter", "type", "set", "write", "put"];
-const CLICK_VERBS = ["click", "press", "select", "choose", "tap", "open"];
-const NAVIGATE_VERBS = ["go to", "navigate to", "visit", "take me to", "open"];
-const MIN_MATCH_SCORE = 0.5;
-const MIN_TOKEN_COVERAGE = 0.34;
-const MIN_CONFIDENCE_GAP = 0.04;
-const LEADING_COMMAND_FILLERS = new Set(["up", "page", "section", "please", "the"]);
-const TRAILING_COMMAND_NOISE = new Set(["page", "section", "please"]);
-const TARGET_HINT_PHRASES = ["clubs and chapters", "student activities", "department activities"];
+function searchInLightDOM(lightDOM, tokens) {
+  if (!lightDOM) return 0;
 
-app.get("/", (req, res) => {
-  res.send("VoiceBridge Backend is running");
-});
+  let score = 0;
 
-app.get("/test", (req, res) => {
-  console.log("[VoiceBridge][backend] test route hit");
-  res.status(200).send("Backend working");
-});
+  const allText = [
+    ...(lightDOM.links || []).map(l => l.text),
+    ...(lightDOM.buttons || []).map(b => b.text),
+    lightDOM.title || ""
+  ].join(" ").toLowerCase();
 
-app.post("/process", (req, res) => {
-  console.log("[VoiceBridge][backend] request body:", JSON.stringify(req.body, null, 2));
+  tokens.forEach(t => {
+    if (allText.includes(t)) score += 2;
+  });
 
-  const userText = normalizeText(req.body.cleanedCommand || req.body.message || "");
-  const elements = Array.isArray(req.body.elements) ? req.body.elements : [];
-  const inputs = Array.isArray(req.body.inputs) ? req.body.inputs : [];
+  return score;
+}
 
-  console.log("[VoiceBridge][backend] normalized command:", userText);
-  console.log(
-    `[VoiceBridge][backend] payload sizes: elements=${elements.length}, inputs=${inputs.length}`,
+function getOrigin(value) {
+  try {
+    return new URL(value).origin;
+  } catch {
+    return "";
+  }
+}
+
+function tokenize(value) {
+  return normalizeText(value)
+    .toLowerCase()
+    .replace(/[^\w\s/:.-]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function scoreTextMatch(targetText, tokens) {
+  const normalized = normalizeText(targetText).toLowerCase();
+  if (!normalized) return 0;
+
+  let score = 0;
+  const joinedTokens = tokens.join(" ");
+  if (joinedTokens && normalized === joinedTokens) score += SCORING_CONFIG.MATCH_SCORES.EXACT_PHRASE;
+  if (joinedTokens && normalized.includes(joinedTokens)) score += SCORING_CONFIG.MATCH_SCORES.INCLUDES_PHRASE;
+
+  for (const token of tokens) {
+    if (normalized === token) score += SCORING_CONFIG.MATCH_SCORES.EXACT_TOKEN;
+    else if (normalized.startsWith(token)) score += SCORING_CONFIG.MATCH_SCORES.STARTS_WITH_TOKEN;
+    else if (normalized.includes(token)) score += SCORING_CONFIG.MATCH_SCORES.INCLUDES_TOKEN;
+  }
+
+  return score;
+}
+
+function tokenCoverage(text, tokens) {
+  const normalized = normalizeText(text).toLowerCase();
+
+  let matched = 0;
+
+  for (const token of tokens) {
+    if (normalized.includes(token)) {
+      matched++;
+    }
+  }
+
+  return matched / tokens.length;
+}
+
+function scorePage(page, tokens) {
+  let score = 0;
+  score += scoreTextMatch(page.title, tokens) * SCORING_CONFIG.WEIGHTS.PAGE_TITLE;
+  score += scoreTextMatch(page.url, tokens) * SCORING_CONFIG.WEIGHTS.PAGE_URL;
+
+  for (const link of page.navigation || []) {
+    score += scoreTextMatch(link.text, tokens) * SCORING_CONFIG.WEIGHTS.NAV_TEXT;
+    score += scoreTextMatch(link.href, tokens) * SCORING_CONFIG.WEIGHTS.NAV_HREF;
+  }
+
+  for (const action of page.actions || []) {
+    score += scoreTextMatch(action.text, tokens) * SCORING_CONFIG.WEIGHTS.ACTION_TEXT;
+  }
+
+  for (const paragraph of page.content || []) {
+    score += scoreTextMatch(paragraph, tokens) * 0.25;
+  }
+
+  return score;
+}
+
+// function findBestNavigationTarget(pages, tokens) {
+//   let best = null;
+
+//   for (const page of pages) {
+//     for (const link of page.navigation || []) {
+//       let score = 0;
+//       score += scoreTextMatch(link.text, tokens) * SCORING_CONFIG.WEIGHTS.BEST_NAV_TEXT;
+//       score += scoreTextMatch(link.href, tokens) * SCORING_CONFIG.WEIGHTS.BEST_NAV_HREF;
+//       score += scoreTextMatch(page.title, tokens) * SCORING_CONFIG.WEIGHTS.BEST_NAV_PAGE_TITLE;
+//       if (!best || score > best.score) {
+//         best = { score, page, link };
+//       }
+//     }
+//   }
+
+//   return best && best.score > 0 ? best : null;
+// }
+
+function findBestPage(pages, tokens) {
+  let best = null;
+  for (const page of pages) {
+    const score = scorePage(page, tokens);
+    if (!best || score > best.score) {
+      best = { score, page };
+    }
+  }
+  return best && best.score > 0 ? best : null;
+}
+
+function findBestAction(currentPage, tokens) {
+  if (!currentPage) return null;
+
+  let best = null;
+  for (const action of currentPage.actions || []) {
+    const score = scoreTextMatch(action.text, tokens) * SCORING_CONFIG.WEIGHTS.BEST_ACTION_TEXT;
+    if (!best || score > best.score) {
+      best = { score, action };
+    }
+  }
+
+  return best && best.score > 0 ? best : null;
+}
+
+function resolvePagesForRequest(currentUrl, payloadSiteMemory) {
+  const origin = getOrigin(currentUrl);
+  const crawledPages = siteMemory.get(origin) || [];
+  if (crawledPages.length > 0) return crawledPages;
+  return Array.isArray(payloadSiteMemory) ? payloadSiteMemory : [];
+}
+
+function findBestNavigationPath(pages, tokens) {
+  const pageMap = new Map();
+  pages.forEach(p => pageMap.set(p.url, p));
+
+  const departments = tokens.filter(t =>
+    ["cse","aids","ece","eee","it","civil","mech"].includes(t)
   );
 
-  if (!userText) {
-    return res.json({ action: "UNKNOWN" });
-  }
+  const subpages = tokens.filter(t =>
+    ["placement","placements"].includes(t)
+  );
 
-  const fillIntent = parseFillIntent(userText);
-  if (fillIntent) {
-    const fieldMatch = findBestLabelMatch(fillIntent.field, inputs, "label");
-    if (!isConfidentMatch(fieldMatch)) {
-      return res.json({ action: "UNKNOWN" });
+  let bestPath = null;
+
+  for (const startPage of pages) {
+
+    const pageText = (startPage.title + " " + startPage.url).toLowerCase();
+
+    // ✅ STEP 1: FILTER BY DEPARTMENT (VERY IMPORTANT)
+    if (departments.length > 0) {
+      const matchDept = departments.some(d => pageText.includes(d));
+      if (!matchDept) continue;
     }
 
-    return res.json({
-      action: "FILL_FIELD",
-      field: fieldMatch?.id || fieldMatch?.name || fieldMatch?.label || fillIntent.field,
-      target: fieldMatch?.label || fillIntent.field,
-      value: fillIntent.value,
-      feedback: `Filling ${fieldMatch?.label || fillIntent.field}.`,
-    });
-  }
+    let coverage = tokenCoverage(startPage.title + " " + startPage.url, tokens);
 
-  const directNavigation = findDirectNavigation(userText);
-  if (directNavigation) {
-    return res.json({
-      action: "NAVIGATE",
-      page: directNavigation.url,
-      target: directNavigation.target,
-      feedback: `Opening ${directNavigation.target}.`,
-    });
-  }
+    // ❌ skip if not all tokens matched
+    if (tokens.length > 1 && coverage < 1) continue;
 
-  const clickTarget = extractCommandTarget(userText, CLICK_VERBS);
-  if (clickTarget) {
-    const match = findBestLabelMatch(clickTarget, elements, "text");
-    console.log("Click target:", clickTarget, "Best match:", summarizeMatch(match));
-    if (isConfidentMatch(match)) {
-      return res.json({
-        action: "CLICK_ELEMENT",
-        target: match.text,
-        feedback: `Opening ${match.text}.`,
-      });
-    }
-  }
+    let firstScore = coverage * 10;
 
-  const navigateTarget = extractCommandTarget(userText, NAVIGATE_VERBS);
-  if (navigateTarget) {
-    const match = findBestLabelMatch(navigateTarget, elements, "text");
-    console.log("Navigate target:", navigateTarget, "Best match:", summarizeMatch(match));
-    if (isConfidentMatch(match)) {
-      return res.json({
-        action: "CLICK_ELEMENT",
-        target: match.text,
-        feedback: `Opening ${match.text}.`,
-      });
-    }
-  }
+    for (const link of startPage.navigation || []) {
 
-  const looseElementMatch = findBestLabelMatch(userText, elements, "text");
-  console.log("Loose target:", userText, "Best match:", summarizeMatch(looseElementMatch));
-  if (isConfidentMatch(looseElementMatch)) {
-    return res.json({
-      action: "CLICK_ELEMENT",
-      target: looseElementMatch.text,
-      feedback: `Opening ${looseElementMatch.text}.`,
-    });
-  }
+      const linkText = (link.text + " " + link.href).toLowerCase();
 
-  return res.json({ action: "UNKNOWN" });
-});
+      let linkTextFull = link.text + " " + link.href;
 
-function parseFillIntent(text) {
-  const pattern =
-    /(?:fill|enter|type|set|write|put)\s+(.+?)\s+(?:with|as|to)\s+(.+)/;
-  const match = text.match(pattern);
+let coverage = tokenCoverage(linkTextFull, tokens);
 
-  if (match) {
-    return {
-      field: match[1].trim(),
-      value: match[2].trim(),
-    };
-  }
+// ❌ enforce full match for multi-word commands
+if (tokens.length > 1 && coverage < 1) continue;
 
-  for (const verb of FILL_VERBS) {
-    if (text.startsWith(`${verb} `)) {
-      const remainder = text.slice(verb.length).trim();
-      const words = remainder.split(" ");
+let secondScore = coverage * 10;
 
-      if (words.length >= 2) {
-        return {
-          field: words[0],
-          value: words.slice(1).join(" "),
+      // ✅ BOOST placement inside correct dept
+      if (subpages.length > 0 && linkText.includes("placement")) {
+        secondScore += 10;
+      }
+
+      // ❌ PENALIZE wrong department links
+      if (departments.length > 0) {
+        const wrongDept = ["cse","aids","ece","eee","it","civil","mech"]
+          .filter(d => !departments.includes(d));
+
+        if (wrongDept.some(d => linkText.includes(d))) {
+          secondScore -= 15;
+        }
+      }
+
+      const totalScore = firstScore + secondScore;
+
+      if (!bestPath || totalScore > bestPath.score) {
+        bestPath = {
+          score: totalScore,
+          steps: [
+            { page: startPage.url },
+            { page: link.href, text: link.text }
+          ]
         };
       }
     }
   }
 
-  return null;
+  return bestPath;
 }
 
-function findDirectNavigation(text) {
-  const target = cleanCommandTarget(extractCommandTarget(text, NAVIGATE_VERBS) || text);
+app.get("/test", (_req, res) => {
+  res.type("text/plain").send("ok");
+});
 
-  if (NAVIGATION_SHORTCUTS[target]) {
-    return { target, url: NAVIGATION_SHORTCUTS[target] };
+app.post("/crawl", async (req, res) => {
+  const url = normalizeUrl(req.body?.url);
+  if (!url) {
+    return res.status(400).json({ error: "Valid URL is required" });
   }
 
-  if (/^[a-z0-9-]+\.[a-z]{2,}$/i.test(target.replace(/\s+/g, ""))) {
-    return {
-      target,
-      url: `https://${target.replace(/\s+/g, "")}`,
-    };
+  const origin = getOrigin(url);
+  if (activeCrawls.has(origin)) {
+    return res.json({ status: "already_running", message: `Crawl already in progress for ${origin}` });
   }
 
-  return null;
-}
+  activeCrawls.add(origin);
 
-function extractCommandTarget(text, verbs) {
-  const normalizedText = normalizeText(text);
-  const orderedVerbs = [...verbs].sort((left, right) => right.length - left.length);
+  try {
+    const pages = await crawlSite(url, {
+      maxPages: Number(req.body?.maxPages) || 50,
+      maxDepth: Number(req.body?.maxDepth) || 3,
+      outputFile: OUTPUT_FILE,
+    });
 
-  for (const verb of orderedVerbs) {
-    if (normalizedText.startsWith(verb)) {
-      const rawTarget = normalizedText.slice(verb.length).trim();
-      const cleanedTarget = cleanCommandTarget(rawTarget);
+    siteMemory.set(origin, pages);
+    fs.writeFileSync(OUTPUT_FILE, JSON.stringify(pages, null, 2));
 
-      console.log("[VoiceBridge][backend] extracted command target", {
-        original: text,
-        verb,
-        rawTarget,
-        cleanedTarget,
-        tokens: tokenize(cleanedTarget),
-      });
+    return res.json({
+      status: "completed",
+      origin,
+      pages: pages.length,
+      outputFile: OUTPUT_FILE,
+    });
+  } catch (error) {
+    return res.status(500).json({ error: error.message });
+  } finally {
+    activeCrawls.delete(origin);
+  }
+});
 
-      return cleanedTarget;
-    }
+app.post("/process", async (req, res) => {
+  const transcript = req.body?.transcript || req.body?.message || "";
+  const parsedIntent = req.body?.parsedIntent || {};
+  const currentUrl = normalizeUrl(req.body?.currentUrl || req.body?.url);
+  const currentPage = req.body?.currentPage || null;
+
+  if (!transcript || !currentUrl) {
+    return res.status(400).json({ action: "UNKNOWN", feedback: "Missing transcript or current URL." });
   }
 
-  return "";
-}
+  const tokens = Array.from(
+    new Set([
+      ...tokenize(transcript),
+      ...tokenize(parsedIntent.target),
+      ...tokenize(parsedIntent.mainTarget),
+      ...tokenize(parsedIntent.deptContext),
+      ...tokenize(parsedIntent.subPage),
+    ])
+  );
 
-function cleanCommandTarget(value) {
-  const words = normalizeText(value)
-    .split(" ")
-    .filter(Boolean);
+  const lightDOMScore = searchInLightDOM(req.body.lightDOM, tokens);
 
-  while (words.length > 0 && LEADING_COMMAND_FILLERS.has(words[0])) {
-    words.shift();
-  }
-
-  while (words.length > 0 && TRAILING_COMMAND_NOISE.has(words[words.length - 1])) {
-    words.pop();
-  }
-
-  return normalizeSemanticTarget(words.join(" "));
-}
-
-function findBestLabelMatch(target, items, field) {
-  const normalizedTarget = normalizeTarget(target);
-  const rankedMatches = [];
-  const targetTokens = tokenize(normalizedTarget);
-  const isMultiWordTarget = targetTokens.length > 1;
-
-  console.log("[VoiceBridge][backend] matching target", {
-    target,
-    cleanedTarget: normalizedTarget,
-    tokens: targetTokens,
-  });
-
-  for (const item of items) {
-    const label = normalizeText(item[field] || "");
-    if (!label) {
-      continue;
-    }
-
-    const combinedText = normalizeText(item.combinedText || "");
-    const normalizedContext = normalizeText(item.context || "");
-    const hrefTokens = normalizeText(item.hrefTokens || item.href || "");
-
-    const metrics = buildMatchMetrics(
-      normalizedTarget,
-      `${label} ${combinedText}`.trim(),
-      `${normalizedContext} ${hrefTokens}`.trim(),
-    );
-    let score = metrics.score;
-    let phraseMatchScore = 0;
-
-    const exactLabelPhraseMatch = label === normalizedTarget;
-    const exactCombinedPhraseMatch = combinedText === normalizedTarget;
-    const fullLabelPhraseMatch =
-      Boolean(normalizedTarget) && label.includes(normalizedTarget);
-    const fullCombinedPhraseMatch =
-      Boolean(normalizedTarget) && combinedText.includes(normalizedTarget);
-    const fullHrefPhraseMatch =
-      Boolean(normalizedTarget) && hrefTokens.includes(normalizedTarget);
-
-    if (exactLabelPhraseMatch) {
-      phraseMatchScore += 1.8;
-    }
-
-    if (exactCombinedPhraseMatch) {
-      phraseMatchScore += 1.5;
-    }
-
-    if (fullLabelPhraseMatch) {
-      phraseMatchScore += isMultiWordTarget ? 1.4 : 0.2;
-    }
-
-    if (fullCombinedPhraseMatch) {
-      phraseMatchScore += isMultiWordTarget ? 1.1 : 0.15;
-    }
-
-    if (fullHrefPhraseMatch) {
-      phraseMatchScore += isMultiWordTarget ? 0.9 : 0.35;
-    }
-
-    score += phraseMatchScore;
-
-    const labelTokens = tokenize(label);
-    const combinedTokens = tokenize(combinedText);
-    const matchedTokenCount = Math.max(
-      countMatchedTokens(targetTokens, labelTokens),
-      countMatchedTokens(targetTokens, combinedTokens),
-    );
-    const allTokensMatch =
-      targetTokens.length > 0 && matchedTokenCount === targetTokens.length;
-    const partialTokenMatch = matchedTokenCount > 0 && !allTokensMatch;
-
-    if (normalizedTarget.length >= 3 && label.startsWith(normalizedTarget)) {
-      score += 0.15;
-    }
-
-    if (normalizedTarget.length >= 3 && hrefTokens.includes(`${normalizedTarget}s`)) {
-      score += 0.2;
-    }
-
-    if (normalizedContext && normalizedContext.includes(normalizedTarget)) {
-      score += 0.08;
-    }
-
-    if (allTokensMatch) {
-      score += isMultiWordTarget ? 0.9 : 0.25;
-    }
-
-    if (isMultiWordTarget && partialTokenMatch) {
-      score -= 0.35;
-    }
-
-    if (isMultiWordTarget && matchedTokenCount === 1) {
-      score -= 0.2;
-    }
-
-    rankedMatches.push({
-      ...item,
-      score,
-      phraseMatchScore,
-      matchedTokenCount,
-      allTokensMatch,
-      tokenCoverage: metrics.tokenCoverage,
-      exactPhraseMatch: metrics.exactPhraseMatch,
-      targetTokenCount: metrics.targetTokenCount,
-      labelTokenCount: metrics.labelTokenCount,
-      targetLength: metrics.targetLength,
+  const localAction = findBestAction(currentPage, tokens);
+  if (localAction && localAction.score >= SCORING_CONFIG.THRESHOLDS.CLICK_ACTION) {
+    return res.json({
+      action: "CLICK_ELEMENT",
+      buttonText: localAction.action.text,
+      confidence: Math.min(0.99, localAction.score / SCORING_CONFIG.CONFIDENCE_DIVISORS.ACTION),
+      feedback: `Opening ${localAction.action.text}.`,
     });
   }
 
-  rankedMatches.sort((left, right) => right.score - left.score);
+  const pages = resolvePagesForRequest(currentUrl, req.body?.siteMemory);
+  const bestPath = findBestNavigationPath(pages, tokens);
 
-  if (isMultiWordTarget && rankedMatches.length > 0) {
-    console.log(
-      "[VoiceBridge][backend] multi-word label ranking",
-      rankedMatches.slice(0, 3).map((match) => ({
-        text: match.text || match.label,
-        score: Number(match.score.toFixed(3)),
-        tokenCoverage: Number(match.tokenCoverage.toFixed(3)),
-        phraseMatchScore: Number(match.phraseMatchScore.toFixed(3)),
-        matchedTokenCount: match.matchedTokenCount,
-        allTokensMatch: match.allTokensMatch,
-      })),
-    );
-  }
+if (bestPath && bestPath.score >= SCORING_CONFIG.THRESHOLDS.NAVIGATE_LINK) {
+  const finalStep = bestPath.steps[bestPath.steps.length - 1];
 
-  if (!rankedMatches.length) {
-    return null;
-  }
+  console.log("[VB][PATH SELECTED]:", bestPath);
 
-  const [bestMatch, secondMatch] = rankedMatches;
-  return {
-    ...bestMatch,
-    gap: secondMatch ? bestMatch.score - secondMatch.score : 1,
-  };
+  return res.json({
+    action: "NAVIGATE",
+    target_url: finalStep.page,
+    page: finalStep.page,
+    target: finalStep.text || finalStep.page,
+    confidence: Math.min(0.99, bestPath.score / 25),
+    feedback: `Opening ${finalStep.text || "page"}.`,
+  });
 }
 
-function normalizeTarget(value) {
-  return normalizeText(value)
-    .split(" ")
-    .filter(
-      (word) =>
-        word &&
-        !["please", "the", "a", "an", "me", "my", "to", "for", "page"].includes(word),
-      )
-      .join(" ")
-      .trim();
-}
-
-function normalizeSemanticTarget(value) {
-  const normalized = normalizeTarget(value);
-
-  for (const phrase of TARGET_HINT_PHRASES) {
-    if (normalized === phrase || normalized.endsWith(` ${phrase}`)) {
-      return normalized;
-    }
+  const bestPage = findBestPage(pages, tokens);
+  if (bestPage && bestPage.score >= SCORING_CONFIG.THRESHOLDS.NAVIGATE_PAGE) {
+    return res.json({
+      action: "NAVIGATE",
+      target_url: bestPage.page.url,
+      page: bestPage.page.url,
+      target: bestPage.page.title || bestPage.page.url,
+      confidence: Math.min(0.95, bestPage.score / SCORING_CONFIG.CONFIDENCE_DIVISORS.PAGE),
+      feedback: `Opening ${bestPage.page.title || "page"}.`,
+    });
   }
 
-  return normalized
-    .split(" ")
-    .filter(Boolean)
-    .map((word) => (word === "placements" ? "placement" : word))
-    .join(" ")
-    .trim();
-}
+  return res.json({
+    action: "UNKNOWN",
+    confidence: 0,
+    feedback: "No matching navigation target found.",
+  });
+});
 
-function normalizeText(value) {
-  return String(value || "")
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[^\w\s.:/@-]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function similarity(left, right) {
-  if (!left || !right) {
-    return 0;
-  }
-
-  if (left === right) {
-    return 1;
-  }
-
-  if (left.includes(right) || right.includes(left)) {
-    return Math.min(left.length, right.length) / Math.max(left.length, right.length);
-  }
-
-  const distance = levenshtein(left, right);
-  return 1 - distance / Math.max(left.length, right.length, 1);
-}
-
-function buildMatchMetrics(target, primaryLabel, secondaryLabel) {
-  const targetTokens = tokenize(target);
-  const primaryTokens = tokenize(primaryLabel);
-  const secondaryTokens = tokenize(secondaryLabel);
-  const primaryCoverage = computeTokenCoverage(targetTokens, primaryTokens);
-  const secondaryCoverage = computeTokenCoverage(targetTokens, secondaryTokens);
-  const tokenCoverage = Math.max(primaryCoverage, secondaryCoverage);
-  const baseSimilarity = Math.max(
-    similarity(target, primaryLabel),
-    similarity(target, secondaryLabel),
-  );
-  const exactPhraseMatch =
-    primaryLabel.includes(target) || secondaryLabel.includes(target);
-
-  let score = baseSimilarity * 0.45 + tokenCoverage * 0.45;
-
-  if (exactPhraseMatch) {
-    score += 0.15;
-  }
-
-  if (tokenCoverage === 1 && primaryTokens.length >= targetTokens.length) {
-    score += Math.min(0.12, (targetTokens.length / Math.max(primaryTokens.length, 1)) * 0.12);
-  }
-
-  if (targetTokens.length > 1 && tokenCoverage < 1) {
-    score -= 0.18;
-  }
-
-  return {
-    score,
-    tokenCoverage,
-    exactPhraseMatch,
-    targetTokenCount: targetTokens.length,
-    labelTokenCount: primaryTokens.length,
-    targetLength: target.length,
-  };
-}
-
-function computeTokenCoverage(targetTokens, labelTokens) {
-  if (!targetTokens.length || !labelTokens.length) {
-    return 0;
-  }
-
-  const matchedCount = countMatchedTokens(targetTokens, labelTokens);
-
-  return matchedCount / targetTokens.length;
-}
-
-function countMatchedTokens(targetTokens, labelTokens) {
-  if (!targetTokens.length || !labelTokens.length) {
-    return 0;
-  }
-
-  return targetTokens.filter((token) =>
-    labelTokens.some((labelToken) => tokenMatch(token, labelToken)),
-  ).length;
-}
-
-function tokenMatch(left, right) {
-  if (!left || !right) {
-    return false;
-  }
-
-  if (left === right) {
-    return true;
-  }
-
-  if (left.length >= 4 && right.includes(left)) {
-    return true;
-  }
-
-  if (right.length >= 4 && left.includes(right)) {
-    return true;
-  }
-
-  return similarity(left, right) >= 0.8;
-}
-
-function tokenize(value) {
-  const normalizedValue = normalizeTarget(value);
-  return normalizedValue ? normalizedValue.match(/[^\s]+/g) || [] : [];
-}
-
-function isConfidentMatch(match) {
-  if (!match) {
-    return false;
-  }
-
-  if (match.score < MIN_MATCH_SCORE) {
-    return false;
-  }
-
-  if (
-    match.targetTokenCount === 1 &&
-    match.targetLength >= 3 &&
-    match.score >= 0.72
-  ) {
-    return true;
-  }
-
-  if (match.tokenCoverage < MIN_TOKEN_COVERAGE && !match.exactPhraseMatch) {
-    return false;
-  }
-
-  if (
-    match.targetTokenCount > 1 &&
-    match.tokenCoverage < 1 &&
-    !match.exactPhraseMatch
-  ) {
-    return false;
-  }
-
-  if (match.gap < MIN_CONFIDENCE_GAP && match.score < 0.9) {
-    return false;
-  }
-
-  return true;
-}
-
-function summarizeMatch(match) {
-  if (!match) {
-    return null;
-  }
-
-  return {
-    text: match.text || match.label,
-    score: Number(match.score?.toFixed(3)),
-    tokenCoverage: Number(match.tokenCoverage?.toFixed(3)),
-    phraseMatchScore: Number(match.phraseMatchScore?.toFixed(3) || 0),
-    matchedTokenCount: match.matchedTokenCount || 0,
-    allTokensMatch: Boolean(match.allTokensMatch),
-    exactPhraseMatch: match.exactPhraseMatch,
-    gap: Number(match.gap?.toFixed(3)),
-  };
-}
-
-function levenshtein(left, right) {
-  const rows = left.length + 1;
-  const cols = right.length + 1;
-  const matrix = Array.from({ length: rows }, () => Array(cols).fill(0));
-
-  for (let i = 0; i < rows; i += 1) {
-    matrix[i][0] = i;
-  }
-
-  for (let j = 0; j < cols; j += 1) {
-    matrix[0][j] = j;
-  }
-
-  for (let i = 1; i < rows; i += 1) {
-    for (let j = 1; j < cols; j += 1) {
-      const cost = left[i - 1] === right[j - 1] ? 0 : 1;
-      matrix[i][j] = Math.min(
-        matrix[i - 1][j] + 1,
-        matrix[i][j - 1] + 1,
-        matrix[i - 1][j - 1] + cost,
-      );
-    }
-  }
-
-  return matrix[rows - 1][cols - 1];
-}
-
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`[VoiceBridge][backend] listening on http://localhost:${PORT}`);
-  console.log(`[VoiceBridge][backend] test endpoint: http://localhost:${PORT}/test`);
+app.listen(PORT, () => {
+  console.log(`VoiceBridge server running on port ${PORT}`);
 });

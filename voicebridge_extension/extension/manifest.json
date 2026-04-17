@@ -3,8 +3,10 @@
   "name": "VoiceBridge Accessibility Tool",
   "version": "1.0",
   "description": "AI-powered Tamil & English Voice Web Navigation",
-  "permissions": ["activeTab", "scripting", "storage"],
+  "permissions": ["activeTab", "scripting", "storage", "tabs","downloads"],
   "host_permissions": [
+    "http://*/*",
+    "https://*/*",
     "http://localhost:5000/*",
     "http://127.0.0.1:5000/*"
   ],

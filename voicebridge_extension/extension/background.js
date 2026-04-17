@@ -1,175 +1,248 @@
-const BACKEND_CANDIDATES = [
-  "http://localhost:5000",
-  "http://127.0.0.1:5000",
-];
-const DEFAULT_RETRY_ATTEMPTS = 3;
-const RETRY_DELAY_MS = 1200;
+"use strict";
 
-console.log("[VoiceBridge][background] service worker started");
+const BACKEND_CANDIDATES = ["http://localhost:5000", "http://127.0.0.1:5000"];
+const DEFAULT_RETRY = 3;
+const RETRY_DELAY_MS = 1200;
+const KEY_MEMORY = "voicebridgeMemory";
 
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
-  if (request?.action !== "PROCESS_COMMAND") {
-    return false;
-  }
+  const { action, payload } = request || {};
 
-  processBackendRequest(request.payload, sender)
-    .then((result) => sendResponse(result))
-    .catch((error) => {
-      console.error("[VoiceBridge][background] unexpected processing error:", error);
-      sendResponse({
-        ok: false,
-        error: error.message || "Unknown background error",
-        details: serializeError(error),
-      });
+  if (action === "DOWNLOAD_ELEMENTS") {
+    const json = JSON.stringify(request.data, null, 2);
+
+    // Convert to base64 (service workers don't support createObjectURL)
+    const base64 = btoa(unescape(encodeURIComponent(json)));
+    const dataUrl = "data:application/json;base64," + base64;
+
+    const filename =
+      "elements_" +
+      (request.data?.url || "page")
+        .replace(/https?:\/\//, "")
+        .replace(/[^a-z0-9]/gi, "_")
+        .slice(0, 60) +
+      "_" +
+      Date.now() +
+      ".json";
+
+    chrome.downloads.download({ url: dataUrl, filename, saveAs: false }, () => {
+      if (chrome.runtime.lastError) {
+        console.error(
+          "[VB] Download failed:",
+          chrome.runtime.lastError.message,
+        );
+      }
     });
 
-  return true;
+    sendResponse({ ok: true });
+    return true;
+  }
+  if (action === "PROCESS_COMMAND") {
+    processBackendRequest(payload, sender?.tab?.url)
+      .then((data) => sendResponse({ ok: true, data }))
+      .catch((error) => sendResponse({ ok: false, error: error.message }));
+    return true;
+  }
+
+  if (action === "REGISTER_PAGE_CONTEXT") {
+    registerPageContext(payload)
+      .then((data) => sendResponse({ ok: true, data }))
+      .catch((error) => sendResponse({ ok: false, error: error.message }));
+    return true;
+  }
+
+  if (action === "GET_SITE_MEMORY") {
+    getSiteMemory(payload?.origin || sender?.tab?.url)
+      .then((data) => sendResponse({ ok: true, data }))
+      .catch((error) => sendResponse({ ok: false, error: error.message }));
+    return true;
+  }
+
+  if (action === "CRAWL_WEBSITE") {
+    triggerBackendCrawl(
+      request?.url || sender?.tab?.url,
+      request?.options || {},
+    )
+      .then((data) => sendResponse({ ok: true, data }))
+      .catch((error) => sendResponse({ ok: false, error: error.message }));
+    return true;
+  }
+
+  return false;
 });
 
-async function processBackendRequest(payload, sender) {
-  const attempts = [];
-  const retryAttempts = Number.isInteger(payload?.retryAttempts)
-    ? payload.retryAttempts
-    : DEFAULT_RETRY_ATTEMPTS;
+chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+  if (changeInfo.status !== "complete" || !tab?.url) return;
+  if (!isHomepage(tab.url)) return;
+  void triggerBackendCrawl(tab.url, {});
+});
 
-  console.log("[VoiceBridge][background] processing command", {
-    tabId: sender?.tab?.id || null,
-    pageUrl: payload?.url || "",
-    retryAttempts,
-  });
+async function processBackendRequest(payload, fallbackUrl) {
+  const currentUrl = normalizeUrl(
+    payload?.currentUrl || payload?.url || fallbackUrl,
+  );
+  const siteMemory = await getSiteMemory(currentUrl);
+  const requestPayload = {
+    ...payload,
+    currentUrl,
+    url: currentUrl,
+    siteMemory: siteMemory.pages,
+  };
 
-  for (const baseUrl of BACKEND_CANDIDATES) {
-    const testUrl = `${baseUrl}/test`;
-
+  for (const base of BACKEND_CANDIDATES) {
     try {
-      const healthResponse = await fetchWithTimeout(testUrl, {
-        method: "GET",
-        headers: { Accept: "text/plain" },
-      });
-
-      if (!healthResponse.ok) {
-        attempts.push({
-          baseUrl,
-          stage: "healthcheck",
-          status: healthResponse.status,
-          statusText: healthResponse.statusText,
-          error: `Healthcheck failed with status ${healthResponse.status}`,
-        });
-        continue;
-      }
-
-      console.log(`[VoiceBridge][background] backend reachable at ${baseUrl}`);
-      return await postProcessWithRetry(baseUrl, payload, retryAttempts);
+      const health = await fetchTimeout(
+        `${base}/test`,
+        { method: "GET" },
+        5000,
+      );
+      if (!health.ok) continue;
+      return await postWithRetry(
+        `${base}/process`,
+        requestPayload,
+        DEFAULT_RETRY,
+      );
     } catch (error) {
-      const details = serializeError(error);
-      attempts.push({
-        baseUrl,
-        stage: "healthcheck",
-        ...details,
-      });
-      console.error(`[VoiceBridge][background] backend healthcheck failed for ${baseUrl}:`, error);
+      console.warn("[VB][bg] backend unavailable:", base, error.message);
     }
   }
 
-  return {
-    ok: false,
-    error: "Backend unavailable",
-    details: {
-      attempts,
-      advice: [
-        "Make sure the Node backend is running on port 5000.",
-        "Open http://localhost:5000/test in a browser and confirm it returns Backend working.",
-        "If localhost fails, try 127.0.0.1:5000.",
-        "Reload the extension after changing manifest permissions.",
-      ],
-    },
-  };
+  throw new Error("Backend unavailable");
 }
 
-async function postProcessWithRetry(baseUrl, payload, retryAttempts) {
-  let lastError = null;
+async function triggerBackendCrawl(url, options) {
+  const targetUrl = normalizeUrl(url);
+  if (!targetUrl) throw new Error("Invalid crawl URL");
 
-  for (let attempt = 1; attempt <= retryAttempts; attempt += 1) {
+  for (const base of BACKEND_CANDIDATES) {
     try {
-      console.log(`[VoiceBridge][background] POST /process attempt ${attempt}/${retryAttempts}`);
-      const response = await fetchWithTimeout(`${baseUrl}/process`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
+      const response = await fetchTimeout(
+        `${base}/crawl`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url: targetUrl, ...options }),
         },
-        body: JSON.stringify(payload),
-      });
-
-      const responseText = await response.text();
-      let data = null;
-
-      try {
-        data = responseText ? JSON.parse(responseText) : null;
-      } catch (error) {
-        throw new Error(
-          `Backend returned non-JSON response from ${baseUrl}/process: ${responseText || "<empty>"}`,
-        );
-      }
-
-      if (!response.ok) {
-        throw new Error(
-          `Backend returned HTTP ${response.status} ${response.statusText}: ${responseText}`,
-        );
-      }
-
-      console.log("[VoiceBridge][background] backend response received", data);
-      return {
-        ok: true,
-        baseUrl,
-        data,
-      };
-    } catch (error) {
-      lastError = error;
-      console.error(
-        `[VoiceBridge][background] POST /process failed on attempt ${attempt}/${retryAttempts}:`,
-        error,
+        65000,
       );
 
-      if (attempt < retryAttempts) {
+      const data = await response.json();
+      if (!response.ok) throw new Error(data?.error || "Crawl failed");
+      return data;
+    } catch (error) {
+      console.warn("[VB][bg] crawl request failed:", base, error.message);
+    }
+  }
+
+  throw new Error("Unable to start backend crawl");
+}
+
+async function registerPageContext(payload) {
+  const page = payload?.page;
+  const url = normalizeUrl(payload?.url || page?.url);
+  if (!url || !page) throw new Error("Missing page context");
+
+  const origin = new URL(url).origin;
+  const memory = await loadObject(KEY_MEMORY);
+  const sitePages = memory[origin] || {};
+  sitePages[url] = {
+  ...page,
+  lightDOM: payload.lightDOM || page.lightDOM,
+  url,
+  registeredAt: new Date().toISOString(),
+};
+
+  await saveObject(KEY_MEMORY, { ...memory, [origin]: sitePages });
+  return { origin, totalPages: Object.keys(sitePages).length };
+}
+
+async function getSiteMemory(originOrUrl) {
+  const origin = resolveOrigin(originOrUrl);
+  const memory = await loadObject(KEY_MEMORY);
+  const pages = Object.values(memory[origin] || {});
+  return { origin, pages };
+}
+
+async function loadObject(key) {
+  const stored = await chrome.storage.local.get(key);
+  return stored[key] || {};
+}
+
+async function saveObject(key, value) {
+  await chrome.storage.local.set({ [key]: value });
+}
+
+async function postWithRetry(url, payload, retries) {
+  let lastError = null;
+
+  for (let attempt = 1; attempt <= retries; attempt += 1) {
+    try {
+      const response = await fetchTimeout(
+        url,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        },
+        65000,
+      );
+
+      const data = await response.json();
+      if (!response.ok) {
+        throw new Error(data?.error || `HTTP ${response.status}`);
+      }
+
+      return data;
+    } catch (error) {
+      lastError = error;
+      if (attempt < retries) {
         await delay(RETRY_DELAY_MS);
       }
     }
   }
 
-  return {
-    ok: false,
-    error: lastError?.message || "Backend request failed",
-    details: serializeError(lastError),
-  };
+  throw lastError || new Error("Backend request failed");
 }
 
-async function fetchWithTimeout(url, options = {}, timeoutMs = 5000) {
+async function fetchTimeout(url, options = {}, timeoutMs = 5000) {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
 
   try {
-    return await fetch(url, {
-      ...options,
-      signal: controller.signal,
-    });
+    return await fetch(url, { ...options, signal: controller.signal });
   } finally {
     clearTimeout(timeoutId);
   }
 }
 
-function delay(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+function normalizeUrl(value, base) {
+  try {
+    const url = base ? new URL(value, base) : new URL(value);
+    if (!["http:", "https:"].includes(url.protocol)) return "";
+    url.hash = "";
+    return url.href;
+  } catch {
+    return "";
+  }
 }
 
-function serializeError(error) {
-  if (!error) {
-    return { message: "Unknown error" };
+function resolveOrigin(value) {
+  try {
+    return new URL(value).origin;
+  } catch {
+    return value || "";
   }
+}
 
-  return {
-    name: error.name || "Error",
-    message: error.message || String(error),
-    stack: error.stack || "",
-  };
+function isHomepage(value) {
+  try {
+    const url = new URL(value);
+    return !url.pathname || url.pathname === "/";
+  } catch {
+    return false;
+  }
+}
+
+function delay(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
