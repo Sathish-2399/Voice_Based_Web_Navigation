@@ -1,0 +1,42 @@
+{
+  "_info": {
+    "tool": "dom_scanner_crawl",
+    "startUrl": "https://nec.edu.in/",
+    "pagesScanned": 1,
+    "scrapedAt": "2026-04-21T07:09:20.740Z",
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\crawl_https_nec_edu_in_1776755360740.json"
+  },
+  "pages": [
+    {
+      "meta": {
+        "title": "nec.edu.in",
+        "url": "https://nec.edu.in/",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-21T07:09:20.567Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "Checking the proxy and the firewall",
+          "href": "chrome-error://chromewebdata/#buttons",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "This site can’t be reached",
+          "id": null
+        }
+      ],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "This site can’t be reached nec.edu.in took too long to respond. Try: Checking the connection Checking the proxy and the firewall Running Windows Network Diagnostics ERR_TIMED_OUT Reload Details Check your Internet connection Check any cables and reboot any routers, modems, or other network devices you may be using. Allow Chromium to access the network in your firewall or antivirus settings. If it is already listed as a program allowed to access the network, try removing it from the list and adding it again. If you use a proxy server… Go to the Chromium menu > Settings > System > Open your computer's proxy settings > Network & internet > Proxy and deselect \"Automatically detect settings\". nec.edu.in took too long to respond."
+    }
+  ]
+}

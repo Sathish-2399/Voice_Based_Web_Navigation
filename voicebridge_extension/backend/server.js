@@ -3,7 +3,8 @@ const express = require("express");
 const cors = require("cors");
 const path = require("path");
 const fs = require("fs");
-const { crawlSite, normalizeText, normalizeUrl } = require("./scanner");
+const { normalizeText, normalizeUrl } = require("./scanner");
+const { scanDomSite, scanSinglePage } = require("./domScanner");
 
 const app = express();
 app.use(cors());
@@ -12,6 +13,7 @@ app.use(express.urlencoded({ extended: true, limit: "10mb" }));
 
 const PORT = process.env.PORT || 5000;
 const OUTPUT_FILE = path.join(__dirname, "site_data.json");
+const SCAN_OUTPUT_DIR = path.join(__dirname, "scans");
 const activeCrawls = new Set();
 const siteMemory = new Map();
 
@@ -264,7 +266,7 @@ app.get("/test", (_req, res) => {
   res.type("text/plain").send("ok");
 });
 
-app.post("/crawl", async (req, res) => {
+async function runDomScan(req, res) {
   const url = normalizeUrl(req.body?.url);
   if (!url) {
     return res.status(400).json({ error: "Valid URL is required" });
@@ -278,11 +280,12 @@ app.post("/crawl", async (req, res) => {
   activeCrawls.add(origin);
 
   try {
-    const pages = await crawlSite(url, {
-      maxPages: Number(req.body?.maxPages) || 50,
-      maxDepth: Number(req.body?.maxDepth) || 3,
-      outputFile: OUTPUT_FILE,
-    });
+    const result = await scanDomSite(url, {
+  fastMode: Boolean(req.body?.fastMode),
+  outputDir: SCAN_OUTPUT_DIR,
+  maxPages: req.body?.maxPages || 10  // Control crawl depth
+});
+    const pages = result.pages || [];
 
     siteMemory.set(origin, pages);
     fs.writeFileSync(OUTPUT_FILE, JSON.stringify(pages, null, 2));
@@ -290,13 +293,55 @@ app.post("/crawl", async (req, res) => {
     return res.json({
       status: "completed",
       origin,
+      mode: "dom_scan",
+      url,
       pages: pages.length,
-      outputFile: OUTPUT_FILE,
+      elapsedSeconds: result.elapsedSeconds,
+      outputFile: result.fileInfo.absolutePath,
+      outputFilename: result.fileInfo.filename,
+      sizeKB: result.sizeKB,
+      scan: result.output,
     });
   } catch (error) {
+    console.error("[VB][DOM_SCAN] Failed:", error.message);
     return res.status(500).json({ error: error.message });
   } finally {
     activeCrawls.delete(origin);
+  }
+}
+
+app.post("/crawl", runDomScan);
+app.post("/scan-dom", runDomScan);
+
+app.get("/scan-latest", (_req, res) => {
+  if (!fs.existsSync(SCAN_OUTPUT_DIR)) {
+    return res.status(404).json({ error: "No scan files found." });
+  }
+
+  const files = fs
+    .readdirSync(SCAN_OUTPUT_DIR)
+    .map((name) => ({
+      name,
+      abs: path.join(SCAN_OUTPUT_DIR, name),
+      mtimeMs: fs.statSync(path.join(SCAN_OUTPUT_DIR, name)).mtimeMs,
+    }))
+    .sort((a, b) => b.mtimeMs - a.mtimeMs);
+
+  if (files.length === 0) {
+    return res.status(404).json({ error: "No scan files found." });
+  }
+
+  try {
+    const latest = files[0];
+    const payload = JSON.parse(fs.readFileSync(latest.abs, "utf8"));
+    return res.json({
+      status: "ok",
+      file: latest.name,
+      path: latest.abs,
+      data: payload,
+    });
+  } catch (error) {
+    return res.status(500).json({ error: `Failed to read latest scan: ${error.message}` });
   }
 });
 

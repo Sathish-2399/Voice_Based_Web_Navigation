@@ -1,0 +1,2864 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://www.google.com/",
+    "scrapedAt": "2026-04-17T16:53:55.305Z",
+    "elapsedSeconds": 16.9,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_www_google_com_2026-04-17T16-53-38-080Z.json"
+  },
+  "meta": {
+    "title": "Google",
+    "url": "https://www.google.com/",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-17T16:53:55.305Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 25,
+    "totalImages": 0,
+    "totalHeadings": 0,
+    "notices": 0,
+    "pageTextChars": 400,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [],
+  "notices": [],
+  "links": [
+    {
+      "text": "About",
+      "href": "https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Store",
+      "href": "https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Gmail",
+      "href": "https://mail.google.com/mail/&ogbl",
+      "target": "_top",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Images",
+      "href": "https://www.google.com/imghp?hl=en&ogbl",
+      "target": "_top",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "https://www.google.co.in/intl/en/about/products",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Sign in",
+      "href": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e",
+      "target": "_top",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "हिन्दी",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCA",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "বাংলা",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCE",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "తెలుగు",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCI",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "मराठी",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCM",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "தமிழ்",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCQ",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "ગુજરાતી",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCU",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "ಕನ್ನಡ",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCY",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "മലയാളം",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCc",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "ਪੰਜਾਬੀ",
+      "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=pa&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCg",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Advertising",
+      "href": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Business",
+      "href": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "How Search works",
+      "href": "https://google.com/search/howsearchworks/?fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Privacy",
+      "href": "https://policies.google.com/privacy?hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Terms",
+      "href": "https://policies.google.com/terms?hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Search settings",
+      "href": "https://www.google.com/preferences?hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Advanced search",
+      "href": "https://www.google.com/advanced_search?hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Your data in Search",
+      "href": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Search history",
+      "href": "https://www.google.com/history/optout?hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Search help",
+      "href": "https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    }
+  ],
+  "images": [],
+  "pageText": "About Store Gmail Images Sign in Upload image Upload file AI Mode Choose what you’re giving feedback on See more Report inappropriate predictions Google offered in: हिन्दी বাংলা తెలుగు मराठी தமிழ் ગુજરાતી ಕನ್ನಡ മലയാളം ਪੰਜਾਬੀ India Advertising Business How Search works Privacy Terms Settings Search settings Advanced search Your data in Search Search history Search help Send feedback Dark theme: Off",
+  "domTree": {
+    "tag": "body",
+    "attrs": {
+      "jsmodel": "hspDDf ",
+      "jsaction": "xjhTIf:.CLIENT;O2vyse:.CLIENT;IVKTfe:.CLIENT;Ez7VMc:.CLIENT;R6Slyc:.CLIENT;ydZCDf:.CLIENT"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "ZnpjSd"
+        }
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "jsmodel": "",
+          "class": "L3eUgb",
+          "data-hveid": "1"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "ZnpjSd"
+            }
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "o3j99 n1xJcf Ne6nSd",
+              "role": "navigation"
+            },
+            "children": [
+              {
+                "tag": "a",
+                "attrs": {
+                  "class": "MV3Tnb",
+                  "href": "https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header",
+                  "ping": "/url?sa=t&rct=j&source=webhp&url=https://about.google/%3Ffg%3D1%26utm_source%3Dgoogle-IN%26utm_medium%3Dreferral%26utm_campaign%3Dhp-header&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QkNQCCAI&opi=89978449"
+                },
+                "text": "About"
+              },
+              {
+                "tag": "a",
+                "attrs": {
+                  "class": "MV3Tnb",
+                  "href": "https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN",
+                  "ping": "/url?sa=t&rct=j&source=webhp&url=https://store.google.com/IN%3Futm_source%3Dhp_header%26utm_medium%3Dgoogle_ooo%26utm_campaign%3DGS100042%26hl%3Den-IN&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QpMwCCAM&opi=89978449"
+                },
+                "text": "Store"
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "LX3sZb"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {},
+                    "children": [
+                      {
+                        "tag": "header",
+                        "attrs": {
+                          "class": "gb_y gb_Ed",
+                          "id": "gb",
+                          "role": "none"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "gb_M gb_2 gb_Rf gb_Zf",
+                              "data-ogbl": ""
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "gb_1 gb_2"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "gb_0",
+                                      "aria-label": "Gmail ",
+                                      "data-pid": "23",
+                                      "href": "https://mail.google.com/mail/&ogbl",
+                                      "target": "_top"
+                                    },
+                                    "text": "Gmail"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "gb_1 gb_2"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "gb_0",
+                                      "aria-label": "Search for Images ",
+                                      "data-pid": "2",
+                                      "href": "https://www.google.com/imghp?hl=en&ogbl",
+                                      "target": "_top"
+                                    },
+                                    "text": "Images"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "gb_I gb_wd gb_2",
+                              "data-ogsr-fb": "true",
+                              "data-ogsr-alt": "",
+                              "id": "gbwa"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "gb_D"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "gb_C",
+                                      "aria-label": "Google apps",
+                                      "href": "https://www.google.co.in/intl/en/about/products",
+                                      "aria-expanded": "true",
+                                      "role": "button",
+                                      "tabindex": "0"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "gb_z",
+                              "data-ogsr-up": ""
+                            },
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "gb_A",
+                                  "aria-label": "Sign in",
+                                  "href": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e",
+                                  "target": "_top"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "gb_V"
+                                    },
+                                    "text": "Sign in"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "style": "overflow: hidden; position: absolute; top: 0px; visibility: hidden; width: 370px; z-index: 991; height: 0px; margin-top: 54px; transition: height 0.3s ease-in-out; right: 0px; margin-right: 27px; max-…"
+                                }
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "style": "overflow: hidden; position: absolute; top: 0px; visibility: hidden; width: 420px; z-index: 991; height: 280px; margin-top: 70px; right: 0px; margin-right: 25px;"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "o3j99 LLD4me yr19Zb LS8OJ",
+              "id": "LS8OJ"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "k1zIA rSk4se"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "o3j99 ikrT4e om7nvf"
+            },
+            "children": [
+              {
+                "tag": "dialog",
+                "attrs": {
+                  "class": "spch-dlg",
+                  "id": "spch-dlg"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "spch",
+                      "style": "display:none",
+                      "id": "spch"
+                    },
+                    "children": [
+                      {
+                        "tag": "button",
+                        "attrs": {
+                          "class": "pz5bj",
+                          "id": "spchx",
+                          "aria-label": "close"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "style": "height:16px;line-height:16px;width:16px",
+                              "class": "z1asCe wuXmqc"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "spchc",
+                          "id": "spchc"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "inner-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "button-container"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "r8s4j",
+                                      "id": "spchl"
+                                    }
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "LgbsSe",
+                                      "id": "spchb"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "microphone"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "receiver"
+                                            }
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "wrapper"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "stem"
+                                                }
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "shell"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "df8vVc"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "z5vYxf",
+                                      "style": "color:#70757a",
+                                      "id": "yZ04Ef"
+                                    }
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "z5vYxf",
+                                      "style": "color:#000",
+                                      "id": "KHjmsf"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "google-logo"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "permission-bar"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "permission-bar-gradient"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "form",
+                "attrs": {
+                  "action": "/search",
+                  "autocomplete": "off",
+                  "method": "GET",
+                  "role": "search"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jsmodel": "b5W85 vNzKHd",
+                      "jsdata": "MuIEvd;_;lGXiae7zCey7vr0PhdGu8Qc1"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "jscontroller": "cnjECf",
+                          "jsmodel": "kjkykd EPRt9d LM7wx Qlyryb EtCx8b Ip3Erc L97mud  CoyuFb wWMhg        YHnUBc",
+                          "class": "A8SBwf",
+                          "data-alt": "false",
+                          "data-biboe": "false",
+                          "data-blu": "https://lens.google.com",
+                          "data-expids": "",
+                          "data-hp": "true",
+                          "jsdata": "LVplcb;_;",
+                          "jsaction": "lX6RWd:w3Wsmc;aaFXSd:k0wtTd;ocDSvd:duwfG;XmGRxb:mVw6nb;R6Slyc:F3goue;FU8dpd:VH3XBb;DkpM0b:d3sQLd;IQOavd:dFyQEf;XzZZPe:jI3wzf;Aghsf:AVsnlb;iHd9U:Q7Cnrc;f5hEHe:G0jgYd;vmxUb:j3bJnb;XBqW7:ihYaWc;UkQk6c:VSb4De;nTzfpf:YPRawb;CudXPd:iu9yrc;R2c5O:LuRugf;qiCkJd:ANdidc;Q3vWPd:FtWxqb;NOg9L:HLgh3;zLdLw:eaGBS;H9muVd:J4e6lb;S8pxKe:u3rcXd;hBEIVb:nUZ9le;acb7qb:H8sTz;by9jW:LGmyb;rcuQ6b:npT2md;rPTCb:.CLIENT"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jsname": "RNNXgb",
+                              "class": "RNNXgb",
+                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q3tUDCAQ"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "SDkEP"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "A7sPV tX61Ub",
+                                      "jscontroller": "VtMfj",
+                                      "jsname": "aAJgZ",
+                                      "jsaction": "TsIFpc:aGAD7e;FU8dpd:VH3XBb;by9jW:bfvkpd;blur:dOOLne;keydown:nB4eBb"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "jsname": "ko0Zye",
+                                          "class": "UbbAWe",
+                                          "aria-label": "Upload files or images",
+                                          "aria-haspopup": "menu",
+                                          "tabindex": "0",
+                                          "type": "button",
+                                          "jsaction": "AO4mJ;blur:dOOLne;keydown:YR8sId;mouseenter:QgVLnf",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q0J0RCAU"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "wPSZBe"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "oMByyf",
+                                          "data-hveid": "6",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QupYSCAY"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "ul",
+                                            "attrs": {
+                                              "class": "FHRw9d",
+                                              "role": "menu"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "attrs": {
+                                                  "role": "presentation"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": {
+                                                      "class": "izN7If",
+                                                      "jsname": "EBXFob",
+                                                      "jsaction": "q13TGf",
+                                                      "role": "menuitem",
+                                                      "tabindex": "0",
+                                                      "type": "button",
+                                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q1p0RCAc"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "z1asCe"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {},
+                                                        "text": "Upload image"
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "bgM5Ee z1asCe rH6l6"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "li",
+                                                "attrs": {
+                                                  "role": "presentation"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": {
+                                                      "class": "izN7If",
+                                                      "jsname": "h0TD3",
+                                                      "jsaction": "q13TGf",
+                                                      "role": "menuitem",
+                                                      "tabindex": "0",
+                                                      "type": "button",
+                                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q1J0RCAg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "z1asCe"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {},
+                                                        "text": "Upload file"
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "bgM5Ee z1asCe rH6l6"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "attrs": {
+                                              "jsname": "wcaWdc",
+                                              "accept": "image/*",
+                                              "hidden": "",
+                                              "type": "file",
+                                              "jsaction": "change:fj0v0b;rHjPpc"
+                                            }
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "attrs": {
+                                              "jsname": "huvwA",
+                                              "accept": "application/pdf,image/*",
+                                              "hidden": "",
+                                              "type": "file",
+                                              "jsaction": "change:fj0v0b;rHjPpc"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "FcQxmf"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "jscontroller": "mw06ae",
+                                          "jsname": "Ufb5Yc",
+                                          "class": "XOUhue",
+                                          "aria-label": "Remove file attachment",
+                                          "hidden": "",
+                                          "tabindex": "0",
+                                          "type": "button",
+                                          "jsaction": "jNhznf:NgonQc;TsIFpc:aGAD7e;lMGxTd;focus:Z2y3Eb;blur:h5qwYb;mouseenter:Z2y3Eb;mouseleave:h5qwYb",
+                                          "data-hveid": "9",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QvpoSCAk"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Uouhf"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "img",
+                                                "attrs": {
+                                                  "jsname": "tXJWXc",
+                                                  "class": "avHKnc",
+                                                  "src": "data:[omitted]",
+                                                  "alt": "Thumbnail for file attachment",
+                                                  "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_1",
+                                                  "data-atf": "0"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "jsname": "aZ2wEe",
+                                                  "class": "neurLd",
+                                                  "data-hveid": "10",
+                                                  "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2rsOCAo"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "jsname": "tqp7ud",
+                                                  "class": "jpQ9s"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "tCH3ze z1asCe wuXmqc"
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "jsname": "wRkGLe",
+                                              "class": "gPW5yd"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jscontroller": "vZr2rb",
+                                      "jsname": "gLFyf",
+                                      "class": "a4bIc",
+                                      "data-hpmde": "false",
+                                      "data-mnr": "20",
+                                      "jsaction": "KjsqPd;input:Lg5SV;blur:fpfTEe;paste:V64iSc;mousedown:LhvU2e"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "vdLsw",
+                                          "class": "YacQv"
+                                        }
+                                      },
+                                      {
+                                        "tag": "textarea",
+                                        "attrs": {
+                                          "jsname": "yZiJbe",
+                                          "class": "gLFyf",
+                                          "aria-controls": "Alh6id",
+                                          "aria-owns": "Alh6id",
+                                          "autofocus": "",
+                                          "title": "Search",
+                                          "value": "",
+                                          "aria-label": "Search",
+                                          "placeholder": "",
+                                          "aria-autocomplete": "both",
+                                          "aria-expanded": "false",
+                                          "aria-haspopup": "false",
+                                          "autocapitalize": "off",
+                                          "autocomplete": "off",
+                                          "autocorrect": "off",
+                                          "id": "APjFqb",
+                                          "maxlength": "2048",
+                                          "name": "q",
+                                          "role": "combobox",
+                                          "rows": "1",
+                                          "spellcheck": "false",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q39UDCAs"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "fM33ce dRYYxd"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jscontroller": "PymCCe",
+                                          "jsname": "RP0xob",
+                                          "class": "BKRPef"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "vOY7J",
+                                              "jsname": "pkjasb",
+                                              "aria-label": "Clear",
+                                              "role": "button",
+                                              "tabindex": "0",
+                                              "jsaction": "AVsnlb;rcuQ6b:npT2md",
+                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q05YFCAw"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "jsname": "itVqKe",
+                                                  "class": "ExCKkf z1asCe rzyADb"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "UdfVXc",
+                                          "class": "WC2Die"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "jscontroller": "unV4T",
+                                              "jsname": "F7uqIe",
+                                              "class": "XDyW0e",
+                                              "data-hp": "1",
+                                              "aria-label": "Search by voice",
+                                              "role": "button",
+                                              "tabindex": "0",
+                                              "jsaction": "h5M12e;rcuQ6b:npT2md;KHxBOb:EANhx;hATt5e:AkD3se;CQJmec:efDZmf",
+                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Qvs8DCA0"
+                                            }
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "jscontroller": "lpsUAf",
+                                              "jsname": "R5mgy",
+                                              "class": "nDcEnd",
+                                              "data-is-images-mode": "false",
+                                              "aria-label": "Search by image",
+                                              "role": "button",
+                                              "tabindex": "0",
+                                              "jsaction": "rcuQ6b:npT2md;h5M12e;AMruCe:Zpug7c",
+                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QhqEICA4"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "jsname": "B6rgad",
+                                          "tabindex": "0",
+                                          "jscontroller": "jNZDL",
+                                          "jscallback": "sxvUDc:cnjECf:dIu9Pe;rOPotc:cnjECf:oWAROc",
+                                          "class": "plR5qb Y5MKCd",
+                                          "role": "link",
+                                          "jsaction": "click:bujKIf;mouseenter:vG60uf;mouseleave:NS5Xl;C7YCKd:wezfDd;",
+                                          "type": "button",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QteYPCA8"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "xL0qi"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "jsname": "ZYS4S",
+                                                  "class": "iydNQb"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "mTurwe"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "jsname": "pftpcd",
+                                                  "class": "iydNQb"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "bvUkz"
+                                            }
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "u4Uk3c"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "PD3zdc L0nkUd z1asCe",
+                                                  "style": "height:20px;line-height:20px;width:20px"
+                                                }
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "lTxWLe"
+                                                },
+                                                "text": "AI Mode"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jsname": "mvaK7d",
+                                  "class": "M8H8pb",
+                                  "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4d8ICBA"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jscontroller": "Dvn7fe",
+                              "jsname": "UUbT9",
+                              "class": "UUbT9 EyBRub",
+                              "style": "display:none",
+                              "jsaction": "mouseout:ItzDCd;mouseleave:MWfikb;hBEIVb:nUZ9le;ldyIye:CmVOgc",
+                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4tUDCBE"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jscontroller": "Wo3n8",
+                                  "jsname": "aadvhe",
+                                  "jsmodel": " d5EhJe",
+                                  "data-bkt": "searchbox",
+                                  "data-fhs": "",
+                                  "data-maindata": "[null,null,null,\"autocomplete_user_feedback_kp_id\",null,11,null,null,null,null,null,5010715,\"searchbox\",null,\"AutocompletePrediction\",null,null,null,null,11]",
+                                  "data-ofbl": "114,120,134",
+                                  "data-pid": "5010715",
+                                  "jsdata": "vST7rb;_;lGXiae7zCey7vr0PhdGu8Qc2 zEIyGd;_;",
+                                  "jsaction": "kPzEO:MlP2je;qjLxRc:FbhRG;w8f1fc:hRwSgb;kq2wxf:s5CUif;aIJAdf:UhDUnd;rwuG3b:KGQHJd;BqbTbe:naa5ve;kYAKrf:CqUGrf;hwhRRe:KyxjCd;rcuQ6b:npT2md"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "id": "_lGXiae7zCey7vr0PhdGu8Qc_1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "GkjeIf",
+                                          "id": "_lGXiae7zCey7vr0PhdGu8Qc_3",
+                                          "data-jiis": "up",
+                                          "data-async-type": "kp_feedback",
+                                          "class": "yp",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q68cECBI"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jscontroller": "P10Owf",
+                                  "class": "YB4h9 ky4hfd",
+                                  "aria-label": "Choose what you’re giving feedback on",
+                                  "jsdata": "vST7rb;_;lGXiae7zCey7vr0PhdGu8Qc2",
+                                  "role": "dialog",
+                                  "tabindex": "-1",
+                                  "jsaction": "kPzEO:MlP2je;qjLxRc:MlP2je;w8f1fc:hRwSgb;kq2wxf:s5CUif",
+                                  "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QlokGCBM"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "id": "_lGXiae7zCey7vr0PhdGu8Qc_5"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "Job8vb z1asCe wuXmqc",
+                                          "aria-label": "Close Choose what you’re giving feedback on",
+                                          "role": "button",
+                                          "tabindex": "0",
+                                          "jsaction": "kEOk4d",
+                                          "style": "height:20px;line-height:20px;width:20px",
+                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QmIkGCBQ"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "C85rO",
+                                          "aria-level": "1",
+                                          "role": "heading"
+                                        },
+                                        "text": "Choose what you’re giving feedback on"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jsname": "RjPuVb",
+                                  "class": "RjPuVb"
+                                }
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jsname": "aajZCb",
+                                  "class": "aajZCb"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "xtSCL"
+                                    }
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "mkHrUc",
+                                      "id": "Alh6id",
+                                      "role": "presentation"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "erkvQe",
+                                          "class": "erkvQe"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "tovEib",
+                                          "class": "rLrQHf",
+                                          "role": "presentation"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jsname": "E80e9e",
+                                      "class": "OBMEnb",
+                                      "id": "shJ2Vb",
+                                      "role": "presentation"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "jsname": "bw4e9b",
+                                          "class": "G43f7e",
+                                          "role": "listbox"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "ynRric",
+                                      "id": "ynRric",
+                                      "role": "presentation"
+                                    }
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "data-view-type": "1",
+                                      "class": "sbct PZPZlf",
+                                      "id": "YMXe",
+                                      "role": "presentation",
+                                      "data-attrid": "AutocompletePrediction",
+                                      "data-entityid": "autocomplete_user_feedback_kp_id"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "eIPGRd"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "sbic"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "j0GJWd",
+                                                  "style": "display:none"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {},
+                                                    "children": [
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd AZNDm",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_2",
+                                                          "data-atf": "0"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "iQxPRb"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd EOLKOc",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_3",
+                                                          "data-atf": "0"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd EOLKOc",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_4",
+                                                          "data-atf": "0"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "pcTkSc"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "lnnVSe",
+                                                  "aria-atomic": "true",
+                                                  "role": "option"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "wM6W7d"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {}
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "ClJ9Yb"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "zjKSsb"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "dKU7sc"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "a5RLac"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {}
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "Sz7Lee MagqMc U48fD",
+                                                  "style": "display:none",
+                                                  "aria-label": "See more",
+                                                  "role": "button",
+                                                  "tabindex": "0"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "hr",
+                                                    "attrs": {
+                                                      "class": "Bi9oQd",
+                                                      "aria-hidden": "true"
+                                                    }
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "ZFiwCf"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "LGwnxb JGD2rd"
+                                                        },
+                                                        "text": "See more"
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "w2fKdd z1asCe",
+                                                          "style": "height:20px;line-height:20px;width:20px"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "AQZ9Vd",
+                                              "aria-atomic": "true",
+                                              "role": "button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "sbai",
+                                                  "role": "presentation"
+                                                },
+                                                "text": "Delete"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "class": "AB2Fdd",
+                                      "data-view-type": "9",
+                                      "id": "d6ItKb",
+                                      "role": "presentation"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "eIPGRd"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "ZDHp",
+                                              "style": "display:none",
+                                              "id": "fU0xAb",
+                                              "role": "presentation"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "kZtr1b"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "lnnVSe",
+                                                      "aria-atomic": "true",
+                                                      "role": "option"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "SHFPkb"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "bTSf5c"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "PnfqLc"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "HrUlUc"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "Tnv2td",
+                                                      "style": "display:none",
+                                                      "aria-label": "Word pronunciation",
+                                                      "aria-atomic": "true",
+                                                      "role": "button"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "z76Rnb z1asCe JKu1je"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "Vlt3wb",
+                                                      "style": "display:none"
+                                                    }
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "XAFD5c",
+                                                  "style": "display:none"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "j0GJWd",
+                                                  "style": "display:none"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {},
+                                                    "children": [
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd AZNDm",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_5",
+                                                          "data-atf": "0"
+                                                        }
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "iQxPRb"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd EOLKOc",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_6",
+                                                          "data-atf": "0"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "img",
+                                                        "attrs": {
+                                                          "class": "uHGFVd EOLKOc",
+                                                          "alt": "",
+                                                          "style": "display:none",
+                                                          "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_7",
+                                                          "data-atf": "0"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "data-view-type": "8",
+                                      "class": "sbct PZPZlf",
+                                      "id": "mitGyb",
+                                      "role": "presentation",
+                                      "data-attrid": "AutocompletePrediction",
+                                      "data-entityid": "autocomplete_user_feedback_kp_id"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "eIPGRd hdt0ld"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "sbic"
+                                            }
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "pcTkSc"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "aria-atomic": "true",
+                                                  "class": "lnnVSe",
+                                                  "role": "option"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "wM6W7d"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {}
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "ClJ9Yb"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "dKU7sc"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "AQZ9Vd",
+                                              "aria-atomic": "true",
+                                              "role": "button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "sbai",
+                                                  "role": "presentation"
+                                                },
+                                                "text": "Delete"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "ZDHp",
+                                      "style": "display:none",
+                                      "id": "fU0xAb",
+                                      "role": "presentation"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "kZtr1b"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "lnnVSe",
+                                              "aria-atomic": "true",
+                                              "role": "option"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "SHFPkb"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "bTSf5c"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "PnfqLc"
+                                                }
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "HrUlUc"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Tnv2td",
+                                              "style": "display:none",
+                                              "aria-label": "Word pronunciation",
+                                              "aria-atomic": "true",
+                                              "role": "button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "z76Rnb z1asCe JKu1je"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Vlt3wb",
+                                              "style": "display:none"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "XAFD5c",
+                                          "style": "display:none"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "j0GJWd",
+                                          "style": "display:none"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {},
+                                            "children": [
+                                              {
+                                                "tag": "img",
+                                                "attrs": {
+                                                  "class": "uHGFVd AZNDm",
+                                                  "alt": "",
+                                                  "style": "display:none",
+                                                  "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_8",
+                                                  "data-atf": "0"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "iQxPRb"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "img",
+                                                "attrs": {
+                                                  "class": "uHGFVd EOLKOc",
+                                                  "alt": "",
+                                                  "style": "display:none",
+                                                  "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_9",
+                                                  "data-atf": "0"
+                                                }
+                                              },
+                                              {
+                                                "tag": "img",
+                                                "attrs": {
+                                                  "class": "uHGFVd EOLKOc",
+                                                  "alt": "",
+                                                  "style": "display:none",
+                                                  "data-csiid": "lGXiae7zCey7vr0PhdGu8Qc_10",
+                                                  "data-atf": "0"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "class": "IDVnvc PZPZlf",
+                                      "data-view-type": "6",
+                                      "id": "TN4rFf",
+                                      "role": "presentation",
+                                      "data-attrid": "AutocompletePrediction",
+                                      "data-entityid": "autocomplete_user_feedback_kp_id"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "cRV9hb"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "aVbWac"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "sbic"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "pcTkSc",
+                                              "role": "presentation"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "lnnVSe",
+                                                  "aria-atomic": "true",
+                                                  "role": "option"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "wM6W7d"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {}
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "ClJ9Yb"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "class": "dKU7sc"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jsname": "VlcLAe",
+                                      "class": "lJ9FBc"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "center",
+                                        "attrs": {},
+                                        "children": [
+                                          {
+                                            "tag": "input",
+                                            "attrs": {
+                                              "class": "gNO89b",
+                                              "value": "Google Search",
+                                              "aria-label": "Google Search",
+                                              "name": "btnK",
+                                              "role": "button",
+                                              "tabindex": "0",
+                                              "type": "submit",
+                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4dUDCBY"
+                                            }
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "attrs": {
+                                              "jscontroller": "s980lf",
+                                              "class": "RNmpXc",
+                                              "value": "I'm Feeling Lucky",
+                                              "aria-label": "I'm Feeling Lucky",
+                                              "name": "btnI",
+                                              "type": "submit",
+                                              "jsaction": "rcuQ6b:npT2md;QIWlh",
+                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q19QECBc"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jsname": "JUypV"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "WzNHm mWcf0e",
+                                      "jscontroller": "gSZvdb",
+                                      "data-dccl": "false",
+                                      "role": "button",
+                                      "tabindex": "0",
+                                      "jsdata": "vST7rb;_;lGXiae7zCey7vr0PhdGu8Qc2",
+                                      "jsaction": "i5KCU;kVBCVd:yM1YJe",
+                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q6scECBg"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "VfL2Y LRZwuc"
+                                        },
+                                        "text": "Report inappropriate predictions"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "FPdoLc lJ9FBc"
+                            },
+                            "children": [
+                              {
+                                "tag": "center",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "input",
+                                    "attrs": {
+                                      "class": "gNO89b",
+                                      "value": "Google Search",
+                                      "aria-label": "Google Search",
+                                      "name": "btnK",
+                                      "role": "button",
+                                      "tabindex": "0",
+                                      "type": "submit",
+                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4dUDCBk"
+                                    }
+                                  },
+                                  {
+                                    "tag": "input",
+                                    "attrs": {
+                                      "jscontroller": "s980lf",
+                                      "class": "RNmpXc",
+                                      "value": "I'm Feeling Lucky",
+                                      "aria-label": "I'm Feeling Lucky",
+                                      "name": "btnI",
+                                      "type": "submit",
+                                      "jsaction": "rcuQ6b:npT2md;QIWlh",
+                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q19QECBo"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jsname": "IVhgRe",
+                              "jsaction": "CudXPd:iu9yrc;TsIFpc:aGAD7e"
+                            }
+                          },
+                          {
+                            "tag": "g-snackbar",
+                            "attrs": {
+                              "jsname": "QWGvNb",
+                              "jscontroller": "OZLguc",
+                              "style": "display:none",
+                              "data-os": "1",
+                              "jsshadow": "",
+                              "id": "ow14",
+                              "__is_owner": "true"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jsname": "sM5MNb",
+                                  "aria-live": "polite",
+                                  "class": "LH3wG"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jsname": "Ng57nc",
+                                      "class": "yK6jqe",
+                                      "style": "margin:0 20px;bottom:80px",
+                                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4G8IGw",
+                                      "jsowner": "ow14"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "b77HKf"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "jsname": "bN97Pc",
+                                              "class": "rIxsve",
+                                              "jsslot": "",
+                                              "style": "display:none"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "Txngnb wHYlTd yUTMj",
+                                                  "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Qt8EOCBw"
+                                                },
+                                                "text": "Cannot upload. Use a file in one of these formats: .avif, .bmp, .jpeg, .pdf, .png, .webp”"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "style": "background:url(/images/searchbox/desktop_searchbox_sprites318_hr.webp)"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "tophf"
+                    },
+                    "children": [
+                      {
+                        "tag": "input",
+                        "attrs": {
+                          "name": "sca_esv",
+                          "value": "1706ac29faa211ec",
+                          "type": "hidden"
+                        }
+                      },
+                      {
+                        "tag": "input",
+                        "attrs": {
+                          "name": "source",
+                          "type": "hidden",
+                          "value": "hp"
+                        }
+                      },
+                      {
+                        "tag": "input",
+                        "attrs": {
+                          "value": "lGXiae7zCey7vr0PhdGu8Qc",
+                          "name": "ei",
+                          "type": "hidden"
+                        }
+                      },
+                      {
+                        "tag": "input",
+                        "attrs": {
+                          "value": "AFdpzrgAAAAAaeJzpO_s5Yi2SYyo43BNqfzrgFS7HhQG",
+                          "name": "iflsig",
+                          "type": "hidden"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "o3j99 qarstb"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jscontroller": "ms4mZb",
+                      "jsname": "FAeNCb",
+                      "data-aipm": "1",
+                      "data-eaip": "true",
+                      "data-ecom": "true",
+                      "data-endpoint": "2",
+                      "data-oaipm": "0",
+                      "id": "_lGXiae7zCey7vr0PhdGu8Qc_7",
+                      "data-jiis": "up",
+                      "data-async-type": "hpba",
+                      "class": "yp",
+                      "jsaction": "rcuQ6b:npT2md",
+                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Qj-0KCB0",
+                      "eid": "lGXiac3cHt6vseMPs6uB0AY"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "jsname": "Nll0ne"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jscontroller": "ms4mZb",
+                      "jsname": "FAeNCb",
+                      "data-aipm": "1",
+                      "data-eaip": "true",
+                      "data-ecom": "true",
+                      "data-endpoint": "1",
+                      "data-istweed": "true",
+                      "data-oaipm": "0",
+                      "id": "_lGXiae7zCey7vr0PhdGu8Qc_8",
+                      "data-jiis": "up",
+                      "data-async-type": "hpba",
+                      "class": "yf",
+                      "jsaction": "rcuQ6b:npT2md",
+                      "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Qj-0KCB4",
+                      "eid": "lWXiabs5zY2d6w-yzPb5CQ"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "jsname": "Nll0ne"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "vcVZ7d",
+                  "id": "gws-output-pages-elements-homepage_additional_languages__als"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "SIvCob"
+                    },
+                    "children": [
+                      {
+                        "type": "text",
+                        "content": "Google offered in:"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCA"
+                        },
+                        "text": "हिन्दी"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCE"
+                        },
+                        "text": "বাংলা"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCI"
+                        },
+                        "text": "తెలుగు"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCM"
+                        },
+                        "text": "मराठी"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCQ"
+                        },
+                        "text": "தமிழ்"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCU"
+                        },
+                        "text": "ગુજરાતી"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCY"
+                        },
+                        "text": "ಕನ್ನಡ"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCc"
+                        },
+                        "text": "മലയാളം"
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "https://www.google.com/setprefs?sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&hl=pa&source=homepage&sa=X&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q2ZgBCCg"
+                        },
+                        "text": "ਪੰਜਾਬੀ"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "jscontroller": "B2qlPe",
+              "jsname": "cgsKlb",
+              "jsaction": "rcuQ6b:npT2md"
+            }
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "o3j99"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "c93Gbe",
+                  "role": "contentinfo"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "uU7dJb"
+                    },
+                    "text": "India"
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jscontroller": "NzU6V",
+                      "class": "KxwPGc SSwjIe",
+                      "data-sfe": "false",
+                      "data-sfsw": "1200",
+                      "jsaction": "rcuQ6b:npT2md"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "KxwPGc AghGtd"
+                        },
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "pHiOh",
+                              "href": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+                              "ping": "/url?sa=t&rct=j&source=webhp&url=https://www.google.com/intl/en_in/ads/%3Fsubid%3Dww-ww-et-g-awa-a-g_hpafoot1_1!o2%26utm_source%3Dgoogle.com%26utm_medium%3Dreferral%26utm_campaign%3Dgoogle_hpafooter%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QkdQCCCk&opi=89978449"
+                            },
+                            "text": "Advertising"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "pHiOh",
+                              "href": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+                              "ping": "/url?sa=t&rct=j&source=webhp&url=https://www.google.com/services/%3Fsubid%3Dww-ww-et-g-awa-a-g_hpbfoot1_1!o2%26utm_source%3Dgoogle.com%26utm_medium%3Dreferral%26utm_campaign%3Dgoogle_hpbfooter%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QktQCCCo&opi=89978449"
+                            },
+                            "text": "Business"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "pHiOh",
+                              "href": "https://google.com/search/howsearchworks/?fg=1"
+                            },
+                            "text": "How Search works"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "KxwPGc iTjxkf"
+                        },
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "pHiOh",
+                              "href": "https://policies.google.com/privacy?hl=en-IN&fg=1",
+                              "ping": "/url?sa=t&rct=j&source=webhp&url=https://policies.google.com/privacy%3Fhl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q8awCCCs&opi=89978449"
+                            },
+                            "text": "Privacy"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "pHiOh",
+                              "href": "https://policies.google.com/terms?hl=en-IN&fg=1",
+                              "ping": "/url?sa=t&rct=j&source=webhp&url=https://policies.google.com/terms%3Fhl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q8qwCCCw&opi=89978449"
+                            },
+                            "text": "Terms"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "jscontroller": "nabPbb",
+                                  "data-ffp": "false",
+                                  "jsaction": "KyPa0e:Y0y4c;wjOG7e:gDkf4c;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "g-popup",
+                                    "attrs": {
+                                      "jsname": "V68bde",
+                                      "jscontroller": "DPreE",
+                                      "jsaction": "A05xBd:IYtByb;EOZ57e:WFrRFb;",
+                                      "jsdata": "mVjAjf;_;lGXiae7zCey7vr0PhdGu8Qc3"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "oYxtQd",
+                                          "class": "CcNe6e",
+                                          "aria-expanded": "false",
+                                          "aria-haspopup": "true",
+                                          "role": "button",
+                                          "tabindex": "0",
+                                          "jsaction": "WFrRFb;keydown:uYT2Vb"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "jsname": "LgbsSe",
+                                              "class": "ayzqOc pHiOh",
+                                              "aria-controls": "_lGXiae7zCey7vr0PhdGu8Qc_9",
+                                              "aria-haspopup": "true"
+                                            },
+                                            "text": "Settings"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jsname": "V68bde",
+                                          "class": "UjBGL pkWBse iRQHZe",
+                                          "style": "display:none;z-index:200"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "g-menu",
+                                            "attrs": {
+                                              "jsname": "xl07Ob",
+                                              "class": "cF4V5c yTik0 PBn44e iQXTJe wplJBd",
+                                              "jscontroller": "WlNQGd",
+                                              "role": "menu",
+                                              "tabindex": "-1",
+                                              "jsaction": "PSl28c;focus:h06R8;keydown:uYT2Vb;mouseenter:WOQqYb;mouseleave:Tx5Rb;mouseover:IgJl9c"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": {
+                                                          "href": "https://www.google.com/preferences?hl=en-IN&fg=1",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "ping": "/url?sa=t&rct=j&source=webhp&url=https://www.google.com/preferences%3Fhl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Qs4gOCC8&opi=89978449"
+                                                        },
+                                                        "text": "Search settings"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": {
+                                                          "href": "/advanced_search?hl=en-IN&fg=1",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "ping": "/url?sa=t&rct=j&source=webhp&url=/advanced_search%3Fhl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q3ogOCDA&opi=89978449"
+                                                        },
+                                                        "text": "Advanced search"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": {
+                                                          "href": "/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "ping": "/url?sa=t&rct=j&source=webhp&url=/history/privacyadvisor/search/unauth%3Futm_source%3Dgooglemenu%26fg%3D1%26cctld%3Dcom&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QgoYOCDE&opi=89978449"
+                                                        },
+                                                        "text": "Your data in Search"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": {
+                                                          "href": "/history/optout?hl=en-IN&fg=1",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "ping": "/url?sa=t&rct=j&source=webhp&url=/history/optout%3Fhl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4YgOCDI&opi=89978449"
+                                                        },
+                                                        "text": "Search history"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "attrs": {
+                                                          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "ping": "/url?sa=t&rct=j&source=webhp&url=https://support.google.com/websearch/%3Fp%3Dws_results_help%26hl%3Den-IN%26fg%3D1&ved=0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4IgOCDM&opi=89978449"
+                                                        },
+                                                        "text": "Search help"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "jscontroller": "nRwWne",
+                                                          "data-bucket": "websearch",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1",
+                                                          "jsaction": "IevYAd",
+                                                          "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34Q4ogOCDQ"
+                                                        },
+                                                        "text": "Send feedback"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe LGiluc",
+                                                  "aria-hidden": "true",
+                                                  "role": "separator",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc5"
+                                                }
+                                              },
+                                              {
+                                                "tag": "g-menu-item",
+                                                "attrs": {
+                                                  "jsname": "NNJLud",
+                                                  "jscontroller": "CnSW2d",
+                                                  "class": "EpPYLd GZnQqe",
+                                                  "role": "none",
+                                                  "data-short-label": "",
+                                                  "jsdata": "zPXzie;_;lGXiae7zCey7vr0PhdGu8Qc4"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "ibnC6b",
+                                                      "class": "YpcDnf OSrXXb HG1dvd",
+                                                      "role": "none"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "y0fQ9c",
+                                                          "data-spl": "/setprefs?hl=en&prev=https://www.google.com/?pccc%3D1&sig=0_ACzDkXSHhAoW6zfUT_0oi51yIA8%3D&cs=2",
+                                                          "id": "YUIDDb",
+                                                          "role": "menuitem",
+                                                          "tabindex": "-1"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "jscontroller": "fXO0xe",
+                                                              "class": "tFYjZe",
+                                                              "data-spt": "1",
+                                                              "role": "link",
+                                                              "tabindex": "0",
+                                                              "jsaction": "ok5gFc",
+                                                              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QqsEHCDU"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "type": "text",
+                                                                "content": "Dark theme: Off"
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "iOHNLb"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "style": "height:20px;line-height:20px;width:20px",
+                                                                      "class": "z1asCe aqvxcd"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jscontroller": "zGLm3b",
+                      "style": "display:none",
+                      "data-fc": "-1",
+                      "data-pcon": "-1",
+                      "data-pcs": "0",
+                      "jsaction": "rcuQ6b:npT2md"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "Fgvgjc"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "gTMtLb OLKT8d",
+              "id": "lb"
+            }
+          },
+          {
+            "tag": "span",
+            "attrs": {
+              "style": "display:none"
+            },
+            "children": [
+              {
+                "tag": "span",
+                "attrs": {
+                  "jscontroller": "DhPYme",
+                  "style": "display:none",
+                  "data-atsd": "10",
+                  "data-db": "1",
+                  "data-mmcnt": "100",
+                  "jsaction": "rcuQ6b:npT2md",
+                  "data-ei": "lGXiae7zCey7vr0PhdGu8Qc"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {}
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "style": "display:'none'",
+              "jscontroller": "KHourd",
+              "jsdata": "C4mkuf;_;lGXiae7zCey7vr0PhdGu8Qc6",
+              "jsaction": "rcuQ6b:npT2md",
+              "data-ved": "0ahUKEwjujeDTrPWTAxXsna8BHYWoK34QuqMJCDY"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "textarea",
+        "attrs": {
+          "class": "csi",
+          "name": "csi",
+          "style": "display:none"
+        }
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "jscontroller": "oQfbDd",
+          "jsaction": "rcuQ6b:npT2md"
+        }
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "jscontroller": "TDFkye",
+          "data-vpload": "",
+          "jsaction": "rcuQ6b:npT2md"
+        }
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "jscontroller": "qmjr3",
+          "jsaction": "rcuQ6b:npT2md"
+        }
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "gb_L",
+          "ng-non-bindable": ""
+        },
+        "text": "Google apps"
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "sZmt3b",
+          "class": "OLKT8d"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "i58Mw",
+              "class": "os-s"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

@@ -1,0 +1,10 @@
+{
+  "_info": {
+    "tool": "dom_scanner_crawl",
+    "startUrl": "https://nec.edu.in/",
+    "pagesScanned": 0,
+    "scrapedAt": "2026-04-17T16:54:51.246Z",
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\crawl_https_nec_edu_in_1776444891246.json"
+  },
+  "pages": []
+}

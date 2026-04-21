@@ -1,0 +1,384 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://nec.edu.in/",
+    "scrapedAt": "2026-04-21T07:09:20.567Z",
+    "elapsedSeconds": 47.36,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_nec_edu_in_2026-04-21T07-08-32-857Z.json"
+  },
+  "meta": {
+    "title": "nec.edu.in",
+    "url": "https://nec.edu.in/",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-21T07:09:20.567Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 1,
+    "totalImages": 0,
+    "totalHeadings": 1,
+    "notices": 0,
+    "pageTextChars": 733,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "This site can’t be reached",
+      "id": null
+    }
+  ],
+  "notices": [],
+  "links": [
+    {
+      "text": "Checking the proxy and the firewall",
+      "href": "chrome-error://chromewebdata/#buttons",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    }
+  ],
+  "images": [],
+  "pageText": "This site can’t be reached nec.edu.in took too long to respond. Try: Checking the connection Checking the proxy and the firewall Running Windows Network Diagnostics ERR_TIMED_OUT Reload Details Check your Internet connection Check any cables and reboot any routers, modems, or other network devices you may be using. Allow Chromium to access the network in your firewall or antivirus settings. If it is already listed as a program allowed to access the network, try removing it from the list and adding it again. If you use a proxy server… Go to the Chromium menu > Settings > System > Open your computer's proxy settings > Network & internet > Proxy and deselect \"Automatically detect settings\". nec.edu.in took too long to respond.",
+  "domTree": {
+    "tag": "body",
+    "attrs": {
+      "class": "neterror",
+      "style": "font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 75%"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "content"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "main-frame-error",
+              "class": "interstitial-wrapper "
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "main-content"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "icon icon-generic"
+                    }
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "main-message"
+                    },
+                    "children": [
+                      {
+                        "tag": "h1",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "This site can’t be reached"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "text": "nec.edu.in"
+                          },
+                          {
+                            "type": "text",
+                            "content": "took too long to respond."
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "suggestions-list"
+                        },
+                        "children": [
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "text": "Try:"
+                          },
+                          {
+                            "tag": "ul",
+                            "attrs": {
+                              "class": ""
+                            },
+                            "children": [
+                              {
+                                "tag": "li",
+                                "attrs": {},
+                                "text": "Checking the connection"
+                              },
+                              {
+                                "tag": "li",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "#buttons",
+                                      "onclick": "toggleHelpBox()"
+                                    },
+                                    "text": "Checking the proxy and the firewall"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "li",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "javascript:diagnoseErrors()",
+                                      "id": "diagnose-link"
+                                    },
+                                    "text": "Running Windows Network Diagnostics"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "error-code"
+                        },
+                        "text": "ERR_TIMED_OUT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "buttons",
+                  "class": "nav-wrapper suggested-left"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "control-buttons"
+                    },
+                    "children": [
+                      {
+                        "tag": "button",
+                        "attrs": {
+                          "id": "reload-button",
+                          "class": "blue-button text-button",
+                          "data-url": "https://nec.edu.in/"
+                        },
+                        "text": "Reload"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "button",
+                    "attrs": {
+                      "id": "details-button",
+                      "class": "secondary-button text-button\n              small-link "
+                    },
+                    "text": "Details"
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "details"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "suggestions"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-header"
+                        },
+                        "text": "Check your Internet connection"
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-body"
+                        },
+                        "text": "Check any cables and reboot any routers, modems, or other network\n    devices you may be using."
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "suggestions"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-header"
+                        },
+                        "text": "Allow Chromium to access the network in your firewall or antivirus\n          settings."
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-body"
+                        },
+                        "text": "If it is already listed as a program allowed to access the network, try\n      removing it from the list and adding it again."
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "suggestions"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-header"
+                        },
+                        "text": "If you use a proxy server…"
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "suggestion-body"
+                        },
+                        "children": [
+                          {
+                            "type": "text",
+                            "content": "Go to\n          the Chromium menu >"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "Settings"
+                          },
+                          {
+                            "type": "text",
+                            "content": ">"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "System"
+                          },
+                          {
+                            "type": "text",
+                            "content": ">"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "Open your computer's proxy settings"
+                          },
+                          {
+                            "type": "text",
+                            "content": ">\n          Network & internet > Proxy\n          and deselect \"Automatically detect settings\"."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "sub-frame-error"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "icon "
+                }
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "sub-frame-error-details"
+                },
+                "children": [
+                  {
+                    "tag": "strong",
+                    "attrs": {},
+                    "text": "nec.edu.in"
+                  },
+                  {
+                    "type": "text",
+                    "content": "took too long to respond."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "offline-resources"
+        },
+        "children": [
+          {
+            "tag": "img",
+            "attrs": {
+              "id": "offline-resources-1x",
+              "src": "data:[omitted]"
+            }
+          },
+          {
+            "tag": "img",
+            "attrs": {
+              "id": "offline-resources-2x",
+              "src": "data:[omitted]"
+            }
+          },
+          {
+            "tag": "template",
+            "attrs": {
+              "id": "audio-resources"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

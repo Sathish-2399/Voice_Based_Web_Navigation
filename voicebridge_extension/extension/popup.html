@@ -1,7 +1,21 @@
 <!DOCTYPE html>
 <html>
+<head>
+  <style>
+    body { width: 220px; padding: 12px; font-family: sans-serif; }
+    h3 { margin: 0 0 10px; }
+    select { width: 100%; margin-bottom: 10px; padding: 4px; }
+    button { width: 100%; padding: 6px; cursor: pointer; }
+  </style>
+</head>
 <body>
   <h3>VoiceBridge</h3>
+  <label for="langSelect">Language / மொழி</label>
+  <select id="langSelect">
+    <option value="en-IN">English</option>
+    <option value="ta-IN">Tamil (தமிழ்)</option>
+    <option value="bilingual">Bilingual (EN + TA)</option>
+  </select>
   <button id="start">Start Voice</button>
   <script src="popup.js"></script>
 </body>

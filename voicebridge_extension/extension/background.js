@@ -62,6 +62,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     triggerBackendCrawl(
       request?.url || sender?.tab?.url,
       request?.options || {},
+      sender?.tab?.id,
     )
       .then((data) => sendResponse({ ok: true, data }))
       .catch((error) => sendResponse({ ok: false, error: error.message }));
@@ -74,7 +75,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
   if (changeInfo.status !== "complete" || !tab?.url) return;
   if (!isHomepage(tab.url)) return;
-  void triggerBackendCrawl(tab.url, {});
+  void triggerBackendCrawl(tab.url, {}, tabId);
 });
 
 async function processBackendRequest(payload, fallbackUrl) {
@@ -110,7 +111,7 @@ async function processBackendRequest(payload, fallbackUrl) {
   throw new Error("Backend unavailable");
 }
 
-async function triggerBackendCrawl(url, options) {
+async function triggerBackendCrawl(url, options, tabId) {
   const targetUrl = normalizeUrl(url);
   if (!targetUrl) throw new Error("Invalid crawl URL");
 
@@ -128,6 +129,54 @@ async function triggerBackendCrawl(url, options) {
 
       const data = await response.json();
       if (!response.ok) throw new Error(data?.error || "Crawl failed");
+
+      if (data?.scan) {
+        console.log("[VB][DOM_SCAN] JSON received from backend.", {
+          url: data?.url || targetUrl,
+          elapsedSeconds: data?.elapsedSeconds,
+          outputFilename: data?.outputFilename,
+          navMenus: data?.scan?.summary?.navMenus,
+          totalLinks: data?.scan?.summary?.totalLinks,
+        });
+
+        const fallbackName =
+          "dom_scan_" +
+          targetUrl.replace(/https?:\/\//, "").replace(/[^a-z0-9]/gi, "_").slice(0, 60) +
+          "_" +
+          Date.now() +
+          ".json";
+
+        try {
+          const downloadId = await downloadJsonFile(
+            data.scan,
+            data.outputFilename || fallbackName,
+          );
+          console.log("[VB][DOM_SCAN] JSON download started.", {
+            downloadId,
+            tabId,
+            filename: data.outputFilename || fallbackName,
+          });
+          notifyTab(tabId, {
+            action: "DOM_SCAN_DOWNLOAD_COMPLETE",
+            payload: {
+              downloadId,
+              filename: data.outputFilename || fallbackName,
+              url: data?.url || targetUrl,
+            },
+          });
+        } catch (downloadError) {
+          console.warn("[VB][DOM_SCAN] Auto-download failed:", downloadError.message);
+          notifyTab(tabId, {
+            action: "DOM_SCAN_DOWNLOAD_FAILED",
+            payload: {
+              filename: data.outputFilename || fallbackName,
+              error: downloadError.message,
+              url: data?.url || targetUrl,
+            },
+          });
+        }
+      }
+
       return data;
     } catch (error) {
       console.warn("[VB][bg] crawl request failed:", base, error.message);
@@ -245,4 +294,26 @@ function isHomepage(value) {
 
 function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function downloadJsonFile(payload, filename) {
+  const json = JSON.stringify(payload, null, 2);
+  const base64 = btoa(unescape(encodeURIComponent(json)));
+  const dataUrl = "data:application/json;base64," + base64;
+
+  return chrome.downloads.download({
+    url: dataUrl,
+    filename: filename || `dom_scan_${Date.now()}.json`,
+    saveAs: false,
+  });
+}
+
+function notifyTab(tabId, message) {
+  if (!tabId) return;
+
+  chrome.tabs.sendMessage(tabId, message, () => {
+    if (chrome.runtime.lastError) {
+      console.warn("[VB][bg] Could not notify tab:", chrome.runtime.lastError.message);
+    }
+  });
 }
