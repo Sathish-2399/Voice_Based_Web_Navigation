@@ -1,0 +1,1928 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://sathish3718-portfolio.netlify.app/",
+    "scrapedAt": "2026-04-24T05:11:47.528Z",
+    "elapsedSeconds": 19.77,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_sathish3718_portfolio_netlify_app_2026-04-24T05-11-27-433Z.json"
+  },
+  "meta": {
+    "title": "sathish-portfolio",
+    "url": "https://sathish3718-portfolio.netlify.app/",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-24T05:11:47.528Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 30,
+    "totalImages": 7,
+    "totalHeadings": 18,
+    "notices": 0,
+    "pageTextChars": 2469,
+    "totalPDFs": 1,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "I'm Sathish B",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Business Analyst",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "About Me",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "My Skills",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Projects",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AutoHub",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Retail Chain Management System",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Battlix",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Netflix Dashboard",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Train Ticket Booking System",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Personal Portfolio Website",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Certificates",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Coursera - Data for Business Analytics using Microsoft Excel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "NPTEL - Data Analytics with Python",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "NPTEL - Cloud Computing",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Get In Touch",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Let's Connect",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Send a Message",
+      "id": null
+    }
+  ],
+  "notices": [],
+  "links": [
+    {
+      "text": "Home",
+      "href": "https://sathish3718-portfolio.netlify.app/home",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "About",
+      "href": "https://sathish3718-portfolio.netlify.app/about",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Skills",
+      "href": "https://sathish3718-portfolio.netlify.app/skills",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Projects",
+      "href": "https://sathish3718-portfolio.netlify.app/projects",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Certificates",
+      "href": "https://sathish3718-portfolio.netlify.app/certificates",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Coding",
+      "href": "https://sathish3718-portfolio.netlify.app/coding",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Contact",
+      "href": "https://sathish3718-portfolio.netlify.app/contact",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "View My Work",
+      "href": "https://sathish3718-portfolio.netlify.app/#projects",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Download Resume",
+      "href": "https://sathish3718-portfolio.netlify.app/SATHISH%20B%20-%20RESUME.pdf",
+      "target": "_self",
+      "rel": "",
+      "isPDF": true
+    },
+    {
+      "text": "",
+      "href": "mailto:2312099@nec.edu.in",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "https://github.com/Sathish-2399",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/in/sathish-b-cse",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://autohubfrontend-latest.onrender.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/FrankieeGodwin/AutoHub.git",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://sathish3718-portfolio.netlify.app/#",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/Sathish-2399/RetailchainManagement",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://battlix.netlify.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/muthukumar9360/Code_Game",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://public.tableau.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/Sathish-2399/Netflix-dashboard.git",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://trainbook-demo.vercel.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/Sathish-2399/Bus_Ticket_Booking_Management_System.git",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Live Demo",
+      "href": "https://sathish3718-portfolio.netlify.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "Details",
+      "href": "https://github.com/Sathish-2399/YOUR_PORTFOLIO_REPO_LINK",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "View Certificate",
+      "href": "https://drive.google.com/file/d/1DndrPaq9mixiwUBg0L6gLm4VBxwvZY3w/view?usp=sharing",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "View Certificate",
+      "href": "https://drive.google.com/file/d/1-bZpY7LFogWAF9o946DToVugoq0cYxKt/view?usp=sharing",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "View Certificate",
+      "href": "https://drive.google.com/file/d/1F7KtJgsKMTxplkR4jHhsLD8PdHlhz5zA/view?usp=sharing",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "mailto:2312099@nec.edu.in",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "https://github.com/Sathish-2399",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "",
+      "href": "https://linkedin.com/in/sathish-b-cse",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "isPDF": false
+    }
+  ],
+  "images": [
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/sathish.jpg",
+      "alt": "Sathish",
+      "width": 2976,
+      "height": 1984,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Autohub.png",
+      "alt": "AutoHub",
+      "width": 1024,
+      "height": 1024,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Retail.png",
+      "alt": "Retail Chain Management System",
+      "width": 650,
+      "height": 399,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Battlix.jpg",
+      "alt": "Battlix",
+      "width": 1024,
+      "height": 1024,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Netflix.jpg",
+      "alt": "Netflix Dashboard",
+      "width": 960,
+      "height": 640,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Train.jpg",
+      "alt": "Train Ticket Booking System",
+      "width": 1024,
+      "height": 1024,
+      "loading": "auto"
+    },
+    {
+      "src": "https://sathish3718-portfolio.netlify.app/Portfolio.jpg",
+      "alt": "Personal Portfolio Website",
+      "width": 1470,
+      "height": 980,
+      "loading": "auto"
+    }
+  ],
+  "pageText": "Sathish B Home About Skills Projects Certificates Coding Contact Hi 👋 I'm Sathish B Business Analyst Passionate about building innovative solutions using Data Analytics and Full Stack Development. View My Work Download Resume About Me I'm a Computer Science Engineering student from the 2023-2027 batch, deeply passionate about technology and its potential to solve real-world problems. My journey in tech spans across multiple domains including Full Stack Development, Business Analysis, Data Analytics, and Artificial Intelligence. I believe in learning by doing, which is why I focus on building real-time projects that not only enhance my technical skills but also create meaningful impact. My expertise lies in developing robust applications using Spring Boot, Python, and modern web technologies. My Skills Projects AutoHub A smart vehicle management platform for booking, tracking, and maintaining vehicles efficiently. Live Demo Details Retail Chain Management System A retail management system for handling inventory, sales tracking, billing, and product management across multiple store branches. Live Demo Details Battlix Battlix is a React-based coding battle platform where users compete in real-time programming challenges and track their performance. Live Demo Details Netflix Dashboard Interactive Tableau dashboard analyzing Netflix movies and TV shows by genre, country, and trends. Live Demo Details Train Ticket Booking System Full-featured train reservation system with seat availability, booking management, and authentication. Live Demo Details Personal Portfolio Website Responsive and interactive portfolio built using React, Vite, and Tailwind with animations and particle effects. Live Demo Details Certificates Coursera - Data for Business Analytics using Microsoft Excel Learned how to analyze business data and build insightful reports using Microsoft Excel. View Certificate NPTEL - Data Analytics with Python Studied data analysis concepts and implemented real-world analytics using Python libraries. View Certificate NPTEL - Cloud Computing Covered cloud architecture, deployment models, services, and modern cloud technologies. View Certificate Get In Touch Let's Connect I'm always interested in discussing new opportunities, innovative projects, or just having a chat about technology. Feel free to reach out! 2312099@nec.edu.in GitHub LinkedIn Send a Message Send Message © 2025 Sathish B. Built with React, Vite, and Tailwind CSS.",
+  "domTree": {
+    "tag": "body",
+    "attrs": {},
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "root"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {},
+            "children": [
+              {
+                "tag": "nav",
+                "attrs": {
+                  "class": "fixed top-0 w-full bg-gray-900 backdrop-blur-md z-50 border-b border-gray-800"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "container mx-auto px-4 py-3"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "flex justify-between items-center"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "text-xl md:text-2xl font-bold text-white"
+                            },
+                            "text": "Sathish B"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "hidden md:flex space-x-6 lg:space-x-8 text-white"
+                            },
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/home",
+                                  "data-discover": "true"
+                                },
+                                "text": "Home"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/about",
+                                  "data-discover": "true"
+                                },
+                                "text": "About"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/skills",
+                                  "data-discover": "true"
+                                },
+                                "text": "Skills"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/projects",
+                                  "data-discover": "true"
+                                },
+                                "text": "Projects"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/certificates",
+                                  "data-discover": "true"
+                                },
+                                "text": "Certificates"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/coding",
+                                  "data-discover": "true"
+                                },
+                                "text": "Coding"
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "hover:text-blue-400 transition-colors text-sm lg:text-base",
+                                  "href": "/contact",
+                                  "data-discover": "true"
+                                },
+                                "text": "Contact"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "button",
+                            "attrs": {
+                              "class": "md:hidden text-white focus:outline-none"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "relative bg-gray-900"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "id": "home",
+                      "class": "relative h-screen flex items-center overflow-hidden"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "absolute inset-0 h-screen overflow-hidden"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "w-full h-full",
+                              "id": "tsparticles"
+                            },
+                            "children": [
+                              {
+                                "tag": "canvas",
+                                "attrs": {
+                                  "data-generated": "false",
+                                  "style": "width: 100% !important; height: 100% !important; position: fixed !important; z-index: 0 !important; top: 0px !important; left: 0px !important; pointer-events: none;",
+                                  "aria-hidden": "true",
+                                  "width": "1440",
+                                  "height": "900"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "relative z-10 w-full max-w-7xl mx-auto px-6"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "grid grid-cols-1 md:grid-cols-2 gap-12 text-white"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "flex flex-col justify-center items-center md:text-left min-h-full"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "flex justify-center items-center gap-2 text-2xl font-bold"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "text": "Hi"
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "animate-bounce"
+                                        },
+                                        "text": "👋"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h1",
+                                    "attrs": {
+                                      "class": "flex justify-center items-center text-4xl sm:text-6xl font-bold mt-4"
+                                    },
+                                    "text": "I'm Sathish B"
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "mt-4"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h2",
+                                        "attrs": {
+                                          "class": "text-2xl md:text-3xl font-bold text-white-300 transition-all duration-700 text-center tracking-wide animate-fade"
+                                        },
+                                        "text": "Business Analyst"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "mt-4 max-w-xl text-gray-300"
+                                    },
+                                    "text": "Passionate about building innovative solutions using Data Analytics and Full Stack Development."
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "#projects",
+                                          "class": "bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg flex items-center justify-center gap-2 transition"
+                                        },
+                                        "text": "View My Work"
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "/SATHISH B - RESUME.pdf",
+                                          "download": "",
+                                          "class": "bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg flex items-center justify-center gap-2 transition"
+                                        },
+                                        "text": "Download Resume"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "flex justify-center"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "alt": "Sathish",
+                                      "class": "w-64 h-64 sm:w-80 sm:h-80 rounded-2xl object-cover shadow-2xl border-4 border-blue-600",
+                                      "src": "/sathish.jpg"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "section",
+                "attrs": {
+                  "id": "about",
+                  "class": "scroll-mt-24"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "id": "about",
+                      "class": "bg-gray-900 py-16 md:py-20 px-4 md:px-6 relative z-20 animate-fade"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "container mx-auto max-w-4xl"
+                        },
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "attrs": {
+                              "class": "text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 gradient-text"
+                            },
+                            "text": "About Me"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "space-y-6 text-center md:text-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "p",
+                                "attrs": {
+                                  "class": "text-base md:text-lg text-gray-300 leading-relaxed"
+                                },
+                                "text": "I'm a Computer Science Engineering student from the 2023-2027 batch, deeply passionate about technology and its potential to solve real-world problems. My journey in tech spans across multiple domains including Full Stack Development, Business Analysis, Data Analytics, and Artificial Intelligence."
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {
+                                  "class": "text-base md:text-lg text-gray-300 leading-relaxed"
+                                },
+                                "text": "I believe in learning by doing, which is why I focus on building real-time projects that not only enhance my technical skills but also create meaningful impact. My expertise lies in developing robust applications using Spring Boot, Python, and modern web technologies."
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "flex items-center justify-center gap-6 mt-6"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "mailto:2312099@nec.edu.in",
+                                      "class": "text-blue-400 hover:text-blue-300 transition-colors"
+                                    }
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "https://github.com/Sathish-2399",
+                                      "class": "text-blue-400 hover:text-blue-300 transition-colors"
+                                    }
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "https://linkedin.com/in/sathish-b-cse",
+                                      "class": "text-blue-400 hover:text-blue-300 transition-colors"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "section",
+                "attrs": {
+                  "id": "skills",
+                  "class": "scroll-mt-24"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "id": "skills",
+                      "class": "py-16 md:py-20 px-4 md:px-6 bg-gray-900 relative z-20 animate-fade"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "max-w-6xl mx-auto text-center"
+                        },
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "attrs": {
+                              "class": "text-3xl md:text-4xl font-bold mb-12 gradient-text",
+                              "style": "opacity: 1; transform: none;"
+                            },
+                            "text": "My Skills"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-12 place-items-center"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-cplusplus-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-8.71059px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-java-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-9.72864px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-python-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-9.99464px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-html5-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-9.54926px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-css3-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-8.32904px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-javascript-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-6.41449px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-react-original colored drop-shadow-lg",
+                                      "style": "transform: translateY(-4.14318px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-nodejs-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-2.09328px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-express-original colored drop-shadow-lg",
+                                      "style": "transform: translateY(-0.681441px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-spring-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-0.0485139px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-tailwindcss-original colored drop-shadow-lg",
+                                      "style": "transform: translateY(-0.136614px);"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "text-5xl cursor-pointer",
+                                  "style": "opacity: 1; transform: none;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "i",
+                                    "attrs": {
+                                      "class": "devicon-mysql-plain colored drop-shadow-lg",
+                                      "style": "transform: translateY(-0.96111px);"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "section",
+                "attrs": {
+                  "id": "projects",
+                  "class": "scroll-mt-24"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "class": "bg-gray-900 py-20 px-6 relative z-20"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "max-w-7xl mx-auto"
+                        },
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "attrs": {
+                              "class": "text-4xl md:text-5xl font-bold text-center mb-16 gradient-text"
+                            },
+                            "text": "Projects"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "flex gap-10 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-6 custom-scroll"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "AutoHub",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Autohub.png"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "AutoHub"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "A smart vehicle management platform for booking, tracking, and maintaining vehicles efficiently."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://autohubfrontend-latest.onrender.com/",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/FrankieeGodwin/AutoHub.git",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "Retail Chain Management System",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Retail.png"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Retail Chain Management System"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "A retail management system for handling inventory, sales tracking, billing, and product management across multiple store branches."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "#",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/Sathish-2399/RetailchainManagement",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "Battlix",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Battlix.jpg"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Battlix"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Battlix is a React-based coding battle platform where users compete in real-time programming challenges and track their performance."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://battlix.netlify.app/",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/muthukumar9360/Code_Game",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "Netflix Dashboard",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Netflix.jpg"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Netflix Dashboard"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Interactive Tableau dashboard analyzing Netflix movies and TV shows by genre, country, and trends."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://public.tableau.com/",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/Sathish-2399/Netflix-dashboard.git",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "Train Ticket Booking System",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Train.jpg"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Train Ticket Booking System"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Full-featured train reservation system with seat availability, booking management, and authentication."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://trainbook-demo.vercel.app/",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/Sathish-2399/Bus_Ticket_Booking_Management_System.git",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "snap-center min-w-[340px] md:min-w-[420px]\n                         group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-56 overflow-hidden relative"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": "Personal Portfolio Website",
+                                          "class": "w-full h-full object-cover \n                             group-hover:scale-110 \n                             transition duration-700",
+                                          "src": "/Portfolio.jpg"
+                                        }
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-6"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-2xl font-semibold text-white mb-3 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Personal Portfolio Website"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Responsive and interactive portfolio built using React, Vite, and Tailwind with animations and particle effects."
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex justify-between items-center"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://sathish3718-portfolio.netlify.app/",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-400 flex items-center gap-2 hover:gap-3 transition-all"
+                                            },
+                                            "text": "Live Demo"
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/Sathish-2399/YOUR_PORTFOLIO_REPO_LINK",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "px-4 py-2 rounded-xl \n                               bg-white hover:bg-white \n                               text-sm flex items-center gap-2 \n                               transition"
+                                            },
+                                            "text": "Details"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "section",
+                "attrs": {
+                  "id": "certificates",
+                  "class": "scroll-mt-24"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "class": "bg-gray-900 py-20 px-6 relative z-20"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "max-w-7xl mx-auto"
+                        },
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "attrs": {
+                              "class": "text-4xl md:text-5xl font-bold text-center mb-16 gradient-text"
+                            },
+                            "text": "Certificates"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "grid md:grid-cols-2 lg:grid-cols-3 gap-10"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-1 w-full bg-blue-500/70"
+                                    }
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-8"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-xl font-semibold text-white mb-4 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "Coursera - Data for Business Analytics using Microsoft Excel"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Learned how to analyze business data and build insightful reports using Microsoft Excel."
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://drive.google.com/file/d/1DndrPaq9mixiwUBg0L6gLm4VBxwvZY3w/view?usp=sharing",
+                                          "target": "_blank",
+                                          "rel": "noopener noreferrer",
+                                          "class": "inline-flex items-center gap-2 \n                             px-4 py-2 rounded-xl \n                             bg-white/10 hover:bg-white/20 \n                             text-sm text-white\n                             transition-all"
+                                        },
+                                        "text": "View Certificate"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-1 w-full bg-purple-500/70"
+                                    }
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-8"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-xl font-semibold text-white mb-4 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "NPTEL - Data Analytics with Python"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Studied data analysis concepts and implemented real-world analytics using Python libraries."
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://drive.google.com/file/d/1-bZpY7LFogWAF9o946DToVugoq0cYxKt/view?usp=sharing",
+                                          "target": "_blank",
+                                          "rel": "noopener noreferrer",
+                                          "class": "inline-flex items-center gap-2 \n                             px-4 py-2 rounded-xl \n                             bg-white/10 hover:bg-white/20 \n                             text-sm text-white\n                             transition-all"
+                                        },
+                                        "text": "View Certificate"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "group relative rounded-3xl overflow-hidden \n                         bg-white/5 backdrop-blur-xl\n                         border border-white/10\n                         hover:border-blue-500/40\n                         hover:shadow-[0_0_30px_rgba(59,130,246,0.3)]\n                         transition-all duration-500"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "h-1 w-full bg-orange-500/70"
+                                    }
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "p-8"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-xl font-semibold text-white mb-4 group-hover:text-blue-400 transition"
+                                        },
+                                        "text": "NPTEL - Cloud Computing"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-gray-400 text-sm leading-relaxed mb-6"
+                                        },
+                                        "text": "Covered cloud architecture, deployment models, services, and modern cloud technologies."
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://drive.google.com/file/d/1F7KtJgsKMTxplkR4jHhsLD8PdHlhz5zA/view?usp=sharing",
+                                          "target": "_blank",
+                                          "rel": "noopener noreferrer",
+                                          "class": "inline-flex items-center gap-2 \n                             px-4 py-2 rounded-xl \n                             bg-white/10 hover:bg-white/20 \n                             text-sm text-white\n                             transition-all"
+                                        },
+                                        "text": "View Certificate"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "section",
+                "attrs": {
+                  "id": "contact",
+                  "class": "scroll-mt-24"
+                },
+                "children": [
+                  {
+                    "tag": "section",
+                    "attrs": {
+                      "id": "contact",
+                      "class": "py-16 md:py-20 px-4 md:px-6 bg-gray-900 relative z-20 animate-fade"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "container mx-auto max-w-4xl"
+                        },
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "attrs": {
+                              "class": "text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 gradient-text"
+                            },
+                            "text": "Get In Touch"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "grid md:grid-cols-2 gap-8 md:gap-12"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "space-y-6 md:space-y-8"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {},
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "text-xl md:text-2xl font-semibold mb-4 text-white"
+                                        },
+                                        "text": "Let's Connect"
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "text-sm md:text-base text-gray-300 leading-relaxed"
+                                        },
+                                        "text": "I'm always interested in discussing new opportunities, innovative projects, or just having a chat about technology. Feel free to reach out!"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "space-y-4"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex items-center gap-3"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "mailto:2312099@nec.edu.in",
+                                              "class": "text-blue-600 hover:text-blue-500 transition-colors"
+                                            }
+                                          },
+                                          {
+                                            "tag": "p",
+                                            "attrs": {
+                                              "class": "text-white font-2xl"
+                                            },
+                                            "text": "2312099@nec.edu.in"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex items-center gap-3"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://github.com/Sathish-2399",
+                                              "class": "text-blue-400 hover:text-blue-300 transition-colors"
+                                            }
+                                          },
+                                          {
+                                            "tag": "p",
+                                            "attrs": {
+                                              "class": "text-white font-2xl"
+                                            },
+                                            "text": "GitHub"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex items-center gap-3"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "href": "https://linkedin.com/in/sathish-b-cse",
+                                              "target": "_blank",
+                                              "rel": "noopener noreferrer",
+                                              "class": "text-blue-500 hover:text-blue-400 transition-colors"
+                                            }
+                                          },
+                                          {
+                                            "tag": "p",
+                                            "attrs": {
+                                              "class": "text-white"
+                                            },
+                                            "text": "LinkedIn"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bg-gray-800/80 border border-gray-700 rounded-lg p-4 md:p-6"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "text-lg md:text-xl font-semibold text-white mb-4 md:mb-6"
+                                    },
+                                    "text": "Send a Message"
+                                  },
+                                  {
+                                    "tag": "form",
+                                    "attrs": {
+                                      "action": "https://formspree.io/f/xdkqlovp",
+                                      "method": "POST",
+                                      "class": "space-y-4"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "input",
+                                        "attrs": {
+                                          "placeholder": "Your Name",
+                                          "class": "w-full bg-gray-700/50 border border-gray-600 text-white placeholder:text-gray-400 rounded-md px-3 py-2 text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-blue-500",
+                                          "required": "",
+                                          "type": "text",
+                                          "name": "name"
+                                        }
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "attrs": {
+                                          "placeholder": "Your Email",
+                                          "class": "w-full bg-gray-700/50 border border-gray-600 text-white placeholder:text-gray-400 rounded-md px-3 py-2 text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-blue-500",
+                                          "required": "",
+                                          "type": "email",
+                                          "name": "email"
+                                        }
+                                      },
+                                      {
+                                        "tag": "textarea",
+                                        "attrs": {
+                                          "name": "message",
+                                          "placeholder": "Your Message",
+                                          "rows": "4",
+                                          "class": "w-full bg-gray-700/50 border border-gray-600 text-white placeholder:text-gray-400 rounded-md px-3 py-2 text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none",
+                                          "required": ""
+                                        }
+                                      },
+                                      {
+                                        "tag": "button",
+                                        "attrs": {
+                                          "type": "submit",
+                                          "class": "w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 md:py-3 rounded-md transition-colors text-sm md:text-base"
+                                        },
+                                        "text": "Send Message"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "footer",
+                "attrs": {
+                  "id": "footer",
+                  "class": "bg-gray-900 py-6 md:py-8 px-4 md:px-6 relative z-20"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "container mx-auto text-center"
+                    },
+                    "children": [
+                      {
+                        "tag": "p",
+                        "attrs": {
+                          "class": "text-sm md:text-base text-gray-400"
+                        },
+                        "text": "© 2025 Sathish B. Built with React, Vite, and Tailwind CSS."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [
+    {
+      "text": "Download Resume",
+      "href": "https://sathish3718-portfolio.netlify.app/SATHISH%20B%20-%20RESUME.pdf",
+      "section": "I'm Sathish B"
+    }
+  ],
+  "facultyProfiles": []
+}

@@ -1,0 +1,954 @@
+{
+  "_info": {
+    "tool": "dom_scanner_crawl",
+    "startUrl": "https://www.google.com/",
+    "pagesScanned": 10,
+    "scrapedAt": "2026-04-24T04:24:52.676Z",
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\crawl_https_www_google_com_1777004692676.json"
+  },
+  "pages": [
+    {
+      "meta": {
+        "title": "Google",
+        "url": "https://www.google.com/",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:22:09.852Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "About",
+          "href": "https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Store",
+          "href": "https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Gmail",
+          "href": "https://mail.google.com/mail/&ogbl",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Images",
+          "href": "https://www.google.com/imghp?hl=en&ogbl",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "",
+          "href": "https://www.google.co.in/intl/en/about/products",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Sign in",
+          "href": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "हिन्दी",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCA",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "বাংলা",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCE",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "తెలుగు",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCI",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "मराठी",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCM",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "தமிழ்",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCQ",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ગુજરાતી",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCU",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಕನ್ನಡ",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCY",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "മലയാളം",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCc",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ਪੰਜਾਬੀ",
+          "href": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=pa&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCg",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Advertising",
+          "href": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Business",
+          "href": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "How Search works",
+          "href": "https://google.com/search/howsearchworks/?fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Privacy",
+          "href": "https://policies.google.com/privacy?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Terms",
+          "href": "https://policies.google.com/terms?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search settings",
+          "href": "https://www.google.com/preferences?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Advanced search",
+          "href": "https://www.google.com/advanced_search?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Your data in Search",
+          "href": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search history",
+          "href": "https://www.google.com/history/optout?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search help",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "About Store Gmail Images Sign in Upload image Upload file AI Mode Choose what you’re giving feedback on See more Report inappropriate predictions See the latest announcements from Google Cloud Next '26 Google offered in: हिन्दी বাংলা తెలుగు मराठी தமிழ் ગુજરાતી ಕನ್ನಡ മലയാളം ਪੰਜਾਬੀ India Advertising Business How Search works Privacy Terms Settings Search settings Advanced search Your data in Search Search history Search help Send feedback Dark theme: Off"
+    },
+    {
+      "meta": {
+        "title": "Google Images",
+        "url": "https://www.google.com/imghp?hl=en&ogbl",
+        "description": "Google Images. The most comprehensive image search on the web.",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:22:29.722Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "",
+          "href": "https://www.google.co.in/intl/en/about/products?tab=ih",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Sign in",
+          "href": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/imghp%3Fhl%3Den%26ogbl&ec=GAZAAg",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "About",
+          "href": "https://about.google/?utm_source=google-IN&utm_medium=referral&utm_campaign=hp-footer&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Advertising",
+          "href": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Business",
+          "href": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "How Search works",
+          "href": "https://google.com/search/howsearchworks/?fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Privacy",
+          "href": "https://policies.google.com/privacy?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Terms",
+          "href": "https://policies.google.com/terms?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search settings",
+          "href": "https://www.google.com/preferences?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Advanced search",
+          "href": "https://www.google.com/advanced_image_search?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search history",
+          "href": "https://www.google.com/history/optout?hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Search help",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "Sign in images Choose what you’re giving feedback on See more Report inappropriate predictions India About Advertising Business How Search works Privacy Terms Settings Search settings Advanced search Search history Search help Send feedback Dark theme: Off"
+    },
+    {
+      "meta": {
+        "title": "खोज सेटिंग",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCA",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:22:48.394Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "खोज सेटिंग",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "साइन इन करें",
+          "href": "https://accounts.google.com/ServiceLogin?hl=hi&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dhi&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link में माता-पिता के कंट्रोल की सुविधा",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=hi&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "सहायता",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "निजता",
+          "href": "https://policies.google.com/privacy?hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "शर्तें",
+          "href": "https://policies.google.com/terms?hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "सहायता",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "निजता",
+          "href": "https://policies.google.com/privacy?hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "शर्तें",
+          "href": "https://policies.google.com/terms?hl=hi&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "खोज सेटिंग साइन इन करें निजता और सुरक्षा अन्य सेटिंग गतिविधि खोज को पसंद के मुताबिक बनाने की सुविधा चालू होने पर, Google आपको ज़्यादा काम के नतीजे और सुझाव देने के लिए, इस ब्राउज़र पर की गई खोजों का इस्तेमाल करता है खोज को पसंद के मुताबिक बनाने की सेटिंग चालू है कॉन्टेंट आपके पास यह चुनने का विकल्प है कि आपको किस तरह के खोज के नतीजे दिखने चाहिए. इसके लिए, अश्लील कॉन्टेंट को हटाने और पसंदीदा कॉन्टेंट की सेटिंग चुनें सेफ़ सर्च धुंधला करने की सुविधा चालू है ज़्यादा विकल्प Family Link में माता-पिता के कंट्रोल की सुविधा सुझाव/राय दें सहायता निजता शर्तें भाषा Google Search पर, डिसप्ले की भाषा मैनेज करें और पसंद के मुताबिक खोज के नतीजे पाने की सेटिंग चुनें भाषा और जगह डेस्कटॉप अपने डिवाइस पर, Google Search के दिखने और काम करने के तरीके को अपनी पसंद के मुताबिक बनाएं गहरे रंग वाली थीम डिवाइस की डिफ़ॉल्ट सेटिंग खोज के नतीजे नई विंडों में देखने हैं? खोज के नतीजे बोलकर सुनाने हैं? रुझान में चल रही खोजों की मदद से ऑटोकंप्लीट करें सुझाव/राय दें सहायता निजता शर्तें"
+    },
+    {
+      "meta": {
+        "title": "সার্চ সেটিংস",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCE",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:23:06.109Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "সার্চ সেটিংস",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "সাইন-ইন করুন",
+          "href": "https://accounts.google.com/ServiceLogin?hl=bn&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dbn&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link-এ অভিভাবকীয় নিয়ন্ত্রণ",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=bn-IN&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "সহায়তা",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "গোপনীয়তা",
+          "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "শর্তাদি",
+          "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "সহায়তা",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "গোপনীয়তা",
+          "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "শর্তাদি",
+          "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "সার্চ সেটিংস সাইন-ইন করুন গোপনীয়তা ও সুরক্ষা অন্য সেটিংস অ্যাক্টিভিটি সার্চ কাস্টমাইজ করার সুবিধা চালু থাকলে, আপনাকে আরও প্রাসঙ্গিক ফলাফল ও সাজেশন দেখাতে, Google এই ব্রাউজারে করা সার্চ ব্যবহার করে সার্চ কাস্টমাইজ করা চালু আছে কন্টেন্ট পছন্দমতো সাজিয়ে নেওয়া ও অনুপযুক্ত কন্টেন্ট সম্পর্কে পছন্দ সেট করার মাধ্যমে আপনি দেখেন এমন সার্চ ফলাফলের ধরন ম্যানেজ করুন SafeSearch অস্পষ্ট করার সুবিধা চালু আছে আরও বিকল্প Family Link-এ অভিভাবকীয় নিয়ন্ত্রণ প্রতিক্রিয়া সহায়তা গোপনীয়তা শর্তাদি ভাষা আপনার Google Search ডিসপ্লের জন্য ভাষা ম্যানেজ করুন ও নিজের ফলাফলের জন্য পছন্দ বেছে নিন ভাষা ও অঞ্চল ডেস্কটপ আপনার ডিভাইসে Google Search কেমন দেখাবে এবং কেমনভাবে কাজ করবে তা কাস্টমাইজ করুন ডার্ক থিম ডিভাইসের ডিফল্ট সেটিং ফলাফল নতুন উইন্ডোতে খোলে জনপ্রিয় সার্চ ব্যবহার করে সাজেশন অটোমেটিক সম্পূর্ণ করুন প্রতিক্রিয়া সহায়তা গোপনীয়তা শর্তাদি"
+    },
+    {
+      "meta": {
+        "title": "Search సెట్టింగ్‌లు",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCI",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:23:24.051Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "Search సెట్టింగ్‌లు",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "సైన్ ఇన్",
+          "href": "https://accounts.google.com/ServiceLogin?hl=te&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dte&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Linkపై తల్లిదండ్రుల కంట్రోల్స్",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=te&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "సహాయం",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "గోప్యత",
+          "href": "https://policies.google.com/privacy?hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "నిబంధనలు",
+          "href": "https://policies.google.com/terms?hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "సహాయం",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "గోప్యత",
+          "href": "https://policies.google.com/privacy?hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "నిబంధనలు",
+          "href": "https://policies.google.com/terms?hl=te&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "Search సెట్టింగ్‌లు సైన్ ఇన్ గోప్యత & భద్రత ఇతర సెట్టింగ్‌లు యాక్టివిటీ సెర్చ్ అనుకూలీకరణ ఆన్‌లో ఉన్నప్పుడు, Google మీకు మరింత సంబంధిత ఫలితాలు మరియు సిఫార్సులను అందించడానికి ఈ బ్రౌజర్ నుండి సెర్చ్‌లను ఉపయోగిస్తుంది Search అనుకూలీకరణ ఆన్‌లో ఉంది కంటెంట్ వ్యక్తిగతీకరణ, అందరికీ తగని కంటెంట్ సంబంధించి ప్రాధాన్యతలను సెట్ చేయడం ద్వారా మీరు చూసే సెర్చ్ ఫలితాల రకాలను మేనేజ్ చేయండి సేఫ్ సెర్చ్‌ బ్లరింగ్ ఆన్‌లో ఉంది మరిన్ని ఆప్షన్‌లు Family Linkపై తల్లిదండ్రుల కంట్రోల్స్ ఫీడ్‌బ్యాక్ సహాయం గోప్యత నిబంధనలు భాష మీ Google Search డిస్‌ప్లేకు సంబంధించిన భాషను మేనేజ్ చేయండి, అలాగే మీ ఫలితాల కోసం ప్రాధాన్యతలను ఎంచుకోండి భాష & ప్రాంతం డెస్క్‌టాప్ మీ పరికరంలో Google Search ఎలా కనిపిస్తుంది, అలాగే ఎలా పని చేస్తుంది అనేది అనుకూలంగా మార్చండి డార్క్ థీమ్‌ డివైజ్ ఆటోమేటిక్ సెట్టింగ్ ఫలితాలు కొత్త విండోలో తెరవాలి ట్రెండింగ్ సెర్చ్‌లతో ఆటో-కంప్లీట్ ఫీడ్‌బ్యాక్ సహాయం గోప్యత నిబంధనలు"
+    },
+    {
+      "meta": {
+        "title": "शोध सेटिंग्ज",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCM",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:23:41.375Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "शोध सेटिंग्ज",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "साइन इन",
+          "href": "https://accounts.google.com/ServiceLogin?hl=mr&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dmr&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link वरील पालक नियंत्रणे",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=mr&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "मदत",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "गोपनीयता",
+          "href": "https://policies.google.com/privacy?hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "अटी",
+          "href": "https://policies.google.com/terms?hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "मदत",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "गोपनीयता",
+          "href": "https://policies.google.com/privacy?hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "अटी",
+          "href": "https://policies.google.com/terms?hl=mr&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "शोध सेटिंग्ज साइन इन गोपनीयता आणि सुरक्षितता अन्य सेटिंग्ज ॲक्टिव्हिटी शोध कस्टमायझेशन सुरू असताना, Google तुम्हाला अधिक संबंधित परिणाम आणि शिफारशी देण्यासाठी या ब्राउझरवरील शोध वापरते Search कस्टमायझेशन सुरू आहे आशय पर्सनलायझेशन आणि लैंगिकदृष्ट्या भडक आशय यांसाठी प्राधान्ये सेट करून तुम्हाला दिसणारे शोध परिणाम व्यवस्थापित करा सुरक्षितशोध ब्लर करणे सुरू आहे आणखी पर्याय Family Link वरील पालक नियंत्रणे फीडबॅक मदत गोपनीयता अटी भाषा तुमच्या Google Search डिस्प्लेची भाषा व्यवस्थापित करा आणि तुमच्या परिणामांसाठी प्राधान्ये निवडा भाषा आणि प्रदेश डेस्कटॉप तुमच्या डिव्हाइसवर Google Search कसे दिसते आणि काम करते ते कस्टमाइझ करा गडद थीम डिव्हाइसचे डीफॉल्ट सेटिंग नवीन विंडोमध्ये परिणाम ट्रेंडिंग शोधांसह ऑटोकंप्लीट करा फीडबॅक मदत गोपनीयता अटी"
+    },
+    {
+      "meta": {
+        "title": "தேடல் அமைப்புகள்",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCQ",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:23:59.166Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "தேடல் அமைப்புகள்",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "உள்நுழைக",
+          "href": "https://accounts.google.com/ServiceLogin?hl=ta&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dta&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Linkகில் பெற்றோர் கட்டுப்பாடுகள்",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=ta&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "உதவி",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "தனியுரிமை",
+          "href": "https://policies.google.com/privacy?hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "விதிமுறைகள்",
+          "href": "https://policies.google.com/terms?hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "உதவி",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "தனியுரிமை",
+          "href": "https://policies.google.com/privacy?hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "விதிமுறைகள்",
+          "href": "https://policies.google.com/terms?hl=ta&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "தேடல் அமைப்புகள் உள்நுழைக தனியுரிமை & பாதுகாப்பு பிற அமைப்புகள் செயல்பாடு தேடல் பிரத்தியேகமாக்கல் அம்சம் இயக்கப்பட்டிருந்தால், மிகவும் தொடர்புடைய முடிவுகளையும் பரிந்துரைகளையும் உங்களுக்கு வழங்குவதற்காக இந்த உலாவியில் உள்ள தேடல் விவரங்களை Google பயன்படுத்தும். Search பிரத்தியேகமாக்கல் இயக்கப்பட்டுள்ளது உள்ளடக்கம் பிரத்தியேகமாக்கம் மற்றும் வெளிப்படையான உள்ளடக்கத்திற்கான விருப்பங்களை அமைப்பதன் மூலம் உங்களுக்குக் காட்டப்படும் தேடல் முடிவுகளின் வகைகளை நிர்வகிக்கலாம் பாதுகாப்பான தேடல் மங்கலாக்குதல் இயக்கப்பட்டுள்ளது கூடுதல் விருப்பங்கள் Family Linkகில் பெற்றோர் கட்டுப்பாடுகள் கருத்து உதவி தனியுரிமை விதிமுறைகள் மொழி உங்கள் Google Search முகப்புப் பக்கத்திற்கான மொழியை நிர்வகிக்கலாம் மற்றும் உங்கள் தேடல்களுக்கான விருப்பத்தேர்வுகளைத் தேர்ந்தெடுக்கலாம் மொழி & பிராந்தியம் டெஸ்க்டாப் உங்கள் சாதனத்தில் Google Search எப்படிக் காட்டப்பட வேண்டும், செயல்பட வேண்டும் என்பதைப் பிரத்தியேகமாக்கலாம் டார்க் தீம் சாதனத்தின் இயல்புநிலை புதிய பக்கத்தில் முடிவுகள் பிரபலமான தேடல்களைப் பயன்படுத்தித் தானாக நிரப்பு கருத்து உதவி தனியுரிமை விதிமுறைகள்"
+    },
+    {
+      "meta": {
+        "title": "શોધ સેટિંગ",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCU",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:24:16.893Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "શોધ સેટિંગ્સ",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "સાઇન ઇન",
+          "href": "https://accounts.google.com/ServiceLogin?hl=gu&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dgu&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link પર માતાપિતાના યોગ્ય નિયંત્રણો",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=gu&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "સહાય",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ગોપનીયતા",
+          "href": "https://policies.google.com/privacy?hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "શરતો",
+          "href": "https://policies.google.com/terms?hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "સહાય",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ગોપનીયતા",
+          "href": "https://policies.google.com/privacy?hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "શરતો",
+          "href": "https://policies.google.com/terms?hl=gu&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "શોધ સેટિંગ્સ સાઇન ઇન પ્રાઇવસી અને સલામતી અન્ય સેટિંગ્સ પ્રવૃત્તિ જ્યારે શોધને કસ્ટમાઇઝ કરવાની સુવિધા ચાલુ હોય, ત્યારે તમને વધુ સંબંધિત પરિણામો અને સુઝાવો આપવા માટે, Google આ બ્રાઉઝરમાંની શોધનો ઉપયોગ કરે છે Search કસ્ટમાઇઝેશન ચાલુ છે કન્ટેન્ટ કન્ટેન્ટને મનગમતું બનાવવા અને અયોગ્ય કન્ટેન્ટ માટે પસંદગીઓ સેટ કરીને તમે જુઓ છો તે પ્રકારના શોધ પરિણામોને મેનેજ કરો સલામત શોધ બ્લરિંગ ચાલુ છે વધુ વિકલ્પો Family Link પર માતાપિતાના યોગ્ય નિયંત્રણો પ્રતિસાદ સહાય ગોપનીયતા શરતો ભાષા તમારા Google Search ડિસ્પ્લેની ભાષાને મેનેજ કરો અને તમારા પરિણામો માટે પસંદગીઓને પસંદ કરો ભાષા અને પ્રદેશ ડેસ્કટૉપ તમારા ડિવાઇસ પર Google Search કેવું દેખાય અને કેવી રીતે કાર્ય કરે તે કસ્ટમાઇઝ કરો ઘેરી થીમ ડિવાઇસનું ડિફૉલ્ટ સેટિંગ પરિણામો નવી વિન્ડોમાં આવશે વલણમાં છે એવી શોધ વડે ઑટોમૅટિક રીતે પૂર્ણ કરો પ્રતિસાદ સહાય ગોપનીયતા શરતો"
+    },
+    {
+      "meta": {
+        "title": "ಹುಡುಕಾಟ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCY",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:24:34.693Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "ಹುಡುಕಾಟ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಸೈನ್ ಇನ್",
+          "href": "https://accounts.google.com/ServiceLogin?hl=kn&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dkn&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link ನಲ್ಲಿ ಪೋಷಕ ನಿಯಂತ್ರಣಗಳು",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=kn&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಸಹಾಯ",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಗೌಪ್ಯತೆ",
+          "href": "https://policies.google.com/privacy?hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ನಿಯಮಗಳು",
+          "href": "https://policies.google.com/terms?hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಸಹಾಯ",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ಗೌಪ್ಯತೆ",
+          "href": "https://policies.google.com/privacy?hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "ನಿಯಮಗಳು",
+          "href": "https://policies.google.com/terms?hl=kn&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "ಹುಡುಕಾಟ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಸೈನ್ ಇನ್ ಗೌಪ್ಯತೆ ಮತ್ತು ಸುರಕ್ಷತೆ ಇತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಚಟುವಟಿಕೆ ಹುಡುಕಾಟ ಕಸ್ಟಮೈಸೇಶನ್ ಆನ್ ಆಗಿರುವಾಗ, ನಿಮಗೆ ಇನ್ನಷ್ಟು ಸೂಕ್ತವಾದ ಫಲಿತಾಂಶಗಳು ಹಾಗೂ ಶಿಫಾರಸುಗಳನ್ನು ನೀಡಲು ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿನ ಹುಡುಕಾಟಗಳನ್ನು Google ಬಳಸುತ್ತದೆ Search ಕಸ್ಟಮೈಸ್ ಮಾಡುವಿಕೆ ಆನ್ ಆಗಿದೆ ಕಂಟೆಂಟ್ ವೈಯಕ್ತಿಕಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಅಶ್ಲೀಲ ಕಂಟೆಂಟ್ ಆದ್ಯತೆಗಳನ್ನು ಸೆಟ್ ಮಾಡುವ ಮೂಲಕ ನೀವು ನೋಡುವ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳ ಪ್ರಕಾರಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಸುರಕ್ಷಿತ ಹುಡುಕಾಟ ಬ್ಲರ್ ಮಾಡುವುದು ಆನ್ ಆಗಿದೆ ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು Family Link ನಲ್ಲಿ ಪೋಷಕ ನಿಯಂತ್ರಣಗಳು ಪ್ರತಿಕ್ರಿಯೆ ಸಹಾಯ ಗೌಪ್ಯತೆ ನಿಯಮಗಳು ಭಾಷೆ ನಿಮ್ಮ Google Search ಡಿಸ್‌ಪ್ಲೇ ಭಾಷೆಯನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಫಲಿತಾಂಶಗಳ ಕುರಿತ ಆದ್ಯತೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ಭಾಷೆ ಮತ್ತು ಪ್ರದೇಶ ಡೆಸ್ಕ್‌ಟಾಪ್ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ Google Search ಹೇಗೆ ಕಾಣಬೇಕು ಮತ್ತು ಕಾರ್ಯನಿರ್ವಹಿಸಬೇಕು ಎಂಬುದನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ ಡಾರ್ಕ್ ಥೀಮ್ ಸಾಧನದ ಡೀಫಾಲ್ಟ್ ಫಲಿತಾಂಶಗಳು ಹೊಸ ವಿಂಡೋದಲ್ಲಿ ತೆರೆಯುತ್ತವೆ ಟ್ರೆಂಡಿಂಗ್ ಹುಡುಕಾಟಗಳ ಜೊತೆ ಆಟೋಕಂಪ್ಲೀಟ್‌ ಆಗುತ್ತದೆ ಪ್ರತಿಕ್ರಿಯೆ ಸಹಾಯ ಗೌಪ್ಯತೆ ನಿಯಮಗಳು"
+    },
+    {
+      "meta": {
+        "title": "തിരയൽ ക്രമീകരണം",
+        "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCc",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:24:52.348Z"
+      },
+      "navMenus": [],
+      "links": [
+        {
+          "text": "തിരയൽ ക്രമീകരണം",
+          "href": "https://www.google.com/webhp",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "സൈൻ ഇൻ",
+          "href": "https://accounts.google.com/ServiceLogin?hl=ml&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dml&ec=GAZAAQ",
+          "target": "_top",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "Family Link-ലെ രക്ഷാകർതൃ നിയന്ത്രണങ്ങൾ",
+          "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=ml&authuser=0",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "സഹായം",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "സ്വകാര്യത",
+          "href": "https://policies.google.com/privacy?hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "നിബന്ധനകൾ",
+          "href": "https://policies.google.com/terms?hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "സഹായം",
+          "href": "https://support.google.com/websearch/?p=ws_results_help&hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "സ്വകാര്യത",
+          "href": "https://policies.google.com/privacy?hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        },
+        {
+          "text": "നിബന്ധനകൾ",
+          "href": "https://policies.google.com/terms?hl=ml&fg=1",
+          "target": "_self",
+          "rel": "",
+          "isPDF": false
+        }
+      ],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "തിരയൽ ക്രമീകരണം സൈൻ ഇൻ സ്വകാര്യതയും സുരക്ഷയും മറ്റ് ക്രമീകരണം ആക്റ്റിവിറ്റി തിരയൽ ഇഷ്ടാനുസൃതമാക്കൽ ഓണായിരിക്കുമ്പോൾ, നിങ്ങൾക്ക് കൂടുതൽ പ്രസക്തമായ ഫലങ്ങളും നിർദ്ദേശങ്ങളും നൽകാൻ Google ഈ ബ്രൗസറിൽ നിന്നുള്ള തിരയലുകൾ ഉപയോഗിക്കുന്നു തിരയൽ ഇഷ്‌ടാനുസൃതമാക്കൽ ഓണാണ് ഉള്ളടക്കം വ്യക്തിപരമാക്കൽ, പ്രായപൂർത്തിയായവർക്കുള്ള ഉള്ളടക്കം എന്നിവയ്ക്കുള്ള മുൻഗണനകൾ സജ്ജീകരിച്ച് നിങ്ങൾ കാണുന്ന തിരയൽ ഫലങ്ങളുടെ തരങ്ങൾ മാനേജ് ചെയ്യുക SafeSearch മങ്ങിക്കൽ ഓണാണ് കൂടുതൽ ഓപ്‌ഷനുകൾ Family Link-ലെ രക്ഷാകർതൃ നിയന്ത്രണങ്ങൾ ഫീഡ്ബാക്ക് സഹായം സ്വകാര്യത നിബന്ധനകൾ ഭാഷ Google Search ഡിസ്‌പ്ലേയുടെ ഭാഷ മാനേജ് ചെയ്യുക, നിങ്ങളുടെ ഫലങ്ങളെക്കുറിച്ചുള്ള മുൻഗണനകൾ തിരഞ്ഞെടുക്കുക ഭാഷയും മേഖലയും ഡെസ്‌ക്‌ടോപ്പ് നിങ്ങളുടെ ഉപകരണത്തിൽ Google Search-ന്റെ രൂപവും പ്രവർത്തനവും ഇഷ്ടാനുസൃതമാക്കുക ഡാർക്ക് തീം ഉപകരണ ഡിഫോള്‍ട്ട് പുതിയ വിൻഡോയിലെ ഫലങ്ങൾ ട്രെൻഡിംഗ് തിരയലുകൾ ഉപയോഗിച്ച് സ്വയമേവ പൂർത്തിയാക്കുക ഫീഡ്ബാക്ക് സഹായം സ്വകാര്യത നിബന്ധനകൾ"
+    }
+  ]
+}

@@ -1,0 +1,1014 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://web.whatsapp.com/",
+    "scrapedAt": "2026-04-23T06:50:03.921Z",
+    "elapsedSeconds": 18.55,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_web_whatsapp_com_2026-04-23T06-49-44-921Z.json"
+  },
+  "meta": {
+    "title": "WhatsApp",
+    "url": "https://web.whatsapp.com/",
+    "description": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with ease, all for free.",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-23T06:50:03.921Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 0,
+    "totalImages": 0,
+    "totalHeadings": 0,
+    "notices": 0,
+    "pageTextChars": 680,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [],
+  "notices": [],
+  "links": [],
+  "images": [],
+  "pageText": "wa-logo wa-wordmark web-login-desktop-upsell-illustration Download WhatsApp for Windows Get extra features like voice and video calling, screen sharing and more. Get the app chevron Download ic-download Scan to log in Link with phone number instead. 1 Scan the QR code with your phone's camera 2 Tap the link to open WhatsApp wa-square-icon 3 Scan the QR code again to link to your account Need help? wa-brand-arrow-out WhatsApp logo ic-check Stay logged in on this browser info-refreshed Log in with phone number wa-brand-arrow-right Don't have a WhatsApp account? Get started wa-brand-arrow-out lock-outline Your personal messages are end-to-end encrypted Terms & Privacy Policy",
+  "domTree": {
+    "tag": "body",
+    "attrs": {
+      "class": "dark color-refresh roboto-font"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "mount_0_0_Lz"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": ""
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "app"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "x78zum5 xdt5ytf x5yr21d"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "tabindex": "-1",
+                          "class": "_aiwn app-wrapper-web font-fix os-win xul6ihk xoeyzqq"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "id": "wa-popovers-bucket"
+                            }
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": ""
+                            }
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": ""
+                            }
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x2lwn1j x1nhvcw1 xdt5ytf x1dr59a3 xw2csxc x1odjw0f xyinxu5 xp48ta0 x1g2khh7 xtssl2i xp9ttsr x6s0dn4 x9f619 xowvryd xe4h88v"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 xh8yej3 xwzfr38",
+                                  "style": "flex-shrink: 0;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x1icxu4v x1rdy4ex",
+                                          "style": "flex-grow: 0;"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "data-testid": "wa-logo",
+                                              "aria-hidden": "true",
+                                              "data-icon": "wa-logo",
+                                              "class": ""
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 xe9ewy2",
+                                          "style": "flex-grow: 1;"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "data-testid": "wa-wordmark",
+                                              "aria-hidden": "true",
+                                              "data-icon": "wa-wordmark",
+                                              "class": ""
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8",
+                                          "style": "flex-grow: 0;"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xgpatz3 xeuugli x2lwn1j xl56j7k xdt5ytf x6s0dn4",
+                                  "style": "flex-grow: 1; flex-shrink: 0;"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "x1lliihq xh8yej3"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 xamitd3 x7v7x1q xy296fx x1p5oq8j x15zmtp0 xwxc41k x1oiqv2n x1rsuxf0 xcgujcq x1igtfuo x13up0n2 x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xpypsur x1fe0zbt x249io5 xtq6bvn x12peec7 x91od0 x18w32sv xym2i8p xk3sftt x1i50ybd"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1qgv0r9 xeuugli x2lwn1j xl56j7k x1q0g3np x6s0dn4"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl",
+                                                  "style": "flex-shrink: 0;"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "data-testid": "web-login-desktop-upsell-illustration",
+                                                      "aria-hidden": "true",
+                                                      "data-icon": "web-login-desktop-upsell-illustration",
+                                                      "class": ""
+                                                    }
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1r0jzty xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl",
+                                                  "style": "flex-grow: 1;"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x1cy8zhl x1c3i2sq xk50ysn x1o2sk6j xowvryd"
+                                                    },
+                                                    "text": "Download WhatsApp for Windows"
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x1cy8zhl xowvryd x1jchvi3 xo1l8bm x1fc57z9 x1qh72ku"
+                                                    },
+                                                    "text": "Get extra features like voice and video calling, screen sharing and more."
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 xamitd3 xwldb3t x1s85apg xe8os0b xd80u2d",
+                                                      "style": "flex-shrink: 0;"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "role": "button",
+                                                          "tabindex": "0",
+                                                          "data-testid": "download-native-client-button-inline",
+                                                          "class": "xujl8zx x1vs5fdg xewurvo x3pynha xowvryd xk50ysn xcul1l7"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x17zd0t2 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "type": "text",
+                                                                "content": "Get the app"
+                                                              },
+                                                              {
+                                                                "tag": "span",
+                                                                "attrs": {
+                                                                  "data-testid": "chevron",
+                                                                  "aria-hidden": "true",
+                                                                  "data-icon": "chevron",
+                                                                  "class": ""
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x1qh72ku",
+                                                  "style": "flex-shrink: 0;"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "button",
+                                                    "attrs": {
+                                                      "class": "xjb2p0i x1ypdohk xtnn1bt x9v5kkp xmw7ebm xrdum7p x-default-marker xk50ysn x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x1ipd3cv xdx94on xqutoja xsiszko x17m9png x91sizk x1vva9xg x1jfkl46 x1jchvi3 x1d3mw78 xdd8jsf x1wfn8jh x126k92a x6ikm8r x10wlt62 x1n2onr6 x1vjfegm xeh1a47 xowvryd xmp5vt6 xq4q3us x19qpkoy xine9no xdfradd x12ijfkc x889kno x1a8lsjc x13jy36j x64bnmy",
+                                                      "tabindex": "0",
+                                                      "data-testid": "download-native-client-button",
+                                                      "aria-disabled": "false",
+                                                      "type": "button"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j xl56j7k x1q0g3np x6s0dn4"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8"
+                                                            },
+                                                            "text": "Download"
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x1onr9mi x1kgmq87 x72az59"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "attrs": {
+                                                                  "aria-hidden": "true"
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x10l6tqk x8knxv4 x13vifvy x1o0tod x1u74lcz xajigtk x37n5ga x1c9tyrk xeusxvb x1pahc9y x1ertn4p x1f4dtem xyz1g3t x1y3a7h5"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "x1lliihq"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 xamitd3 x7v7x1q xy296fx xbl0rts x4i7bpe x15zmtp0 x1sgudl8 x1oiqv2n x1rsuxf0 xcgujcq x1igtfuo x13up0n2 x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xpypsur x1fe0zbt x249io5 xtq6bvn x12peec7 x91od0 xvl3i4w xfqsd3n xzg3blf x191sbug"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 xh8yej3"
+                                            }
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xe93d63 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x1cy8zhl xkh2ocl x6s0dn4 x1qughib xi32cqo x1qgv0r9 x18t01z2 xr3inr3"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 xamitd3 x12fk4p8 xe93d63 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl",
+                                                      "style": "flex-grow: 1; flex-shrink: 2;"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 xh8yej3 x1cy8zhl xob9gl2 x1yc453h x1nj6vil x1eyeirb x8gkquz"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x579bpy xo1l8bm xggjnk3 xowvryd"
+                                                            },
+                                                            "text": "Scan to log in"
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "role": "button",
+                                                              "tabindex": "0",
+                                                              "class": "xrwxeff x10l6tqk x80663w x1i1rx1s xjm9jq1 x6ikm8r x10wlt62 x8o5u1m x162dhgo xm14bv4 x1p9y9v0 x1e1yudw x1ayw9wz xlsgc75 x2iotq7 x1kpoq75 xcjmxlc xvjdqlt x1wus5lo x1ip307p x1qoaid1 x19byxu8"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x1v5yvga"
+                                                                },
+                                                                "text": "Link with phone number instead."
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "ol",
+                                                            "attrs": {
+                                                              "id": "link-device-instructions-list",
+                                                              "class": "x3yw8vx x78zum5 xdt5ytf x1kb72lq x1n2onr6 x1o2sk6j xdj266r x14z9mp xat24cr x1lziwak"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "li",
+                                                                "attrs": {
+                                                                  "class": "x1c3i2sq x1yc453h x78zum5 x7a106z x1aj3ljl x1jxy7q1 xoegz02 x1hql6x6"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x78zum5 x6s0dn4 xl56j7k xe5due1 xvy4d1p xxk0z11 x2lah0s x1gnnqk1 x12peec7 x1mqxbix x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xpypsur x1fe0zbt x249io5 xtq6bvn x1c9tyrk xeusxvb x1pahc9y x1ertn4p"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "x1f6kntn x1k70j0n x2fvf9 xzueoph xdwrcjd"
+                                                                        },
+                                                                        "text": "1"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {},
+                                                                    "text": "Scan the QR code with your phone's camera"
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "li",
+                                                                "attrs": {
+                                                                  "class": "x1c3i2sq x1yc453h x78zum5 x7a106z x1aj3ljl x1jxy7q1 xoegz02 x1hql6x6"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x78zum5 x6s0dn4 xl56j7k xe5due1 xvy4d1p xxk0z11 x2lah0s x1gnnqk1 x12peec7 x1mqxbix x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xpypsur x1fe0zbt x249io5 xtq6bvn x1c9tyrk xeusxvb x1pahc9y x1ertn4p"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "x1f6kntn x1k70j0n x2fvf9 xzueoph xdwrcjd"
+                                                                        },
+                                                                        "text": "2"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {},
+                                                                    "children": [
+                                                                      {
+                                                                        "type": "text",
+                                                                        "content": "Tap the link to open"
+                                                                      },
+                                                                      {
+                                                                        "tag": "strong",
+                                                                        "attrs": {
+                                                                          "class": "x1rg5ohu xk50ysn x1o2sk6j"
+                                                                        },
+                                                                        "children": [
+                                                                          {
+                                                                            "type": "text",
+                                                                            "content": "WhatsApp"
+                                                                          },
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "attrs": {
+                                                                              "class": "x6s0dn4 x1rg5ohu x16dsc37 xxk0z11"
+                                                                            },
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "attrs": {
+                                                                                  "data-testid": "wa-square-icon",
+                                                                                  "aria-hidden": "true",
+                                                                                  "data-icon": "wa-square-icon",
+                                                                                  "class": ""
+                                                                                }
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "li",
+                                                                "attrs": {
+                                                                  "class": "x1c3i2sq x1yc453h x78zum5 x7a106z x1aj3ljl x1jxy7q1 xoegz02 x1hql6x6"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x78zum5 x6s0dn4 xl56j7k xe5due1 xvy4d1p xxk0z11 x2lah0s x1gnnqk1 x12peec7 x1mqxbix x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xpypsur x1fe0zbt x249io5 xtq6bvn x1c9tyrk xeusxvb x1pahc9y x1ertn4p"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "x1f6kntn x1k70j0n x2fvf9 xzueoph xdwrcjd"
+                                                                        },
+                                                                        "text": "3"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {},
+                                                                    "text": "Scan the QR code again to link to your account"
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x10l6tqk x1i1rx1s x1vpr2pd x42x0ya x6s0dn4 xdj266r xsb47vp xat24cr x1gpu1cy x1vjfegm"
+                                                                }
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x1sy10c2"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "role": "button",
+                                                                  "tabindex": "0",
+                                                                  "data-testid": "link-device-qrcode-alt-linking-help",
+                                                                  "class": "x1ypdohk x1rg5ohu xowvryd xk50ysn xcul1l7 x90lxvo xujl8zx x1vs5fdg xewurvo x3pynha"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x17zd0t2 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                        },
+                                                                        "text": "Need help?"
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                        },
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": {
+                                                                              "data-testid": "wa-brand-arrow-out",
+                                                                              "aria-hidden": "true",
+                                                                              "data-icon": "wa-brand-arrow-out",
+                                                                              "class": ""
+                                                                            }
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j xl56j7k xdt5ytf x6s0dn4 x1n2onr6 x1y8v6su x1eq81zi",
+                                                      "style": "flex-grow: 0; flex-shrink: 0;"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {},
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "data-testid": "link-device-qr-code",
+                                                              "class": "x1n2onr6 x78zum5 x1okw0bk x6s0dn4 xl56j7k x9r4l05 x8idabb x6ikm8r x10wlt62 xr9e8f9 x1e4oeot x1ui04y5 x6en5u8",
+                                                              "data-ref": "https://wa.me/settings/linked_devices#2@SD0FAzW2jmzXQl6U3Qsp5+aQgjhe1Dgfr+RWeN6ususWjw3UtUShHrMz+PMFPfLTB67DKBIte2AnngkMMr4Tqzthk/TxK1fEmT8=,NUWVsuTsYn+OUiVDxCdcka8w48UsPQUwMPioTclqgUk=,vcyLK7maA/AZHO44XnY2+tG2eHjexW5iFwIthcGqeSs=,KTawwQ9izb6YIP35u1eyB59s0zv6J1m006a2I+dhuL8=,1"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "attrs": {
+                                                                  "class": ""
+                                                                }
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x10l6tqk xwa60dl xbudbmw xhtitgo x1fu8urw x1peatla x11lhmoz x87ps6o x1hc1fzr x7gkmsb"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "class": "x1rg5ohu x16dsc37 x82xf8i"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "canvas",
+                                                                "attrs": {
+                                                                  "width": "228",
+                                                                  "height": "228",
+                                                                  "aria-label": "Scan this QR code to link a device!",
+                                                                  "role": "img",
+                                                                  "style": "opacity: 1; transition: opacity 0.5s cubic-bezier(0.1, 0.82, 0.25, 1);"
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x78zum5 x1qughib xkh2ocl x1cy8zhl x1q0g3np xnlzww4 xozqiw3 x198rtga xxs79tx x1ewqh72"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xtqikln xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4 x1n2onr6",
+                                                          "dir": "auto"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1gslohp x2fvf9 x12nagc xdwrcjd xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x1nkjj8i xnnj0qo x1fpiwec x1xp25i"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "role": "none",
+                                                                      "class": "x1ja2u2z x1a2a7pz xxk0z11 xvy4d1p x3nfvp2 x6s0dn4 xl56j7k x9f619 xyqdw3p x1im30kd xg8j3zb x1djpfga x1n2onr6"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "aria-hidden": "true",
+                                                                          "tabindex": "-1",
+                                                                          "class": "x1n2onr6 x1ja2u2z x9f619 x2lah0s xamhcws x1alpsbp xlxy82 xyumdvf x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x6s0dn4 xl56j7k x3nfvp2 xmix8c7 x1xp8n7a xbrszos xea3l6g x18isctg x2q3nzr xlze6vy x47fsot x1rrvw3c x18djku1 xfn3atn"
+                                                                        },
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": {
+                                                                              "aria-hidden": "true",
+                                                                              "class": "x1pse0pq x78zum5 x6s0dn4 xl56j7k"
+                                                                            }
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "input",
+                                                                        "attrs": {
+                                                                          "class": "x1i10hfl x9f619 xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1ypdohk x5yr21d x1o0tod xdj266r x14z9mp xat24cr x1lziwak x1w3u9th x1a2a7pz xexx8yu xyri2b x18d9i69 x1c1uobl x10l6tqk x13vifvy xh8yej3",
+                                                                          "dir": "ltr",
+                                                                          "id": "auto-logout-toggle",
+                                                                          "aria-checked": "true",
+                                                                          "type": "checkbox",
+                                                                          "checked": ""
+                                                                        }
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1gslohp x12nagc xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x17zd0t2 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "label",
+                                                                        "attrs": {
+                                                                          "class": "xt0psk2 xk50ysn",
+                                                                          "for": "auto-logout-toggle"
+                                                                        },
+                                                                        "text": "Stay logged in on this browser"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "attrs": {
+                                                                          "class": "html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x4k7w5x x1h91t0o x1h9r5lt x1jfb8zj xv2umb2 x1beo9mf xaigb6o x12ejxvf x3igimt xarpa2k xedcshv x1lytzrv x1t2pt76 x7ja8zs x1qrby5j"
+                                                                        },
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "attrs": {
+                                                                              "class": "x3nfvp2 x1c9tyrk xeusxvb x1pahc9y x1ertn4p xtnn1bt x9v5kkp xmw7ebm xrdum7p",
+                                                                              "aria-label": "If selected, you'll stay logged into WhatsApp Web after closing the browser tab.",
+                                                                              "role": "img",
+                                                                              "tabindex": "0"
+                                                                            },
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "attrs": {
+                                                                                  "data-testid": "info-refreshed",
+                                                                                  "aria-hidden": "true",
+                                                                                  "data-icon": "info-refreshed",
+                                                                                  "class": ""
+                                                                                }
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "role": "button",
+                                                          "tabindex": "0",
+                                                          "data-testid": "link-device-qrcode-alt-linking-hint",
+                                                          "class": "x1ypdohk xujl8zx x1vs5fdg xewurvo x3pynha xowvryd xk50ysn xcul1l7 x90lxvo"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1iorvi4 xtssl2i x17zd0t2 xeuugli x2lwn1j xl56j7k x1q0g3np x1cy8zhl"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                },
+                                                                "text": "Log in with phone number"
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "data-testid": "wa-brand-arrow-right",
+                                                                      "aria-hidden": "true",
+                                                                      "data-icon": "wa-brand-arrow-right",
+                                                                      "class": ""
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8",
+                                      "style": "flex-shrink: 0;"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1na6gtj xeuugli x2lwn1j x1nhvcw1 xdt5ytf x6s0dn4 x1y1aw1k"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xfex06f xeuugli x2lwn1j x1nhvcw1 x1q0g3np x1cy8zhl"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x1y1aw1k xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl x1c3i2sq x1a6qonq"
+                                                },
+                                                "text": "Don't have a WhatsApp account?"
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xz9dl7a xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl x1jchvi3 xk50ysn x1ud3kw6"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "role": "button",
+                                                      "tabindex": "0",
+                                                      "data-testid": "link-device-qrcode-alt-linking-help",
+                                                      "class": "x1ypdohk x1rg5ohu xowvryd xk50ysn xcul1l7 x90lxvo xujl8zx x1vs5fdg xewurvo x3pynha"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x17zd0t2 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                            },
+                                                            "text": "Get started"
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 xeuugli x2lwn1j x1nhvcw1 xdt5ytf x1cy8zhl"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "attrs": {
+                                                                  "data-testid": "wa-brand-arrow-out",
+                                                                  "aria-hidden": "true",
+                                                                  "data-icon": "wa-brand-arrow-out",
+                                                                  "class": ""
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 x78zum5 xozqiw3 x1oa3qoh x12fk4p8 x17zd0t2 xeuugli x2lwn1j x1nhvcw1 x1q0g3np x6s0dn4"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "data-testid": "lock-outline",
+                                                      "aria-hidden": "true",
+                                                      "data-icon": "lock-outline",
+                                                      "class": ""
+                                                    }
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 x65c15g x9d7mpn x6ikm8r x10wlt62"
+                                                },
+                                                "text": "Your personal messages are end-to-end encrypted"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "role": "button",
+                                              "tabindex": "0",
+                                              "data-testid": "link-device-qrcode-alt-linking-tc",
+                                              "class": "x1ypdohk x65c15g x2b8uid x1pg5gke xo1l8bm xetkqiv xqhqf4p xt0b8zv"
+                                            },
+                                            "text": "Terms & Privacy Policy"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "x1c4vz4f xs83m0k xdl72j9 x1g77sc7 xeuugli x2lwn1j xozqiw3 x1oa3qoh x12fk4p8 xh8yej3 xwzfr38"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "has-finished-comet-page",
+          "hidden": "",
+          "style": "display: none;"
+        }
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

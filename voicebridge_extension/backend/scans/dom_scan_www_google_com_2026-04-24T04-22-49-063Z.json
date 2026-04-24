@@ -1,0 +1,1580 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCE",
+    "scrapedAt": "2026-04-24T04:23:06.109Z",
+    "elapsedSeconds": 16.73,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_www_google_com_2026-04-24T04-22-49-063Z.json"
+  },
+  "meta": {
+    "title": "সার্চ সেটিংস",
+    "url": "https://www.google.com/setprefs?sig=0_56i30-jNatbp-x4Oc7FJPKvXsb8%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiS-KzW0YWUAxUDTGwGHWVWI4MQ2ZgBCCE",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-24T04:23:06.109Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 9,
+    "totalImages": 1,
+    "totalHeadings": 0,
+    "notices": 0,
+    "pageTextChars": 822,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [],
+  "notices": [],
+  "links": [
+    {
+      "text": "সার্চ সেটিংস",
+      "href": "https://www.google.com/webhp",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "সাইন-ইন করুন",
+      "href": "https://accounts.google.com/ServiceLogin?hl=bn&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dbn&ec=GAZAAQ",
+      "target": "_top",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "Family Link-এ অভিভাবকীয় নিয়ন্ত্রণ",
+      "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=bn-IN&authuser=0",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "সহায়তা",
+      "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "গোপনীয়তা",
+      "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "শর্তাদি",
+      "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "সহায়তা",
+      "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "গোপনীয়তা",
+      "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    },
+    {
+      "text": "শর্তাদি",
+      "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+      "target": "_self",
+      "rel": "",
+      "isPDF": false
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.google.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
+      "alt": "Google",
+      "width": 74,
+      "height": 24,
+      "loading": "auto"
+    }
+  ],
+  "pageText": "সার্চ সেটিংস সাইন-ইন করুন গোপনীয়তা ও সুরক্ষা অন্য সেটিংস অ্যাক্টিভিটি সার্চ কাস্টমাইজ করার সুবিধা চালু থাকলে, আপনাকে আরও প্রাসঙ্গিক ফলাফল ও সাজেশন দেখাতে, Google এই ব্রাউজারে করা সার্চ ব্যবহার করে সার্চ কাস্টমাইজ করা চালু আছে কন্টেন্ট পছন্দমতো সাজিয়ে নেওয়া ও অনুপযুক্ত কন্টেন্ট সম্পর্কে পছন্দ সেট করার মাধ্যমে আপনি দেখেন এমন সার্চ ফলাফলের ধরন ম্যানেজ করুন SafeSearch অস্পষ্ট করার সুবিধা চালু আছে আরও বিকল্প Family Link-এ অভিভাবকীয় নিয়ন্ত্রণ প্রতিক্রিয়া সহায়তা গোপনীয়তা শর্তাদি ভাষা আপনার Google Search ডিসপ্লের জন্য ভাষা ম্যানেজ করুন ও নিজের ফলাফলের জন্য পছন্দ বেছে নিন ভাষা ও অঞ্চল ডেস্কটপ আপনার ডিভাইসে Google Search কেমন দেখাবে এবং কেমনভাবে কাজ করবে তা কাস্টমাইজ করুন ডার্ক থিম ডিভাইসের ডিফল্ট সেটিং ফলাফল নতুন উইন্ডোতে খোলে জনপ্রিয় সার্চ ব্যবহার করে সাজেশন অটোমেটিক সম্পূর্ণ করুন প্রতিক্রিয়া সহায়তা গোপনীয়তা শর্তাদি",
+  "domTree": {
+    "tag": "body",
+    "attrs": {
+      "jsaction": "xjhTIf:.CLIENT;O2vyse:.CLIENT;IVKTfe:.CLIENT;Ez7VMc:.CLIENT"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "RRdQAb OLKT8d"
+        },
+        "children": [
+          {
+            "tag": "span",
+            "attrs": {
+              "class": "header"
+            },
+            "children": [
+              {
+                "tag": "a",
+                "attrs": {
+                  "class": "CF3Ccd",
+                  "href": "/webhp"
+                },
+                "children": [
+                  {
+                    "tag": "img",
+                    "attrs": {
+                      "class": "logo",
+                      "src": "https://www.google.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
+                      "alt": "Google",
+                      "data-defe": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "attrs": {
+                      "class": "CVxCqb"
+                    },
+                    "text": "সার্চ সেটিংস"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "gb_Ma gb_Jd gb_Eb gb_e gb_8a gb_id",
+              "id": "gb"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "gb_7d gb_Bb gb_Xd",
+                  "data-ogsr-up": "",
+                  "style": "padding:0"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "gb_Id",
+                      "style": "display:block"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "gb_od"
+                        }
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "gb_0a gb_2d gb_Td gb_Kd",
+                          "aria-label": "সাইন-ইন করুন",
+                          "href": "https://accounts.google.com/ServiceLogin?hl=bn&passive=true&continue=https://www.google.com/preferences%3Fhl%3Dbn&ec=GAZAAQ",
+                          "target": "_top"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "gb_he"
+                            },
+                            "text": "সাইন-ইন করুন"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "style": "overflow: hidden; position: absolute; top: 0px; visibility: hidden; width: 420px; z-index: 991; height: 280px; margin-top: 70px; right: 0px; margin-right: 25px;"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "jscontroller": "gri7yb",
+              "class": "iORcjf",
+              "data-spbu": "https://www.google.com/setprefs?sig=0_y15rI85Kjtu6qC92rRqdTL2FrTU%3D&authuser=0",
+              "jsaction": "rcuQ6b:npT2md;mMf61e:DQwI8e;vfpBOb:xetsie"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "LFAdvb"
+                },
+                "children": [
+                  {
+                    "tag": "g-menu",
+                    "attrs": {
+                      "jsname": "pPvBWb",
+                      "jscontroller": "WlNQGd",
+                      "class": "yTik0 wplJBd",
+                      "role": "menu",
+                      "tabindex": "-1",
+                      "jsaction": "PSl28c;focus:h06R8;keydown:uYT2Vb;mouseenter:WOQqYb;mouseleave:Tx5Rb;mouseover:IgJl9c"
+                    },
+                    "children": [
+                      {
+                        "tag": "g-menu-item",
+                        "attrs": {
+                          "jsname": "NNJLud",
+                          "class": "nAmqJe UsaGfc EpPYLd Zt0a5e",
+                          "jscontroller": "CnSW2d",
+                          "role": "menuitem",
+                          "tabindex": "0",
+                          "data-short-label": "",
+                          "jsdata": "zPXzie;_;G_DqaeCNC9vjseMPx-K92AU1",
+                          "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQzPMKCAM"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jsname": "ibnC6b",
+                              "class": "YpcDnf OSrXXb"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "sjVJQd WL9owf"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "OPuSkc z1asCe"
+                                    }
+                                  },
+                                  {
+                                    "type": "text",
+                                    "content": "গোপনীয়তা ও সুরক্ষা"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "g-menu-item",
+                        "attrs": {
+                          "jsname": "NNJLud",
+                          "class": "nAmqJe EpPYLd Zt0a5e",
+                          "jscontroller": "CnSW2d",
+                          "role": "menuitem",
+                          "tabindex": "-1",
+                          "data-short-label": "",
+                          "jsdata": "zPXzie;_;G_DqaeCNC9vjseMPx-K92AU2",
+                          "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQzfMKCAQ"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jsname": "ibnC6b",
+                              "class": "YpcDnf OSrXXb"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "sjVJQd WL9owf"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "OPuSkc z1asCe DET5Lc"
+                                    }
+                                  },
+                                  {
+                                    "type": "text",
+                                    "content": "অন্য সেটিংস"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {},
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jsname": "j19Rqc",
+                      "class": "QuMdAb",
+                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQzvMKCAU"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "HrFxGf"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "WbeFJd IFnjPb",
+                              "role": "heading"
+                            },
+                            "text": "অ্যাক্টিভিটি"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "IPesud wHYlTd"
+                            },
+                            "text": "সার্চ কাস্টমাইজ করার সুবিধা চালু থাকলে, আপনাকে আরও প্রাসঙ্গিক ফলাফল ও সাজেশন দেখাতে, Google এই ব্রাউজারে করা সার্চ ব্যবহার করে"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "vLaHG"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jscontroller": "SozS2",
+                                  "class": "lnnMGf",
+                                  "data-nlurl": "/history/optout?hl=bn-IN",
+                                  "data-ui": "nl",
+                                  "overflow": "auto",
+                                  "role": "link",
+                                  "tabindex": "0",
+                                  "jsaction": "YOxyHf",
+                                  "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQpdoJCAc"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "HrqWPb",
+                                      "tabindex": "-1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "Q1bVje"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "caUihf z1asCe XTEKvc"
+                                            }
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "gn0F7d"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "sjVJQd RqT6ge"
+                                                },
+                                                "text": "সার্চ কাস্টমাইজ করা"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "jsname": "jOfkMb",
+                                              "class": "sjVJQd vFhVge"
+                                            },
+                                            "text": "চালু আছে"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "HrFxGf"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "WbeFJd IFnjPb",
+                              "role": "heading"
+                            },
+                            "text": "কন্টেন্ট"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "IPesud wHYlTd"
+                            },
+                            "text": "পছন্দমতো সাজিয়ে নেওয়া ও অনুপযুক্ত কন্টেন্ট সম্পর্কে পছন্দ সেট করার মাধ্যমে আপনি দেখেন এমন সার্চ ফলাফলের ধরন ম্যানেজ করুন"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "vLaHG"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jscontroller": "SozS2",
+                                  "class": "lnnMGf",
+                                  "data-nlurl": "/safesearch?utm_source=google&utm_medium=pref-page&hl=bn-IN&prev=https://www.google.com/preferences?hl%3Dbn&safe=&authuser=0&hcb=1",
+                                  "data-ui": "nl",
+                                  "overflow": "auto",
+                                  "role": "link",
+                                  "tabindex": "0",
+                                  "jsaction": "YOxyHf",
+                                  "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ1fMKCAk"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "HrqWPb",
+                                      "tabindex": "-1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "Q1bVje"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "caUihf"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "z1asCe"
+                                                }
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "gn0F7d"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "sjVJQd RqT6ge"
+                                                },
+                                                "text": "SafeSearch"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "jsname": "jOfkMb",
+                                              "class": "sjVJQd vFhVge"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "l1ocT",
+                                                  "data-value": "on"
+                                                },
+                                                "text": "ফিল্টার করার সুবিধা চালু করা আছে"
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "l1ocT",
+                                                  "data-value": "off"
+                                                },
+                                                "text": "বন্ধ আছে"
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "data-value": "images"
+                                                },
+                                                "text": "অস্পষ্ট করার সুবিধা চালু আছে"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "HrFxGf"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "WbeFJd IFnjPb",
+                              "role": "heading"
+                            },
+                            "text": "আরও বিকল্প"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ZGl10d"
+                            },
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": {
+                                  "class": "pkgtHd",
+                                  "href": "https://families.google/familylink/?utm_source=google&utm_medium=pref-page&hl=bn-IN&authuser=0",
+                                  "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ0_MKCAw",
+                                  "ping": "/url?sa=t&source=web&rct=j&url=https://families.google/familylink/%3Futm_source%3Dgoogle%26utm_medium%3Dpref-page%26hl%3Dbn-IN%26authuser%3D0&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ0_MKCAw&opi=89978449"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "fftALe"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "DkFjre"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "Yn7P6d z1asCe zg8bIe"
+                                            }
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "J3eKSc sjVJQd"
+                                            },
+                                            "text": "Family Link-এ অভিভাবকীয় নিয়ন্ত্রণ"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "Oar8Pc"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "data-authuser": "0",
+                              "data-locale": "bn-IN",
+                              "role": "button",
+                              "tabindex": "0",
+                              "jsaction": "Re6rEe"
+                            },
+                            "text": "প্রতিক্রিয়া"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8KwCCA0",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://support.google.com/websearch/%3Fp%3Dws_results_help%26hl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8KwCCA0&opi=89978449"
+                            },
+                            "text": "সহায়তা"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8awCCA4",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://policies.google.com/privacy%3Fhl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8awCCA4&opi=89978449"
+                            },
+                            "text": "গোপনীয়তা"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8qwCCA8",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://policies.google.com/terms%3Fhl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8qwCCA8&opi=89978449"
+                            },
+                            "text": "শর্তাদি"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jsname": "j19Rqc",
+                      "class": "QuMdAb tpjuVd",
+                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQzvMKCBA"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "HrFxGf"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "WbeFJd IFnjPb",
+                              "role": "heading"
+                            },
+                            "text": "ভাষা"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "IPesud wHYlTd"
+                            },
+                            "text": "আপনার Google Search ডিসপ্লের জন্য ভাষা ম্যানেজ করুন ও নিজের ফলাফলের জন্য পছন্দ বেছে নিন"
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "vLaHG"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "jscontroller": "SozS2",
+                                  "class": "lnnMGf",
+                                  "data-nlurl": "https://www.google.com/preferences?hl=bn&lang=1&prev=https://www.google.com/preferences?hl%3Dbn",
+                                  "data-ui": "nl",
+                                  "overflow": "auto",
+                                  "role": "link",
+                                  "tabindex": "0",
+                                  "jsaction": "YOxyHf",
+                                  "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ0PMKCBI"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "HrqWPb",
+                                      "tabindex": "-1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "Q1bVje"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "caUihf z1asCe GYDk8c"
+                                            }
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "gn0F7d"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "sjVJQd RqT6ge"
+                                                },
+                                                "text": "ভাষা ও অঞ্চল"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Fx8DUe"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "style": "height:18px;line-height:18px;width:18px",
+                                                  "class": "z1asCe GNeCNe"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "HrFxGf"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "WbeFJd IFnjPb",
+                                  "role": "heading"
+                                },
+                                "text": "ডেস্কটপ"
+                              },
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "IPesud wHYlTd"
+                                },
+                                "text": "আপনার ডিভাইসে Google Search কেমন দেখাবে এবং কেমনভাবে কাজ করবে তা কাস্টমাইজ করুন"
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "vLaHG"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jscontroller": "SozS2",
+                                      "class": "lnnMGf",
+                                      "data-froc": "1",
+                                      "data-pid": "cs",
+                                      "data-ui": "pro",
+                                      "overflow": "auto",
+                                      "role": "button",
+                                      "tabindex": "0",
+                                      "jsaction": "YOxyHf",
+                                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQq6IKCBQ"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "HrqWPb",
+                                          "tabindex": "-1"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Q1bVje"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "caUihf z1asCe tSAV7"
+                                                }
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "gn0F7d"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "sjVJQd RqT6ge"
+                                                    },
+                                                    "text": "ডার্ক থিম"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "jsname": "jOfkMb",
+                                                  "class": "sjVJQd vFhVge"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "l1ocT",
+                                                      "data-value": "2"
+                                                    },
+                                                    "text": "চালু আছে"
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "l1ocT",
+                                                      "data-value": "1"
+                                                    },
+                                                    "text": "বন্ধ আছে"
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "data-value": "0"
+                                                    },
+                                                    "text": "ডিভাইসের ডিফল্ট সেটিং"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "jscontroller": "YnVOeb",
+                                          "jsname": "X58x3b",
+                                          "class": "oEH4K"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "g-dialog",
+                                            "attrs": {
+                                              "jsname": "Sx9Kwc",
+                                              "jscontroller": "VEbNoe",
+                                              "data-vpload": "",
+                                              "jsaction": "jxvro:Imgh9b;dBhwS:TvD9Pc;mLt3mc;KyPa0e:cRhSI;wjOG7e:cRhSI",
+                                              "jsdata": "gctHtc;_;G_DqaeCNC9vjseMPx-K92AU3",
+                                              "jsshadow": ""
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "jsname": "XKSfm"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "jsname": "bF1uUb",
+                                                      "class": "kJFf0c KUf18"
+                                                    }
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "attrs": {
+                                                      "class": "mcPPZ nP0TDe xg7rAe",
+                                                      "jsaction": "trigger.dBhwS"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "LjfRsf",
+                                                          "aria-hidden": "true",
+                                                          "role": "button",
+                                                          "tabindex": "0",
+                                                          "jsaction": "focus:sT2f3e"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": {
+                                                          "jsslot": "",
+                                                          "jsaction": "mLt3mc"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": {
+                                                              "class": "qk7LXc TUOsUe Fb1AKc PnNX7d",
+                                                              "aria-label": "ডার্ক থিম",
+                                                              "data-open-ulv-dialog-text": "ডার্ক থিম",
+                                                              "role": "dialog"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "nUAT5b"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "class": "z1asCe tSAV7"
+                                                                    }
+                                                                  },
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "class": "bn4pzf IFnjPb",
+                                                                      "id": "cs-radio",
+                                                                      "role": "heading"
+                                                                    },
+                                                                    "text": "ডার্ক থিম"
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "jsname": "CSzuJd",
+                                                                  "class": "AyOtW JgzqYd GvbAwd",
+                                                                  "jscontroller": "f7t0Wc",
+                                                                  "aria-disabled": "false",
+                                                                  "aria-labelledby": "cs-radio",
+                                                                  "role": "radiogroup",
+                                                                  "jsaction": "rcuQ6b:npT2md"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "data-index": "0",
+                                                                      "jsname": "GCYh9b",
+                                                                      "class": "BZNeZc"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "input",
+                                                                        "attrs": {
+                                                                          "jsname": "kTWcDf",
+                                                                          "class": "cqDPEc",
+                                                                          "id": "_G_DqaeCNC9vjseMPx-K92AU_2",
+                                                                          "name": "_G_DqaeCNC9vjseMPx-K92AU_1",
+                                                                          "type": "radio"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "cEsi7d"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "VF8Chb"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "HyXFX"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "label",
+                                                                        "attrs": {
+                                                                          "class": "UdRGA sjVJQd",
+                                                                          "for": "_G_DqaeCNC9vjseMPx-K92AU_2",
+                                                                          "jsname": "dL0Rge",
+                                                                          "data-value": "2"
+                                                                        },
+                                                                        "text": "চালু আছে"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "data-index": "1",
+                                                                      "jsname": "GCYh9b",
+                                                                      "class": "BZNeZc"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "input",
+                                                                        "attrs": {
+                                                                          "jsname": "kTWcDf",
+                                                                          "class": "cqDPEc",
+                                                                          "id": "_G_DqaeCNC9vjseMPx-K92AU_3",
+                                                                          "name": "_G_DqaeCNC9vjseMPx-K92AU_1",
+                                                                          "type": "radio"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "cEsi7d"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "VF8Chb"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "HyXFX"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "label",
+                                                                        "attrs": {
+                                                                          "class": "UdRGA sjVJQd",
+                                                                          "for": "_G_DqaeCNC9vjseMPx-K92AU_3",
+                                                                          "jsname": "dL0Rge",
+                                                                          "data-value": "1"
+                                                                        },
+                                                                        "text": "বন্ধ আছে"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "attrs": {
+                                                                      "data-index": "2",
+                                                                      "jsname": "GCYh9b",
+                                                                      "class": "BZNeZc"
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "input",
+                                                                        "attrs": {
+                                                                          "jsname": "kTWcDf",
+                                                                          "class": "cqDPEc",
+                                                                          "checked": "checked",
+                                                                          "id": "_G_DqaeCNC9vjseMPx-K92AU_4",
+                                                                          "name": "_G_DqaeCNC9vjseMPx-K92AU_1",
+                                                                          "type": "radio"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "cEsi7d"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "VF8Chb"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": {
+                                                                          "class": "HyXFX"
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "tag": "label",
+                                                                        "attrs": {
+                                                                          "class": "UdRGA sjVJQd",
+                                                                          "for": "_G_DqaeCNC9vjseMPx-K92AU_4",
+                                                                          "jsname": "dL0Rge",
+                                                                          "data-value": "0"
+                                                                        },
+                                                                        "text": "ডিভাইসের ডিফল্ট সেটিং"
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": {
+                                                                  "class": "JhVSze"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "class": "GmiStb",
+                                                                      "role": "button",
+                                                                      "tabindex": "0",
+                                                                      "jsaction": "m8dume"
+                                                                    },
+                                                                    "text": "বাতিল করুন"
+                                                                  },
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "attrs": {
+                                                                      "class": "GmiStb",
+                                                                      "role": "button",
+                                                                      "tabindex": "0",
+                                                                      "jsaction": "Bx2hUb"
+                                                                    },
+                                                                    "text": "কনফার্ম করুন"
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "LjfRsf",
+                                                          "aria-hidden": "true",
+                                                          "role": "button",
+                                                          "tabindex": "0",
+                                                          "jsaction": "focus:tuePCd"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jscontroller": "SozS2",
+                                      "class": "lnnMGf",
+                                      "data-pid": "newwindow",
+                                      "data-ui": "cbx",
+                                      "overflow": "auto",
+                                      "role": "switch",
+                                      "tabindex": "0",
+                                      "jsaction": "YOxyHf",
+                                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ3KEKCBo"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "HrqWPb",
+                                          "tabindex": "-1"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Q1bVje"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "caUihf z1asCe"
+                                                }
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "gn0F7d"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "sjVJQd RqT6ge"
+                                                    },
+                                                    "text": "ফলাফল নতুন উইন্ডোতে খোলে"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "jsname": "jOfkMb",
+                                                  "class": "sjVJQd vFhVge"
+                                                }
+                                              },
+                                              {
+                                                "tag": "g-selection-control-switch",
+                                                "attrs": {
+                                                  "jsname": "p4SUld",
+                                                  "class": "yo3Qyb F4L52 ULP2eb wdU1y",
+                                                  "jscontroller": "i9SNBf",
+                                                  "jsaction": "rcuQ6b:npT2md"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "label",
+                                                    "attrs": {
+                                                      "class": "ABpEKf",
+                                                      "for": "switch__G_DqaeCNC9vjseMPx-K92AU_5"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "input",
+                                                        "attrs": {
+                                                          "jsname": "MPu53c",
+                                                          "class": "A1vXIe EJa4qf",
+                                                          "id": "switch__G_DqaeCNC9vjseMPx-K92AU_5",
+                                                          "tabindex": "-1",
+                                                          "type": "checkbox",
+                                                          "jsaction": "change:trigger.dXIA6"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "cFxfRe"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "yyBtre OvQkSb"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "jscontroller": "SozS2",
+                                      "class": "lnnMGf",
+                                      "aria-checked": "true",
+                                      "data-pid": "tis",
+                                      "data-ui": "cbx",
+                                      "overflow": "auto",
+                                      "role": "switch",
+                                      "tabindex": "0",
+                                      "jsaction": "YOxyHf",
+                                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ2qEKCBw"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "HrqWPb",
+                                          "tabindex": "-1"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "Q1bVje"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "caUihf z1asCe"
+                                                }
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "gn0F7d"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "sjVJQd RqT6ge"
+                                                    },
+                                                    "text": "জনপ্রিয় সার্চ ব্যবহার করে সাজেশন অটোমেটিক সম্পূর্ণ করুন"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "jsname": "jOfkMb",
+                                                  "class": "sjVJQd vFhVge"
+                                                }
+                                              },
+                                              {
+                                                "tag": "g-selection-control-switch",
+                                                "attrs": {
+                                                  "jsname": "p4SUld",
+                                                  "class": "yo3Qyb F4L52 ULP2eb wdU1y",
+                                                  "jscontroller": "i9SNBf",
+                                                  "jsaction": "rcuQ6b:npT2md"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "label",
+                                                    "attrs": {
+                                                      "class": "ABpEKf",
+                                                      "for": "switch__G_DqaeCNC9vjseMPx-K92AU_6"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "input",
+                                                        "attrs": {
+                                                          "jsname": "MPu53c",
+                                                          "class": "A1vXIe EJa4qf",
+                                                          "checked": "checked",
+                                                          "id": "switch__G_DqaeCNC9vjseMPx-K92AU_6",
+                                                          "tabindex": "-1",
+                                                          "type": "checkbox",
+                                                          "jsaction": "change:trigger.dXIA6"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "cFxfRe"
+                                                        }
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "attrs": {
+                                                          "class": "yyBtre OvQkSb"
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "Oar8Pc"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "data-authuser": "0",
+                              "data-locale": "bn-IN",
+                              "role": "button",
+                              "tabindex": "0",
+                              "jsaction": "Re6rEe"
+                            },
+                            "text": "প্রতিক্রিয়া"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://support.google.com/websearch/?p=ws_results_help&hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8KwCCB4",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://support.google.com/websearch/%3Fp%3Dws_results_help%26hl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8KwCCB4&opi=89978449"
+                            },
+                            "text": "সহায়তা"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://policies.google.com/privacy?hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8awCCB8",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://policies.google.com/privacy%3Fhl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8awCCB8&opi=89978449"
+                            },
+                            "text": "গোপনীয়তা"
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "sjVJQd GHvYu",
+                              "href": "https://policies.google.com/terms?hl=bn-IN&fg=1",
+                              "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8qwCCCA",
+                              "ping": "/url?sa=t&source=web&rct=j&url=https://policies.google.com/terms%3Fhl%3Dbn-IN%26fg%3D1&ved=0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ8qwCCCA&opi=89978449"
+                            },
+                            "text": "শর্তাদি"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "g-snackbar",
+                "attrs": {
+                  "jsname": "gsLaOe",
+                  "jscontroller": "OZLguc",
+                  "style": "display:none",
+                  "jsshadow": "",
+                  "id": "ow14",
+                  "__is_owner": "true"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jsname": "Ng57nc",
+                      "class": "yK6jqe",
+                      "data-ved": "0ahUKEwigh-vx0YWUAxXbcWwGHUdxD1sQ4G8IIQ",
+                      "jsowner": "ow14"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "b77HKf"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "jsname": "bN97Pc",
+                              "class": "rIxsve",
+                              "jsslot": "",
+                              "style": "display:none"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "Txngnb wHYlTd yUTMj"
+                                },
+                                "text": "আপনার সেটিং এখন আপডেট করা যাচ্ছে না"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "jsname": "sM5MNb",
+                      "aria-live": "polite",
+                      "class": "LH3wG"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {}
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {},
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {}
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "sZmt3b",
+          "class": "OLKT8d"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "i58Mw",
+              "class": "os-s"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "snbc"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "jsname": "sM5MNb",
+              "aria-live": "polite",
+              "class": "LH3wG"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

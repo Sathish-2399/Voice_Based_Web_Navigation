@@ -1,0 +1,264 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://www.aicte-india.org/feedback/",
+    "scrapedAt": "2026-04-22T04:33:01.485Z",
+    "elapsedSeconds": 23.83,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_www_aicte_india_org_2026-04-22T04-32-37-325Z.json"
+  },
+  "meta": {
+    "title": "dashboards.aicte-india.org",
+    "url": "https://www.aicte-india.org/feedback/",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-22T04:33:01.485Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 0,
+    "totalImages": 0,
+    "totalHeadings": 1,
+    "notices": 0,
+    "pageTextChars": 241,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "This site can’t be reached",
+      "id": null
+    }
+  ],
+  "notices": [],
+  "links": [],
+  "images": [],
+  "pageText": "This site can’t be reached Check if there is a typo in dashboards.aicte-india.org . If spelling is correct, try running Windows Network Diagnostics . DNS_PROBE_FINISHED_NXDOMAIN Reload Check if there is a typo in dashboards.aicte-india.org .",
+  "domTree": {
+    "tag": "body",
+    "attrs": {
+      "class": "neterror",
+      "style": "font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 75%"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "content"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "main-frame-error",
+              "class": "interstitial-wrapper "
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "main-content"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "icon icon-generic"
+                    }
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "main-message"
+                    },
+                    "children": [
+                      {
+                        "tag": "h1",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "This site can’t be reached"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          {
+                            "type": "text",
+                            "content": "Check if there is a typo in"
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "text": "dashboards.aicte-india.org"
+                          },
+                          {
+                            "type": "text",
+                            "content": "."
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "suggestions-list"
+                        },
+                        "children": [
+                          {
+                            "tag": "p",
+                            "attrs": {}
+                          },
+                          {
+                            "tag": "ul",
+                            "attrs": {
+                              "class": "single-suggestion"
+                            },
+                            "children": [
+                              {
+                                "tag": "li",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "content": "If spelling is correct,"
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "javascript:diagnoseErrors()",
+                                      "id": "diagnose-link"
+                                    },
+                                    "text": "try running Windows Network Diagnostics"
+                                  },
+                                  {
+                                    "type": "text",
+                                    "content": "."
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "error-code"
+                        },
+                        "text": "DNS_PROBE_FINISHED_NXDOMAIN"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "buttons",
+                  "class": "nav-wrapper suggested-left"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "id": "control-buttons"
+                    },
+                    "children": [
+                      {
+                        "tag": "button",
+                        "attrs": {
+                          "id": "reload-button",
+                          "class": "blue-button text-button",
+                          "data-url": "https://dashboards.aicte-india.org/"
+                        },
+                        "text": "Reload"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "details"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "id": "sub-frame-error"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "icon "
+                }
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "id": "sub-frame-error-details"
+                },
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "Check if there is a typo in"
+                  },
+                  {
+                    "tag": "span",
+                    "attrs": {},
+                    "text": "dashboards.aicte-india.org"
+                  },
+                  {
+                    "type": "text",
+                    "content": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "id": "offline-resources"
+        },
+        "children": [
+          {
+            "tag": "img",
+            "attrs": {
+              "id": "offline-resources-1x",
+              "src": "data:[omitted]"
+            }
+          },
+          {
+            "tag": "img",
+            "attrs": {
+              "id": "offline-resources-2x",
+              "src": "data:[omitted]"
+            }
+          },
+          {
+            "tag": "template",
+            "attrs": {
+              "id": "audio-resources"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

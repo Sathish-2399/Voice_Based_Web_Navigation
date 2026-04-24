@@ -1,0 +1,40 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://nec.edu.in/wp-content/uploads/2024/12/Bulletin-2024.pdf",
+    "scrapedAt": "2026-04-22T04:32:36.979Z",
+    "elapsedSeconds": 18.17,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_nec_edu_in_2026-04-22T04-32-18-525Z.json"
+  },
+  "meta": {
+    "title": "",
+    "url": "https://nec.edu.in/wp-content/uploads/2024/12/Bulletin-2024.pdf",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-22T04:32:36.979Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 0,
+    "totalImages": 0,
+    "totalHeadings": 0,
+    "notices": 0,
+    "pageTextChars": 0,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [],
+  "notices": [],
+  "links": [],
+  "images": [],
+  "pageText": "",
+  "domTree": {
+    "tag": "body",
+    "attrs": {}
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}

@@ -1,0 +1,28 @@
+{
+  "_info": {
+    "tool": "dom_scanner_crawl",
+    "startUrl": "https://web.whatsapp.com/",
+    "pagesScanned": 1,
+    "scrapedAt": "2026-04-23T06:50:05.303Z",
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\crawl_https_web_whatsapp_com_1776927005303.json"
+  },
+  "pages": [
+    {
+      "meta": {
+        "title": "WhatsApp",
+        "url": "https://web.whatsapp.com/",
+        "description": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with ease, all for free.",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-23T06:50:03.921Z"
+      },
+      "navMenus": [],
+      "links": [],
+      "headings": [],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "wa-logo wa-wordmark web-login-desktop-upsell-illustration Download WhatsApp for Windows Get extra features like voice and video calling, screen sharing and more. Get the app chevron Download ic-download Scan to log in Link with phone number instead. 1 Scan the QR code with your phone's camera 2 Tap the link to open WhatsApp wa-square-icon 3 Scan the QR code again to link to your account Need help? wa-brand-arrow-out WhatsApp logo ic-check Stay logged in on this browser info-refreshed Log in with phone number wa-brand-arrow-right Don't have a WhatsApp account? Get started wa-brand-arrow-out lock-outline Your personal messages are end-to-end encrypted Terms & Privacy Policy"
+    }
+  ]
+}

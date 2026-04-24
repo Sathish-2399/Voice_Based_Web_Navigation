@@ -1,0 +1,34 @@
+{
+  "_info": {
+    "tool": "dom_scanner_crawl",
+    "startUrl": "https://chatgpt.com/",
+    "pagesScanned": 1,
+    "scrapedAt": "2026-04-24T04:28:27.451Z",
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\crawl_https_chatgpt_com_1777004907451.json"
+  },
+  "pages": [
+    {
+      "meta": {
+        "title": "Just a moment...",
+        "url": "https://chatgpt.com/",
+        "description": "",
+        "keywords": "",
+        "canonical": "",
+        "scrapedAt": "2026-04-24T04:28:27.131Z"
+      },
+      "navMenus": [],
+      "links": [],
+      "headings": [
+        {
+          "level": 2,
+          "text": "",
+          "id": "DvFkK8"
+        }
+      ],
+      "notices": [],
+      "pdfs": [],
+      "facultyProfiles": [],
+      "pageText": "Verification successful. Waiting for chatgpt.com to respond"
+    }
+  ]
+}

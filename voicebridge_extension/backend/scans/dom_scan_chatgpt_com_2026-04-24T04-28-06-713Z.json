@@ -1,0 +1,176 @@
+{
+  "_info": {
+    "tool": "dom_scanner",
+    "url": "https://chatgpt.com/",
+    "scrapedAt": "2026-04-24T04:28:27.131Z",
+    "elapsedSeconds": 20.06,
+    "outputFile": "D:\\Tool\\voicebridge_extension\\backend\\scans\\dom_scan_chatgpt_com_2026-04-24T04-28-06-713Z.json"
+  },
+  "meta": {
+    "title": "Just a moment...",
+    "url": "https://chatgpt.com/",
+    "description": "",
+    "keywords": "",
+    "canonical": "",
+    "scrapedAt": "2026-04-24T04:28:27.131Z"
+  },
+  "summary": {
+    "navMenus": 0,
+    "totalLinks": 0,
+    "totalImages": 0,
+    "totalHeadings": 1,
+    "notices": 0,
+    "pageTextChars": 59,
+    "totalPDFs": 0,
+    "totalFacultyProfiles": 0,
+    "totalNavNodes": 0
+  },
+  "navMenus": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "",
+      "id": "DvFkK8"
+    }
+  ],
+  "notices": [],
+  "links": [],
+  "images": [],
+  "pageText": "Verification successful. Waiting for chatgpt.com to respond",
+  "domTree": {
+    "tag": "body",
+    "attrs": {},
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "logo"
+            }
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "data"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "main-wrapper",
+                  "role": "main"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "main-content"
+                    },
+                    "children": [
+                      {
+                        "tag": "h2",
+                        "attrs": {
+                          "id": "DvFkK8"
+                        }
+                      },
+                      {
+                        "tag": "p",
+                        "attrs": {
+                          "id": "NwsR5"
+                        }
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "HWYfR3",
+                          "style": "display: grid;"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {},
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "input",
+                                    "attrs": {
+                                      "type": "hidden",
+                                      "name": "cf-turnstile-response",
+                                      "id": "cf-chl-widget-ea2yo_response"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "jQUQ8",
+                          "style": "display: none;"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {},
+                            "text": "Verification successful. Waiting for chatgpt.com to respond"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "id": "EWla3",
+                          "class": "spacer loading-verifying",
+                          "style": "display: none; visibility: hidden;"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "lds-ring"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {}
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {}
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {}
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pdfs": [],
+  "facultyProfiles": []
+}
